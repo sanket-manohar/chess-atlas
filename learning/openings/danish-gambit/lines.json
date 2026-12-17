@@ -1,0 +1,27 @@
+{
+  "family": "Danish Gambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C21",
+      "name": "Danish Gambit",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR b KQkq -",
+      "plies": 5
+    }
+  ]
+}

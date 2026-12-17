@@ -1,0 +1,424 @@
+{
+  "family": "Ponziani Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2P2N2/PP1P1PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Jaenisch Counterattack",
+      "variation": "Jaenisch Counterattack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "g8f6"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/2P2N2/PP1P1PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Ponziani Countergambit",
+      "variation": "Ponziani Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "f7f5"
+      ],
+      "epd": "r1bqkbnr/pppp2pp/2n5/4pp2/4P3/2P2N2/PP1P1PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Romanishin Variation",
+      "variation": "Romanishin Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Be7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "f8e7"
+      ],
+      "epd": "r1bqk1nr/ppppbppp/2n5/4p3/4P3/2P2N2/PP1P1PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Réti Variation",
+      "variation": "Réti Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nge7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "g8e7"
+      ],
+      "epd": "r1bqkb1r/ppppnppp/2n5/4p3/4P3/2P2N2/PP1P1PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Jaenisch Counterattack",
+      "variation": "Jaenisch Counterattack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nf6",
+        "d3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "g8f6",
+        "d2d3"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/2PP1N2/PP3PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Neumann Gambit",
+      "variation": "Neumann Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nf6",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "g8f6",
+        "f1c4"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Spanish Variation",
+      "variation": "Spanish Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "d5",
+        "Bb5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "d7d5",
+        "f1b5"
+      ],
+      "epd": "r1bqkbnr/ppp2ppp/2n5/1B1pp3/4P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Caro Gambit",
+      "variation": "Caro Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "d5",
+        "Qa4",
+        "Bd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "d7d5",
+        "d1a4",
+        "c8d7"
+      ],
+      "epd": "r2qkbnr/pppb1ppp/2n5/3pp3/Q3P3/2P2N2/PP1P1PPP/RNB1KB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Jaenisch Counterattack",
+      "variation": "Jaenisch Counterattack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nf6",
+        "d3",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "g8f6",
+        "d2d3",
+        "d7d5"
+      ],
+      "epd": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/4P3/2PP1N2/PP3PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Leonhardt Variation",
+      "variation": "Leonhardt Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "d5",
+        "Qa4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "d7d5",
+        "d1a4",
+        "g8f6"
+      ],
+      "epd": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/Q3P3/2P2N2/PP1P1PPP/RNB1KB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Steinitz Variation",
+      "variation": "Steinitz Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "d5",
+        "Qa4",
+        "f6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "d7d5",
+        "d1a4",
+        "f7f6"
+      ],
+      "epd": "r1bqkbnr/ppp3pp/2n2p2/3pp3/Q3P3/2P2N2/PP1P1PPP/RNB1KB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Jaenisch Counterattack",
+      "variation": "Jaenisch Counterattack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nf6",
+        "d3",
+        "d5",
+        "Nbd2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "g8f6",
+        "d2d3",
+        "d7d5",
+        "b1d2"
+      ],
+      "epd": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/4P3/2PP1N2/PP1N1PPP/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Ponziani Countergambit, Schmidt Attack",
+      "variation": "Ponziani Countergambit, Schmidt Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "f5",
+        "d4",
+        "d6",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "f7f5",
+        "d2d4",
+        "d7d6",
+        "d4d5"
+      ],
+      "epd": "r1bqkbnr/ppp3pp/2np4/3Ppp2/4P3/2P2N2/PP3PPP/RNBQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Vukovic Gambit",
+      "variation": "Vukovic Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nf6",
+        "d4",
+        "Nxe4",
+        "d5",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "g8f6",
+        "d2d4",
+        "f6e4",
+        "d4d5",
+        "f8c5"
+      ],
+      "epd": "r1bqk2r/pppp1ppp/2n5/2bPp3/4n3/2P2N2/PP3PPP/RNBQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C44",
+      "name": "Ponziani Opening: Spanish Variation, Harrwitz Attack, Nikitin Gambit",
+      "variation": "Spanish Variation, Harrwitz Attack, Nikitin Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "d5",
+        "Bb5",
+        "dxe4",
+        "Nxe5",
+        "Qd5",
+        "Qa4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c3",
+        "d7d5",
+        "f1b5",
+        "d5e4",
+        "f3e5",
+        "d8d5",
+        "d1a4"
+      ],
+      "epd": "r1b1kbnr/ppp2ppp/2n5/1B1qN3/Q3p3/2P5/PP1P1PPP/RNB1K2R b KQkq -",
+      "plies": 11
+    }
+  ]
+}

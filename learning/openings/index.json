@@ -1,0 +1,2762 @@
+{
+  "source": "lichess-org/chess-openings (CC0)",
+  "families": [
+    {
+      "family": "Alekhine Defense",
+      "slug": "alekhine-defense",
+      "eco": [
+        "B02",
+        "B03",
+        "B04",
+        "B05"
+      ],
+      "variations": 56,
+      "first_moves": [
+        "e4",
+        "Nf6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Amar Opening",
+      "slug": "amar-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "Nh3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Amazon Attack",
+      "slug": "amazon-attack",
+      "eco": [
+        "A45",
+        "D00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "d5",
+        "Qd3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Amsterdam Attack",
+      "slug": "amsterdam-attack",
+      "eco": [
+        "A00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e3",
+        "e5",
+        "c4",
+        "d6",
+        "Nc3",
+        "Nc6",
+        "b3",
+        "Nf6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Anderssen's Opening",
+      "slug": "anderssen-s-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "a3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Australian Defense",
+      "slug": "australian-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Na6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Barnes Defense",
+      "slug": "barnes-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "f6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Barnes Opening",
+      "slug": "barnes-opening",
+      "eco": [
+        "A00",
+        "C20"
+      ],
+      "variations": 6,
+      "first_moves": [
+        "f3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Basque Opening",
+      "slug": "basque-opening",
+      "eco": [
+        "A45"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "b3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Benko Gambit",
+      "slug": "benko-gambit",
+      "eco": [
+        "A57",
+        "A58",
+        "A59"
+      ],
+      "variations": 8,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Benko Gambit Accepted",
+      "slug": "benko-gambit-accepted",
+      "eco": [
+        "A57",
+        "A58",
+        "A59"
+      ],
+      "variations": 10,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "cxb5",
+        "a6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Benko Gambit Declined",
+      "slug": "benko-gambit-declined",
+      "eco": [
+        "A57"
+      ],
+      "variations": 6,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "Bg5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Benoni Defense",
+      "slug": "benoni-defense",
+      "eco": [
+        "A40",
+        "A43",
+        "A44",
+        "A56",
+        "A60",
+        "A61",
+        "A62",
+        "A63",
+        "A64",
+        "A65",
+        "A66",
+        "A67",
+        "A68",
+        "A69",
+        "A70",
+        "A71",
+        "A72",
+        "A73",
+        "A74",
+        "A75",
+        "A76",
+        "A77",
+        "A78",
+        "A79"
+      ],
+      "variations": 66,
+      "first_moves": [
+        "d4",
+        "c5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Bird Opening",
+      "slug": "bird-opening",
+      "eco": [
+        "A02",
+        "A03",
+        "B21"
+      ],
+      "variations": 28,
+      "first_moves": [
+        "f4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Bishop's Opening",
+      "slug": "bishop-s-opening",
+      "eco": [
+        "C23",
+        "C24",
+        "C26",
+        "C27",
+        "C28",
+        "C43"
+      ],
+      "variations": 41,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Bc4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Blackmar-Diemer Gambit",
+      "slug": "blackmar-diemer-gambit",
+      "eco": [
+        "D00"
+      ],
+      "variations": 18,
+      "first_moves": [
+        "d4",
+        "d5",
+        "e4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Blackmar-Diemer Gambit Accepted",
+      "slug": "blackmar-diemer-gambit-accepted",
+      "eco": [
+        "D00"
+      ],
+      "variations": 22,
+      "first_moves": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "exf3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Blackmar-Diemer Gambit Declined",
+      "slug": "blackmar-diemer-gambit-declined",
+      "eco": [
+        "D00"
+      ],
+      "variations": 9,
+      "first_moves": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "c5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Blumenfeld Countergambit",
+      "slug": "blumenfeld-countergambit",
+      "eco": [
+        "E10"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "c5",
+        "d5",
+        "b5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Blumenfeld Countergambit Accepted",
+      "slug": "blumenfeld-countergambit-accepted",
+      "eco": [
+        "E10"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "c5",
+        "d5",
+        "b5",
+        "dxe6",
+        "fxe6",
+        "cxb5",
+        "d5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Bogo-Indian Defense",
+      "slug": "bogo-indian-defense",
+      "eco": [
+        "E11"
+      ],
+      "variations": 21,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "Bb4+"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Bongcloud Attack",
+      "slug": "bongcloud-attack",
+      "eco": [
+        "C20"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Ke2"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Borg Defense",
+      "slug": "borg-defense",
+      "eco": [
+        "A40",
+        "B00"
+      ],
+      "variations": 5,
+      "first_moves": [
+        "e4",
+        "g5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Canard Opening",
+      "slug": "canard-opening",
+      "eco": [
+        "A45"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "f4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Caro-Kann Defense",
+      "slug": "caro-kann-defense",
+      "eco": [
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17",
+        "B18",
+        "B19"
+      ],
+      "variations": 110,
+      "first_moves": [
+        "e4",
+        "c6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Carr Defense",
+      "slug": "carr-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "e4",
+        "h6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Catalan Opening",
+      "slug": "catalan-opening",
+      "eco": [
+        "E00",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09"
+      ],
+      "variations": 32,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "g3"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Center Game",
+      "slug": "center-game",
+      "eco": [
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "variations": 18,
+      "first_moves": [
+        "e4",
+        "e5",
+        "d4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Center Game Accepted",
+      "slug": "center-game-accepted",
+      "eco": [
+        "C21"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Clemenz Opening",
+      "slug": "clemenz-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "h3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Colle System",
+      "slug": "colle-system",
+      "eco": [
+        "A04",
+        "A40"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "d4",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "e3",
+        "c5",
+        "Bd3",
+        "Qa5+"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Creepy Crawly Formation",
+      "slug": "creepy-crawly-formation",
+      "eco": [
+        "A00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "h3",
+        "d5",
+        "a3",
+        "e5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Czech Defense",
+      "slug": "czech-defense",
+      "eco": [
+        "B07"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "c6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Danish Gambit",
+      "slug": "danish-gambit",
+      "eco": [
+        "C21"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Danish Gambit Accepted",
+      "slug": "danish-gambit-accepted",
+      "eco": [
+        "C21"
+      ],
+      "variations": 6,
+      "first_moves": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "dxc3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Danish Gambit Declined",
+      "slug": "danish-gambit-declined",
+      "eco": [
+        "C21"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "d5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Dresden Opening",
+      "slug": "dresden-opening",
+      "eco": [
+        "C44"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c4",
+        "Nf6",
+        "Nxe5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Duras Gambit",
+      "slug": "duras-gambit",
+      "eco": [
+        "B00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "f5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Dutch Defense",
+      "slug": "dutch-defense",
+      "eco": [
+        "A80",
+        "A81",
+        "A82",
+        "A83",
+        "A84",
+        "A85",
+        "A86",
+        "A87",
+        "A88",
+        "A89",
+        "A90",
+        "A91",
+        "A92",
+        "A93",
+        "A94",
+        "A95",
+        "A96",
+        "A97",
+        "A98",
+        "A99"
+      ],
+      "variations": 69,
+      "first_moves": [
+        "d4",
+        "f5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Döry Defense",
+      "slug": "dory-defense",
+      "eco": [
+        "A46"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "Ne4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "East Indian Defense",
+      "slug": "east-indian-defense",
+      "eco": [
+        "A48"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Elephant Gambit",
+      "slug": "elephant-gambit",
+      "eco": [
+        "C40"
+      ],
+      "variations": 4,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "English Defense",
+      "slug": "english-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 7,
+      "first_moves": [
+        "d4",
+        "b6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "English Opening",
+      "slug": "english-opening",
+      "eco": [
+        "A10",
+        "A11",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18",
+        "A19",
+        "A20",
+        "A21",
+        "A22",
+        "A23",
+        "A24",
+        "A25",
+        "A26",
+        "A27",
+        "A28",
+        "A29",
+        "A30",
+        "A31",
+        "A32",
+        "A33",
+        "A34",
+        "A35",
+        "A36",
+        "A37",
+        "A38",
+        "A39",
+        "C20"
+      ],
+      "variations": 176,
+      "first_moves": [
+        "c4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "English Orangutan",
+      "slug": "english-orangutan",
+      "eco": [
+        "A15"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "c4",
+        "Nf6",
+        "b4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Englund Gambit",
+      "slug": "englund-gambit",
+      "eco": [
+        "A40"
+      ],
+      "variations": 9,
+      "first_moves": [
+        "d4",
+        "e5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Englund Gambit Declined",
+      "slug": "englund-gambit-declined",
+      "eco": [
+        "A40"
+      ],
+      "variations": 7,
+      "first_moves": [
+        "d4",
+        "e5",
+        "d5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Formation",
+      "slug": "formation",
+      "eco": [
+        "A00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "a3",
+        "e5",
+        "b3",
+        "d5",
+        "c3",
+        "Nf6",
+        "d3",
+        "Nc6",
+        "e3",
+        "Bd6",
+        "f3",
+        "O-O",
+        "g3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Four Knights Game",
+      "slug": "four-knights-game",
+      "eco": [
+        "C47",
+        "C48",
+        "C49",
+        "C50"
+      ],
+      "variations": 49,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "Nf6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "French Defense",
+      "slug": "french-defense",
+      "eco": [
+        "C00",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19"
+      ],
+      "variations": 212,
+      "first_moves": [
+        "e4",
+        "e6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Fried Fox Defense",
+      "slug": "fried-fox-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "f6",
+        "d4",
+        "Kf7"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Global Opening",
+      "slug": "global-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "h3",
+        "e5",
+        "a3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Goldsmith Defense",
+      "slug": "goldsmith-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "e4",
+        "h5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Grob Opening",
+      "slug": "grob-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 20,
+      "first_moves": [
+        "g4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Grünfeld Defense",
+      "slug": "grunfeld-defense",
+      "eco": [
+        "A56",
+        "D80",
+        "D81",
+        "D82",
+        "D83",
+        "D84",
+        "D85",
+        "D86",
+        "D87",
+        "D88",
+        "D89",
+        "D90",
+        "D91",
+        "D92",
+        "D93",
+        "D94",
+        "D95",
+        "D96",
+        "D97",
+        "D98",
+        "D99",
+        "E60"
+      ],
+      "variations": 59,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Nc3",
+        "d5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Gunderam Defense",
+      "slug": "gunderam-defense",
+      "eco": [
+        "C40"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Qe7"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Hippopotamus Defense",
+      "slug": "hippopotamus-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "e4",
+        "Nh6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Horwitz Defense",
+      "slug": "horwitz-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "e6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Hungarian Opening",
+      "slug": "hungarian-opening",
+      "eco": [
+        "A00",
+        "A07"
+      ],
+      "variations": 20,
+      "first_moves": [
+        "g3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Indian Defense",
+      "slug": "indian-defense",
+      "eco": [
+        "A43",
+        "A45",
+        "A46",
+        "A47",
+        "A48",
+        "A49",
+        "A50",
+        "A51",
+        "A52",
+        "E00",
+        "E10",
+        "E60"
+      ],
+      "variations": 53,
+      "first_moves": [
+        "d4",
+        "Nf6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Irish Gambit",
+      "slug": "irish-gambit",
+      "eco": [
+        "C44"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nxe5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Italian Game",
+      "slug": "italian-game",
+      "eco": [
+        "C50",
+        "C51",
+        "C52",
+        "C53",
+        "C54",
+        "C55",
+        "C56",
+        "C57",
+        "C58",
+        "C59"
+      ],
+      "variations": 187,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Kangaroo Defense",
+      "slug": "kangaroo-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "e6",
+        "c4",
+        "Bb4+"
+      ],
+      "curated": false
+    },
+    {
+      "family": "King's Gambit",
+      "slug": "king-s-gambit",
+      "eco": [
+        "C30"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "e5",
+        "f4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "King's Gambit Accepted",
+      "slug": "king-s-gambit-accepted",
+      "eco": [
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C37",
+        "C38",
+        "C39"
+      ],
+      "variations": 137,
+      "first_moves": [
+        "e4",
+        "e5",
+        "f4",
+        "exf4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "King's Gambit Declined",
+      "slug": "king-s-gambit-declined",
+      "eco": [
+        "C30",
+        "C31",
+        "C32"
+      ],
+      "variations": 53,
+      "first_moves": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "King's Indian Attack",
+      "slug": "king-s-indian-attack",
+      "eco": [
+        "A05",
+        "A07",
+        "A08"
+      ],
+      "variations": 20,
+      "first_moves": [
+        "Nf3",
+        "d5",
+        "g3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "King's Indian Attack, with Bf5",
+      "slug": "king-s-indian-attack-with-bf5",
+      "eco": [
+        "A07"
+      ],
+      "variations": 5,
+      "first_moves": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bf5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "King's Indian Attack, with e6",
+      "slug": "king-s-indian-attack-with-e6",
+      "eco": [
+        "A07"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "e6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "King's Indian Defense",
+      "slug": "king-s-indian-defense",
+      "eco": [
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74",
+        "E75",
+        "E76",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82",
+        "E83",
+        "E84",
+        "E85",
+        "E86",
+        "E87",
+        "E88",
+        "E89",
+        "E90",
+        "E91",
+        "E92",
+        "E93",
+        "E94",
+        "E95",
+        "E96",
+        "E97",
+        "E98",
+        "E99"
+      ],
+      "variations": 119,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Nc3"
+      ],
+      "curated": true
+    },
+    {
+      "family": "King's Knight Opening",
+      "slug": "king-s-knight-opening",
+      "eco": [
+        "C40",
+        "C44"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "King's Pawn Game",
+      "slug": "king-s-pawn-game",
+      "eco": [
+        "B00",
+        "B07",
+        "C20",
+        "C40",
+        "C44"
+      ],
+      "variations": 38,
+      "first_moves": [
+        "e4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "King's Pawn Opening",
+      "slug": "king-s-pawn-opening",
+      "eco": [
+        "C20"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "e4",
+        "e5",
+        "b3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Kádas Opening",
+      "slug": "kadas-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 9,
+      "first_moves": [
+        "h4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Lasker Simul Special",
+      "slug": "lasker-simul-special",
+      "eco": [
+        "A00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "g3",
+        "h5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Latvian Gambit",
+      "slug": "latvian-gambit",
+      "eco": [
+        "C40",
+        "C44"
+      ],
+      "variations": 17,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Latvian Gambit Accepted",
+      "slug": "latvian-gambit-accepted",
+      "eco": [
+        "C40"
+      ],
+      "variations": 9,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "exf5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Lemming Defense",
+      "slug": "lemming-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "e4",
+        "Na6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Lion Defense",
+      "slug": "lion-defense",
+      "eco": [
+        "B00",
+        "B07"
+      ],
+      "variations": 6,
+      "first_moves": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "f3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "London System",
+      "slug": "london-system",
+      "eco": [
+        "A48",
+        "D02"
+      ],
+      "variations": 4,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bf4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "London System, with Bd3",
+      "slug": "london-system-with-bd3",
+      "eco": [
+        "A48"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bf4",
+        "Bg7",
+        "e3",
+        "d6",
+        "Bd3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "London System, with Be2",
+      "slug": "london-system-with-be2",
+      "eco": [
+        "A48"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bf4",
+        "Bg7",
+        "e3",
+        "d6",
+        "Be2"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Marienbad System",
+      "slug": "marienbad-system",
+      "eco": [
+        "A47"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "b6",
+        "g3",
+        "Bb7",
+        "Bg2",
+        "c5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Mexican Defense",
+      "slug": "mexican-defense",
+      "eco": [
+        "A50"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "Nc6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Mieses Opening",
+      "slug": "mieses-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 4,
+      "first_moves": [
+        "d3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Mikenas Defense",
+      "slug": "mikenas-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 4,
+      "first_moves": [
+        "d4",
+        "Nc6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Modern Defense",
+      "slug": "modern-defense",
+      "eco": [
+        "A04",
+        "A40",
+        "A41",
+        "A42",
+        "B06",
+        "B07",
+        "B27"
+      ],
+      "variations": 39,
+      "first_moves": [
+        "e4",
+        "g6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Montevideo Defense",
+      "slug": "montevideo-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nc6",
+        "d5",
+        "Nb8"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Neo-Grünfeld Defense",
+      "slug": "neo-grunfeld-defense",
+      "eco": [
+        "D70",
+        "D71",
+        "D72",
+        "D73",
+        "D74",
+        "D75",
+        "D76",
+        "D77",
+        "D78",
+        "D79"
+      ],
+      "variations": 25,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "f3",
+        "d5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Nimzo-Indian Defense",
+      "slug": "nimzo-indian-defense",
+      "eco": [
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59"
+      ],
+      "variations": 104,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nc3",
+        "Bb4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Nimzo-Larsen Attack",
+      "slug": "nimzo-larsen-attack",
+      "eco": [
+        "A01",
+        "A06"
+      ],
+      "variations": 18,
+      "first_moves": [
+        "b3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Nimzowitsch Defense",
+      "slug": "nimzowitsch-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 43,
+      "first_moves": [
+        "e4",
+        "Nc6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Old Indian Defense",
+      "slug": "old-indian-defense",
+      "eco": [
+        "A41",
+        "A53",
+        "A54",
+        "A55"
+      ],
+      "variations": 14,
+      "first_moves": [
+        "d4",
+        "d6",
+        "c4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Owen Defense",
+      "slug": "owen-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 8,
+      "first_moves": [
+        "e4",
+        "b6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Paleface Attack",
+      "slug": "paleface-attack",
+      "eco": [
+        "A45"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "f3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Petrov's Defense",
+      "slug": "petrov-s-defense",
+      "eco": [
+        "C42",
+        "C43"
+      ],
+      "variations": 50,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nf6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Philidor Defense",
+      "slug": "philidor-defense",
+      "eco": [
+        "C41"
+      ],
+      "variations": 44,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Pirc Defense",
+      "slug": "pirc-defense",
+      "eco": [
+        "B00",
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "variations": 28,
+      "first_moves": [
+        "e4",
+        "d6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Polish Defense",
+      "slug": "polish-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "b5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Polish Opening",
+      "slug": "polish-opening",
+      "eco": [
+        "A00",
+        "A05"
+      ],
+      "variations": 25,
+      "first_moves": [
+        "b4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Polish Opening, with d5",
+      "slug": "polish-opening-with-d5",
+      "eco": [
+        "A00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "b4",
+        "d5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Ponziani Opening",
+      "slug": "ponziani-opening",
+      "eco": [
+        "C44"
+      ],
+      "variations": 16,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Portuguese Opening",
+      "slug": "portuguese-opening",
+      "eco": [
+        "C20"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Bb5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Pseudo Queen's Indian Defense",
+      "slug": "pseudo-queen-s-indian-defense",
+      "eco": [
+        "A47"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "b6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Pterodactyl Defense",
+      "slug": "pterodactyl-defense",
+      "eco": [
+        "A40",
+        "A42",
+        "B06",
+        "B27"
+      ],
+      "variations": 33,
+      "first_moves": [
+        "e4",
+        "g6",
+        "d4",
+        "Bg7",
+        "Nc3",
+        "c5",
+        "Be3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Queen's Gambit",
+      "slug": "queen-s-gambit",
+      "eco": [
+        "D06"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "d5",
+        "c4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Queen's Gambit Accepted",
+      "slug": "queen-s-gambit-accepted",
+      "eco": [
+        "D20",
+        "D21",
+        "D22",
+        "D23",
+        "D24",
+        "D25",
+        "D26",
+        "D27",
+        "D28",
+        "D29"
+      ],
+      "variations": 63,
+      "first_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "dxc4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Queen's Gambit Declined",
+      "slug": "queen-s-gambit-declined",
+      "eco": [
+        "D02",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D30",
+        "D31",
+        "D32",
+        "D34",
+        "D35",
+        "D36",
+        "D37",
+        "D38",
+        "D39",
+        "D40",
+        "D41",
+        "D42",
+        "D50",
+        "D51",
+        "D52",
+        "D53",
+        "D54",
+        "D55",
+        "D56",
+        "D57",
+        "D58",
+        "D59",
+        "D60",
+        "D61",
+        "D62",
+        "D63",
+        "D64",
+        "D65",
+        "D66",
+        "D67",
+        "D68",
+        "D69"
+      ],
+      "variations": 211,
+      "first_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "e6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Queen's Indian Accelerated",
+      "slug": "queen-s-indian-accelerated",
+      "eco": [
+        "A50"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "b6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Queen's Indian Defense",
+      "slug": "queen-s-indian-defense",
+      "eco": [
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19"
+      ],
+      "variations": 58,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "b6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Queen's Indian Defense, with e3",
+      "slug": "queen-s-indian-defense-with-e3",
+      "eco": [
+        "E14"
+      ],
+      "variations": 14,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "d5",
+        "e3",
+        "b6",
+        "Nc3",
+        "Bb7"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Queen's Indian Defense, with e3, Bb4+ Line",
+      "slug": "queen-s-indian-defense-with-e3-bb4-line",
+      "eco": [
+        "E14"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "Bb4+",
+        "Nbd2",
+        "b6",
+        "e3",
+        "Bb7"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Queen's Pawn Game",
+      "slug": "queen-s-pawn-game",
+      "eco": [
+        "A40",
+        "A41",
+        "A43",
+        "A45",
+        "A46",
+        "A48",
+        "A80",
+        "D00",
+        "D02",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "variations": 82,
+      "first_moves": [
+        "d4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Queen's Pawn, Mengarini Attack",
+      "slug": "queen-s-pawn-mengarini-attack",
+      "eco": [
+        "E60"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Qc2"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Rapport-Jobava System",
+      "slug": "rapport-jobava-system",
+      "eco": [
+        "D01"
+      ],
+      "variations": 3,
+      "first_moves": [
+        "d4",
+        "d5",
+        "Nc3",
+        "Nf6",
+        "Bf4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Rapport-Jobava System, with e6",
+      "slug": "rapport-jobava-system-with-e6",
+      "eco": [
+        "D01"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "d5",
+        "Nc3",
+        "e6",
+        "Bf4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Rat Defense",
+      "slug": "rat-defense",
+      "eco": [
+        "A41",
+        "A82",
+        "B00",
+        "B06",
+        "C00"
+      ],
+      "variations": 11,
+      "first_moves": [
+        "e4",
+        "d6",
+        "f4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Richter-Veresov Attack",
+      "slug": "richter-veresov-attack",
+      "eco": [
+        "D01"
+      ],
+      "variations": 8,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nc3",
+        "d5",
+        "Bg5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Robatsch Defense",
+      "slug": "robatsch-defense",
+      "eco": [
+        "A41"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "d6",
+        "Nf3",
+        "g6",
+        "c4",
+        "Bg7",
+        "e4",
+        "Bg4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Rubinstein Opening",
+      "slug": "rubinstein-opening",
+      "eco": [
+        "D05"
+      ],
+      "variations": 6,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "e3",
+        "c5",
+        "Bd3",
+        "d5",
+        "b3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Ruy Lopez",
+      "slug": "ruy-lopez",
+      "eco": [
+        "C60",
+        "C61",
+        "C62",
+        "C63",
+        "C64",
+        "C65",
+        "C66",
+        "C67",
+        "C68",
+        "C69",
+        "C70",
+        "C71",
+        "C72",
+        "C73",
+        "C74",
+        "C75",
+        "C76",
+        "C77",
+        "C78",
+        "C79",
+        "C80",
+        "C81",
+        "C82",
+        "C83",
+        "C84",
+        "C85",
+        "C86",
+        "C87",
+        "C88",
+        "C89",
+        "C90",
+        "C91",
+        "C92",
+        "C93",
+        "C94",
+        "C95",
+        "C96",
+        "C97",
+        "C98",
+        "C99"
+      ],
+      "variations": 235,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Réti Opening",
+      "slug": "reti-opening",
+      "eco": [
+        "A09",
+        "A11",
+        "A12",
+        "A14"
+      ],
+      "variations": 43,
+      "first_moves": [
+        "Nf3",
+        "d5",
+        "c4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Saragossa Opening",
+      "slug": "saragossa-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "c3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Scandinavian Defense",
+      "slug": "scandinavian-defense",
+      "eco": [
+        "B01"
+      ],
+      "variations": 45,
+      "first_moves": [
+        "e4",
+        "d5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Scotch Game",
+      "slug": "scotch-game",
+      "eco": [
+        "C44",
+        "C45"
+      ],
+      "variations": 53,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "d4"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Semi-Slav Defense",
+      "slug": "semi-slav-defense",
+      "eco": [
+        "D30",
+        "D31",
+        "D43",
+        "D44",
+        "D45",
+        "D46",
+        "D47",
+        "D48",
+        "D49"
+      ],
+      "variations": 72,
+      "first_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "e6",
+        "Nc3",
+        "c6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Semi-Slav Defense Accepted",
+      "slug": "semi-slav-defense-accepted",
+      "eco": [
+        "D44"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "c6",
+        "Nf3",
+        "Nf6",
+        "Nc3",
+        "e6",
+        "Bg5",
+        "dxc4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Sicilian Defense",
+      "slug": "sicilian-defense",
+      "eco": [
+        "B20",
+        "B21",
+        "B22",
+        "B23",
+        "B24",
+        "B25",
+        "B26",
+        "B27",
+        "B28",
+        "B29",
+        "B30",
+        "B31",
+        "B32",
+        "B33",
+        "B34",
+        "B35",
+        "B36",
+        "B37",
+        "B38",
+        "B39",
+        "B40",
+        "B41",
+        "B42",
+        "B43",
+        "B44",
+        "B45",
+        "B46",
+        "B47",
+        "B48",
+        "B49",
+        "B50",
+        "B51",
+        "B52",
+        "B53",
+        "B54",
+        "B55",
+        "B56",
+        "B57",
+        "B58",
+        "B59",
+        "B60",
+        "B61",
+        "B62",
+        "B63",
+        "B64",
+        "B65",
+        "B66",
+        "B67",
+        "B68",
+        "B69",
+        "B70",
+        "B71",
+        "B72",
+        "B73",
+        "B74",
+        "B75",
+        "B76",
+        "B77",
+        "B78",
+        "B79",
+        "B80",
+        "B81",
+        "B82",
+        "B83",
+        "B84",
+        "B85",
+        "B86",
+        "B87",
+        "B88",
+        "B89",
+        "B90",
+        "B91",
+        "B92",
+        "B93",
+        "B94",
+        "B95",
+        "B96",
+        "B97",
+        "B98",
+        "B99"
+      ],
+      "variations": 400,
+      "first_moves": [
+        "e4",
+        "c5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Slav Defense",
+      "slug": "slav-defense",
+      "eco": [
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D19"
+      ],
+      "variations": 52,
+      "first_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "c6"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Slav Indian",
+      "slug": "slav-indian",
+      "eco": [
+        "A40",
+        "A50"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Sodium Attack",
+      "slug": "sodium-attack",
+      "eco": [
+        "A00"
+      ],
+      "variations": 4,
+      "first_moves": [
+        "Na3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "St. George Defense",
+      "slug": "st-george-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 4,
+      "first_moves": [
+        "e4",
+        "a6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Tarrasch Defense",
+      "slug": "tarrasch-defense",
+      "eco": [
+        "D32",
+        "D33",
+        "D34"
+      ],
+      "variations": 27,
+      "first_moves": [
+        "d4",
+        "d5",
+        "c4",
+        "e6",
+        "Nc3",
+        "c5"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Three Knights Opening",
+      "slug": "three-knights-opening",
+      "eco": [
+        "C46"
+      ],
+      "variations": 6,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Torre Attack",
+      "slug": "torre-attack",
+      "eco": [
+        "A46",
+        "A48"
+      ],
+      "variations": 6,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "Bg5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Trompowsky Attack",
+      "slug": "trompowsky-attack",
+      "eco": [
+        "A45"
+      ],
+      "variations": 10,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Bg5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Valencia Opening",
+      "slug": "valencia-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d3",
+        "e5",
+        "Nd2"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Van Geet Opening",
+      "slug": "van-geet-opening",
+      "eco": [
+        "A00",
+        "B00",
+        "B01",
+        "C31"
+      ],
+      "variations": 33,
+      "first_moves": [
+        "Nc3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Van't Kruijs Opening",
+      "slug": "van-t-kruijs-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 5,
+      "first_moves": [
+        "e3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Vienna Gambit, with Max Lange Defense",
+      "slug": "vienna-gambit-with-max-lange-defense",
+      "eco": [
+        "C25"
+      ],
+      "variations": 15,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Vienna Game",
+      "slug": "vienna-game",
+      "eco": [
+        "C25",
+        "C26",
+        "C27",
+        "C28",
+        "C29"
+      ],
+      "variations": 41,
+      "first_moves": [
+        "e4",
+        "e5",
+        "Nc3"
+      ],
+      "curated": true
+    },
+    {
+      "family": "Vulture Defense",
+      "slug": "vulture-defense",
+      "eco": [
+        "A56"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "Ne4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Wade Defense",
+      "slug": "wade-defense",
+      "eco": [
+        "A41"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "d6",
+        "Nf3",
+        "Bg4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Ware Defense",
+      "slug": "ware-defense",
+      "eco": [
+        "B00"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "e4",
+        "a5"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Ware Opening",
+      "slug": "ware-opening",
+      "eco": [
+        "A00"
+      ],
+      "variations": 7,
+      "first_moves": [
+        "a4"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Yusupov-Rubinstein System",
+      "slug": "yusupov-rubinstein-system",
+      "eco": [
+        "A46"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "e3"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Zaire Defense",
+      "slug": "zaire-defense",
+      "eco": [
+        "A40"
+      ],
+      "variations": 1,
+      "first_moves": [
+        "d4",
+        "Nc6",
+        "d5",
+        "Nb8",
+        "e4",
+        "Nf6",
+        "e5",
+        "Ng8"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Zukertort Defense",
+      "slug": "zukertort-defense",
+      "eco": [
+        "A04"
+      ],
+      "variations": 2,
+      "first_moves": [
+        "Nf3",
+        "Nh6",
+        "d4",
+        "g6"
+      ],
+      "curated": false
+    },
+    {
+      "family": "Zukertort Opening",
+      "slug": "zukertort-opening",
+      "eco": [
+        "A04",
+        "A05",
+        "A06",
+        "A08",
+        "A41"
+      ],
+      "variations": 47,
+      "first_moves": [
+        "Nf3"
+      ],
+      "curated": false
+    }
+  ]
+}

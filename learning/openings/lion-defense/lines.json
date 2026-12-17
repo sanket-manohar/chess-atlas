@@ -1,0 +1,166 @@
+{
+  "family": "Lion Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Lion Defense: Lion's Jaw",
+      "variation": "Lion's Jaw",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "f3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "f2f3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/5P2/PPP3PP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "B07",
+      "name": "Lion Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7"
+      ],
+      "epd": "r1bqkb1r/pppnpppp/3p1n2/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B07",
+      "name": "Lion Defense: Anti-Philidor",
+      "variation": "Anti-Philidor",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "f4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f2f4"
+      ],
+      "epd": "r1bqkb1r/pppnpppp/3p1n2/8/3PPP2/2N5/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B07",
+      "name": "Lion Defense: Bayonet Attack",
+      "variation": "Bayonet Attack",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "g2g4"
+      ],
+      "epd": "r1bqkb1r/pppnpppp/3p1n2/8/3PP1P1/2N5/PPP2P1P/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B07",
+      "name": "Lion Defense: Anti-Philidor, Lion's Cave",
+      "variation": "Anti-Philidor, Lion's Cave",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "f4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f2f4",
+        "e7e5"
+      ],
+      "epd": "r1bqkb1r/pppn1ppp/3p1n2/4p3/3PPP2/2N5/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B07",
+      "name": "Lion Defense: Anti-Philidor, Lion's Cave, Lion Claw Gambit",
+      "variation": "Anti-Philidor, Lion's Cave, Lion Claw Gambit",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "f4",
+        "e5",
+        "Nf3",
+        "exd4",
+        "Qxd4",
+        "c6",
+        "Bc4",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f2f4",
+        "e7e5",
+        "g1f3",
+        "e5d4",
+        "d1d4",
+        "c7c6",
+        "f1c4",
+        "d6d5"
+      ],
+      "epd": "r1bqkb1r/pp1n1ppp/2p2n2/3p4/2BQPP2/2N2N2/PPP3PP/R1B1K2R w KQkq -",
+      "plies": 14
+    }
+  ]
+}

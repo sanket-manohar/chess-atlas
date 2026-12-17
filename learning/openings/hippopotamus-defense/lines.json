@@ -1,0 +1,44 @@
+{
+  "family": "Hippopotamus Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Hippopotamus Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "Nh6"
+      ],
+      "uci": [
+        "e2e4",
+        "g8h6"
+      ],
+      "epd": "rnbqkb1r/pppppppp/7n/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B00",
+      "name": "Hippopotamus Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "Nh6",
+        "d4",
+        "g6",
+        "c4",
+        "f6"
+      ],
+      "uci": [
+        "e2e4",
+        "g8h6",
+        "d2d4",
+        "g7g6",
+        "c2c4",
+        "f7f6"
+      ],
+      "epd": "rnbqkb1r/ppppp2p/5ppn/8/2PPP3/8/PP3PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    }
+  ]
+}

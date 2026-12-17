@@ -1,0 +1,23 @@
+{
+  "family": "Bongcloud Attack",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C20",
+      "name": "Bongcloud Attack",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Ke2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "e1e2"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPPKPPP/RNBQ1BNR b kq -",
+      "plies": 3
+    }
+  ]
+}

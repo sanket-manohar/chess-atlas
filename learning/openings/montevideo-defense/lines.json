@@ -1,0 +1,25 @@
+{
+  "family": "Montevideo Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Montevideo Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nc6",
+        "d5",
+        "Nb8"
+      ],
+      "uci": [
+        "d2d4",
+        "b8c6",
+        "d4d5",
+        "c6b8"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/3P4/8/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    }
+  ]
+}

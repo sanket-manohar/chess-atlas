@@ -1,0 +1,814 @@
+{
+  "family": "King's Pawn Game",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "King's Pawn Game",
+      "variation": "Main line",
+      "san": [
+        "e4"
+      ],
+      "uci": [
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Alapin Opening",
+      "variation": "Alapin Opening",
+      "san": [
+        "e4",
+        "e5",
+        "Ne2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1e2"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPPNPPP/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: King's Head Opening",
+      "variation": "King's Head Opening",
+      "san": [
+        "e4",
+        "e5",
+        "f3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5P2/PPPP2PP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Leonardis Variation",
+      "variation": "Leonardis Variation",
+      "san": [
+        "e4",
+        "e5",
+        "d3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/3P4/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: MacLeod Attack",
+      "variation": "MacLeod Attack",
+      "san": [
+        "e4",
+        "e5",
+        "c3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/2P5/PP1P1PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Mengarini's Opening",
+      "variation": "Mengarini's Opening",
+      "san": [
+        "e4",
+        "e5",
+        "a3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "a2a3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/P7/1PPP1PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Napoleon Attack",
+      "variation": "Napoleon Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Qf3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d1f3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5Q2/PPPP1PPP/RNB1KBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Tortoise Opening",
+      "variation": "Tortoise Opening",
+      "san": [
+        "e4",
+        "e5",
+        "Bd3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f1d3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/3B4/PPPP1PPP/RNBQK1NR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Wayward Queen Attack",
+      "variation": "Wayward Queen Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Qh5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d1h5"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p2Q/4P3/8/PPPP1PPP/RNB1KBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Bavarian Gambit",
+      "variation": "Bavarian Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "c4",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "c2c4",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/2P1P3/8/PP1P1PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Beyer Gambit",
+      "variation": "Beyer Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: Busch-Gass Gambit",
+      "variation": "Busch-Gass Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f8c5"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/2b1p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Clam Variation, King's Gambit Reversed",
+      "variation": "Clam Variation, King's Gambit Reversed",
+      "san": [
+        "e4",
+        "e5",
+        "d3",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/8/4pp2/4P3/3P4/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: Damiano Defense",
+      "variation": "Damiano Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f6"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/5p2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: Gunderam Gambit",
+      "variation": "Gunderam Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp1p1ppp/2p5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: MacLeod Attack, Lasa Gambit",
+      "variation": "MacLeod Attack, Lasa Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "c3",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "c2c3",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/8/4pp2/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B07",
+      "name": "King's Pawn Game: Maróczy Defense",
+      "variation": "Maróczy Defense",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: McConnell Defense",
+      "variation": "McConnell Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Qf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d8f6"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/5q2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Wayward Queen Attack, Kiddie Countergambit",
+      "variation": "Wayward Queen Attack, Kiddie Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "Qh5",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d1h5",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p2Q/4P3/8/PPPP1PPP/RNB1KBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C44",
+      "name": "King's Pawn Game: Dresden Opening",
+      "variation": "Dresden Opening",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/2P1P3/5N2/PP1P1PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: King's Head Opening",
+      "variation": "King's Head Opening",
+      "san": [
+        "e4",
+        "e5",
+        "f3",
+        "Nf6",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f3",
+        "g8f6",
+        "b1c3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N2P2/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C44",
+      "name": "King's Pawn Game: Pachman Wing Gambit",
+      "variation": "Pachman Wing Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "b4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "b2b4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/1P2P3/5N2/P1PP1PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C44",
+      "name": "King's Pawn Game: Tayler Opening",
+      "variation": "Tayler Opening",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Be2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1e2"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPPBPPP/RNBQK2R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: Busch-Gass Gambit, Chiodini Gambit",
+      "variation": "Busch-Gass Gambit, Chiodini Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Bc5",
+        "Nxe5",
+        "Nc6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f8c5",
+        "f3e5",
+        "b8c6"
+      ],
+      "epd": "r1bqk1nr/pppp1ppp/2n5/2b1N3/4P3/8/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Clam Variation, Radisch Gambit",
+      "variation": "Clam Variation, Radisch Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "d3",
+        "Nf6",
+        "f4",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "g8f6",
+        "f2f4",
+        "f8c5"
+      ],
+      "epd": "rnbqk2r/pppp1ppp/5n2/2b1p3/4PP2/3P4/PPP3PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: Gunderam Defense, Gunderam Gambit",
+      "variation": "Gunderam Defense, Gunderam Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Qe7",
+        "Bc4",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d8e7",
+        "f1c4",
+        "f7f5"
+      ],
+      "epd": "rnb1kbnr/ppppq1pp/8/4pp2/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: MacLeod Attack, Norwalde Gambit",
+      "variation": "MacLeod Attack, Norwalde Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "c3",
+        "d5",
+        "Qh5",
+        "Bd6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "c2c3",
+        "d7d5",
+        "d1h5",
+        "f8d6"
+      ],
+      "epd": "rnbqk1nr/ppp2ppp/3b4/3pp2Q/4P3/2P5/PP1P1PPP/RNB1KBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Philidor Gambit",
+      "variation": "Philidor Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "d6",
+        "dxe5",
+        "Bd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "d7d6",
+        "d4e5",
+        "c8d7"
+      ],
+      "epd": "rn1qkbnr/pppb1ppp/3p4/4P3/4P3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: La Bourdonnais Gambit",
+      "variation": "La Bourdonnais Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Qf6",
+        "Bc4",
+        "Qg6",
+        "O-O"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d8f6",
+        "f1c4",
+        "f6g6",
+        "e1g1"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/6q1/4p3/2B1P3/5N2/PPPP1PPP/RNBQ1RK1 b kq -",
+      "plies": 7
+    },
+    {
+      "eco": "C44",
+      "name": "King's Pawn Game: Schulze-Müller Gambit",
+      "variation": "Schulze-Müller Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nxe5",
+        "Nxe5",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f3e5",
+        "c6e5",
+        "d2d4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/8/4n3/3PP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C44",
+      "name": "King's Pawn Game: Tayler Opening",
+      "variation": "Tayler Opening",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Be2",
+        "Nf6",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1e2",
+        "g8f6",
+        "d2d4"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4p3/3PP3/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: Damiano Defense, Damiano Gambit, Chigorin Gambit",
+      "variation": "Damiano Defense, Damiano Gambit, Chigorin Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f6",
+        "Nxe5",
+        "Qe7",
+        "Nf3",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f6",
+        "f3e5",
+        "d8e7",
+        "e5f3",
+        "d7d5"
+      ],
+      "epd": "rnb1kbnr/ppp1q1pp/5p2/3p4/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Weber Gambit",
+      "variation": "Weber Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "d3",
+        "d5",
+        "exd5",
+        "c6",
+        "dxc6",
+        "Nxc6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d3",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "d5c6",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pp3ppp/2n5/4p3/8/3P4/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C44",
+      "name": "King's Pawn Game: Tayler Opening, Basman Gambit",
+      "variation": "Tayler Opening, Basman Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Be2",
+        "Nf6",
+        "d4",
+        "exd4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1e2",
+        "g8f6",
+        "d2d4",
+        "e5d4",
+        "e4e5"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4P3/3p4/5N2/PPP1BPPP/RNBQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C44",
+      "name": "King's Pawn Game: Tayler Opening, Inverted Hanham",
+      "variation": "Tayler Opening, Inverted Hanham",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Be2",
+        "Nf6",
+        "d3",
+        "d5",
+        "Nbd2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1e2",
+        "g8f6",
+        "d2d3",
+        "d7d5",
+        "b1d2"
+      ],
+      "epd": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/4P3/3P1N2/PPPNBPPP/R1BQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C40",
+      "name": "King's Pawn Game: Damiano Defense, Damiano Gambit",
+      "variation": "Damiano Defense, Damiano Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f6",
+        "Nxe5",
+        "fxe5",
+        "Qh5+",
+        "g6",
+        "Qxe5+",
+        "Qe7",
+        "Qxh8"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f6",
+        "f3e5",
+        "f6e5",
+        "d1h5",
+        "g7g6",
+        "h5e5",
+        "d8e7",
+        "e5h8"
+      ],
+      "epd": "rnb1kbnQ/ppppq2p/6p1/8/4P3/8/PPPP1PPP/RNB1KB1R b KQq -",
+      "plies": 11
+    },
+    {
+      "eco": "C20",
+      "name": "King's Pawn Game: Wayward Queen Attack, Mellon Gambit",
+      "variation": "Wayward Queen Attack, Mellon Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Qh5",
+        "Nc6",
+        "Bc4",
+        "Nh6",
+        "d3",
+        "g6",
+        "Qf3",
+        "f6",
+        "Ne2",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d1h5",
+        "b8c6",
+        "f1c4",
+        "g8h6",
+        "d2d3",
+        "g7g6",
+        "h5f3",
+        "f7f6",
+        "g1e2",
+        "d7d5"
+      ],
+      "epd": "r1bqkb1r/ppp4p/2n2ppn/3pp3/2B1P3/3P1Q2/PPP1NPPP/RNB1K2R w KQkq -",
+      "plies": 12
+    }
+  ]
+}

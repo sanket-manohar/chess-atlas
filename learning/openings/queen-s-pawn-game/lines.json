@@ -1,0 +1,1972 @@
+{
+  "family": "Queen's Pawn Game",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Queen's Pawn Game",
+      "variation": "Main line",
+      "san": [
+        "d4"
+      ],
+      "uci": [
+        "d2d4"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A41",
+      "name": "Queen's Pawn Game",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/3p4/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A40",
+      "name": "Queen's Pawn Game: Modern Defense",
+      "variation": "Modern Defense",
+      "san": [
+        "d4",
+        "g6"
+      ],
+      "uci": [
+        "d2d4",
+        "g7g6"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/6p1/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P4/4P3/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Accelerated London System",
+      "variation": "Accelerated London System",
+      "san": [
+        "d4",
+        "d5",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c1f4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation",
+      "variation": "Chigorin Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P4/2N5/PPP1PPPP/R1BQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Levitsky Attack",
+      "variation": "Levitsky Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c1g5"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p2B1/3P4/8/PPP1PPPP/RN1QKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Mason Attack",
+      "variation": "Mason Attack",
+      "san": [
+        "d4",
+        "d5",
+        "f4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "f2f4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P1P2/8/PPP1P1PP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Zukertort Variation",
+      "variation": "Zukertort Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Zurich Gambit",
+      "variation": "Zurich Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P2P1/8/PPP1PP1P/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "e3",
+        "Nf6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/4P3/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit",
+      "variation": "Accelerated London System, Steinitz Countergambit",
+      "san": [
+        "d4",
+        "d5",
+        "Bf4",
+        "c5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c1f4",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A40",
+      "name": "Queen's Pawn Game: Anglo-Slav Opening",
+      "variation": "Anglo-Slav Opening",
+      "san": [
+        "d4",
+        "c6",
+        "c4",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "c7c6",
+        "c2c4",
+        "d7d6"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/2pp4/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Anti-Torre",
+      "variation": "Anti-Torre",
+      "san": [
+        "Nf3",
+        "d5",
+        "d4",
+        "Bg4"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "d2d4",
+        "c8g4"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/3p4/3P2b1/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A45",
+      "name": "Queen's Pawn Game: Chigorin Variation",
+      "variation": "Chigorin Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nc3",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "d7d5"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation",
+      "variation": "Chigorin Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3",
+        "e6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "e7e6"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/4p3/3p4/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Chigorin Variation",
+      "variation": "Chigorin Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/ppp1pppp/2n5/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation, Alburt Defense",
+      "variation": "Chigorin Variation, Alburt Defense",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3",
+        "Bf5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "c8f5"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/3p1b2/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation, Anti-Veresov",
+      "variation": "Chigorin Variation, Anti-Veresov",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3",
+        "Bg4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "c8g4"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/3p4/3P2b1/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation, Irish Gambit",
+      "variation": "Chigorin Variation, Irish Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3",
+        "c5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation, Shaviliuk Gambit",
+      "variation": "Chigorin Variation, Shaviliuk Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation, Shropshire Defense",
+      "variation": "Chigorin Variation, Shropshire Defense",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3",
+        "h5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "h7h5"
+      ],
+      "epd": "rnbqkbnr/ppp1ppp1/8/3p3p/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Krause Variation",
+      "variation": "Krause Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "c5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Levitsky Attack, Welling Variation",
+      "variation": "Levitsky Attack, Welling Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Bg5",
+        "Bg4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c1g5",
+        "c8g4"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/3p2B1/3P2b1/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A41",
+      "name": "Queen's Pawn Game: Rossolimo Variation",
+      "variation": "Rossolimo Variation",
+      "san": [
+        "d4",
+        "d6",
+        "Nf3",
+        "g6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "g7g6"
+      ],
+      "epd": "rnbqkbnr/ppp1pp1p/3p2p1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Symmetrical Variation",
+      "variation": "Symmetrical Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A80",
+      "name": "Queen's Pawn Game: Veresov Attack, Dutch System",
+      "variation": "Veresov Attack, Dutch System",
+      "san": [
+        "d4",
+        "f5",
+        "Nc3",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "b1c3",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp1p1pp/8/3p1p2/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted",
+      "variation": "Accelerated London System, Steinitz Countergambit Accepted",
+      "san": [
+        "d4",
+        "d5",
+        "Bf4",
+        "c5",
+        "dxc5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c1f4",
+        "c7c5",
+        "d4c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2Pp4/5B2/8/PPP1PPPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit, Morris Countergambit",
+      "variation": "Accelerated London System, Steinitz Countergambit, Morris Countergambit",
+      "san": [
+        "d4",
+        "d5",
+        "Bf4",
+        "c5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c1f4",
+        "c7c5",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/3PPB2/8/PPP2PPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D04",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/4PN2/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Hübsch Gambit",
+      "variation": "Hübsch Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nc3",
+        "d5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "d7d5",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A43",
+      "name": "Queen's Pawn Game: Liedmann Gambit",
+      "variation": "Liedmann Gambit",
+      "san": [
+        "d4",
+        "c5",
+        "c4",
+        "cxd4",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "c7c5",
+        "c2c4",
+        "c5d4",
+        "e2e3"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/8/8/2Pp4/4P3/PP3PPP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: London System",
+      "variation": "London System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: London System, with e6",
+      "variation": "London System, with e6",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "e6",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "e7e6",
+        "c1f4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/4p3/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Stonewall Attack",
+      "variation": "Stonewall Attack",
+      "san": [
+        "d4",
+        "d5",
+        "e3",
+        "Nf6",
+        "Bd3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e3",
+        "g8f6",
+        "f1d3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/3BP3/PPP2PPP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
+      "variation": "Symmetrical Variation, Pseudo-Catalan",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "g3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "g2g3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/5NP1/PPP1PP1P/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A45",
+      "name": "Queen's Pawn Game: Veresov, Richter Attack",
+      "variation": "Veresov, Richter Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "f3",
+        "d5",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "f2f3",
+        "d7d5",
+        "b1c3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/2N2P2/PPP1P1PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Accelerated London System, Steinitz Countergambit, Morris Countergambit Accepted",
+      "variation": "Accelerated London System, Steinitz Countergambit, Morris Countergambit Accepted",
+      "san": [
+        "d4",
+        "d5",
+        "Bf4",
+        "c5",
+        "e4",
+        "dxe4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c1f4",
+        "c7c5",
+        "e2e4",
+        "d5e4"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2p5/3PpB2/8/PPP2PPP/RN1QKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D00",
+      "name": "Queen's Pawn Game: Chigorin Variation, Fianchetto Defense",
+      "variation": "Chigorin Variation, Fianchetto Defense",
+      "san": [
+        "d4",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Nc3",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "b1c3",
+        "d7d5"
+      ],
+      "epd": "rnbqk1nr/ppp1ppbp/6p1/3p4/3P4/2N2N2/PPP1PPPP/R1BQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "e7e6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D04",
+      "name": "Queen's Pawn Game: Colle System, Anti-Colle",
+      "variation": "Colle System, Anti-Colle",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "Bf5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "c8f5"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/3p1b2/3P4/4PN2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: London System, with e6",
+      "variation": "London System, with e6",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "e6",
+        "Bf4",
+        "Nf6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "e7e6",
+        "c1f4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P1B2/5N2/PPP1PPPP/RN1QKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack, Gossip Variation",
+      "variation": "Torre Attack, Gossip Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "Ne4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "f6e4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/8/3p2B1/3Pn3/5N2/PPP1PPPP/RN1QKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack, Grünfeld Variation",
+      "variation": "Torre Attack, Grünfeld Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "g6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/5N2/PPP1PPPP/RN1QKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Zilbermints Countergambit",
+      "variation": "Zilbermints Countergambit",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "c4",
+        "b5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c2c4",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p1p1pppp/5n2/1p1p4/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A48",
+      "name": "Queen's Pawn Game: Barry Attack",
+      "variation": "Barry Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Nc3",
+        "d5",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/5np1/3p4/3P1B2/2N2N2/PPP1PPPP/R2QKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Chandler Gambit",
+      "variation": "Chandler Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "c5",
+        "g3",
+        "cxd4",
+        "Bg2"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "c7c5",
+        "g2g3",
+        "c5d4",
+        "f1g2"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/3p4/3p4/5NP1/PPP1PPBP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6",
+        "Bd3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "e7e6",
+        "f1d3"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/3BPN2/PPP2PPP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6",
+        "b3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "e7e6",
+        "b2b3"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/3p4/3P4/1P2PN2/P1P2PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: London System",
+      "variation": "London System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bf4",
+        "c5",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/5n2/2pp4/3P1B2/4PN2/PPP2PPP/RN1QKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack, Grünfeld Variation",
+      "variation": "Torre Attack, Grünfeld Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "g6",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "g7g6",
+        "e2e3"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/5np1/3p2B1/3P4/4PN2/PPP2PPP/RN1QKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A46",
+      "name": "Queen's Pawn Game: Veresov Attack, Classical Defense",
+      "variation": "Veresov Attack, Classical Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "Nc3",
+        "d5",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "e7e6",
+        "b1c3",
+        "d7d5",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/3p2B1/3P4/2N2N2/PPP1PPPP/R2QKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A48",
+      "name": "Queen's Pawn Game: Barry Attack",
+      "variation": "Barry Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Nc3",
+        "d5",
+        "Bf4",
+        "Bg7"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/5np1/3p4/3P1B2/2N2N2/PPP1PPPP/R2QKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D04",
+      "name": "Queen's Pawn Game: Colle System, Grünfeld Formation",
+      "variation": "Colle System, Grünfeld Formation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "g6",
+        "Bd3",
+        "Bg7"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "g7g6",
+        "f1d3",
+        "f8g7"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/5np1/3p4/3P4/3BPN2/PPP2PPP/RNBQK2R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Levitsky Attack, Euwe Variation, Modern Line",
+      "variation": "Levitsky Attack, Euwe Variation, Modern Line",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "c6",
+        "Bg5",
+        "h6",
+        "Bh4",
+        "Qb6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "c7c6",
+        "c1g5",
+        "h7h6",
+        "g5h4",
+        "d8b6"
+      ],
+      "epd": "rnb1kbnr/pp2ppp1/1qp4p/3p4/3P3B/5N2/PPP1PPPP/RN1QKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
+      "variation": "Symmetrical Variation, Pseudo-Catalan",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "g3",
+        "c6",
+        "Bg2",
+        "Bg4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "c7c6",
+        "f1g2",
+        "c8g4"
+      ],
+      "epd": "rn1qkb1r/pp2pppp/2p2n2/3p4/3P2b1/5NP1/PPP1PPBP/RNBQK2R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A48",
+      "name": "Queen's Pawn Game: Barry Attack, Tarzan Attack",
+      "variation": "Barry Attack, Tarzan Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Nc3",
+        "d5",
+        "Bf4",
+        "Bg7",
+        "Qd2"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "d1d2"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/5np1/3p4/3P1B2/2N2N2/PPPQPPPP/R3KB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System, Traditional Colle",
+      "variation": "Colle System, Traditional Colle",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "e3",
+        "c5",
+        "Bd3",
+        "d5",
+        "c3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "f1d3",
+        "d7d5",
+        "c2c3"
+      ],
+      "epd": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P4/2PBPN2/PP3PPP/RNBQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: London System",
+      "variation": "London System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bf4",
+        "c5",
+        "e3",
+        "Nc6",
+        "Nbd2"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3",
+        "b8c6",
+        "b1d2"
+      ],
+      "epd": "r1bqkb1r/pp2pppp/2n2n2/2pp4/3P1B2/4PN2/PPPN1PPP/R2QKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "Nbd2"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "b1d2"
+      ],
+      "epd": "rnbqkb1r/pp3ppp/4pn2/2pp2B1/3P4/4PN2/PPPN1PPP/R2QKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "Nbd7",
+        "Bd3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "b8d7",
+        "f1d3"
+      ],
+      "epd": "r1bqkb1r/pppn1ppp/4pn2/3p2B1/3P4/3BPN2/PPP2PPP/RN1QK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Zukertort Variation",
+      "variation": "Zukertort Variation",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "c5",
+        "e3",
+        "Nf6",
+        "Nbd2",
+        "e6",
+        "b3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "c7c5",
+        "e2e3",
+        "g8f6",
+        "b1d2",
+        "e7e6",
+        "b2b3"
+      ],
+      "epd": "rnbqkb1r/pp3ppp/4pn2/2pp4/3P4/1P2PN2/P1PN1PPP/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6",
+        "b3",
+        "c5",
+        "Bb2",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "e7e6",
+        "b2b3",
+        "c7c5",
+        "c1b2",
+        "b8c6"
+      ],
+      "epd": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P4/1P2PN2/PBP2PPP/RN1QKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: London System, Pterodactyl Variation",
+      "variation": "London System, Pterodactyl Variation",
+      "san": [
+        "d4",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Bf4",
+        "c5",
+        "c3",
+        "cxd4",
+        "cxd4",
+        "Qa5+"
+      ],
+      "uci": [
+        "d2d4",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "c1f4",
+        "c7c5",
+        "c2c3",
+        "c5d4",
+        "c3d4",
+        "d8a5"
+      ],
+      "epd": "rnb1k1nr/pp1pppbp/6p1/q7/3P1B2/5N2/PP2PPPP/RN1QKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: Symmetrical Variation, Pseudo-Catalan",
+      "variation": "Symmetrical Variation, Pseudo-Catalan",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "c6",
+        "Bg2",
+        "Nf6",
+        "O-O",
+        "Bg4",
+        "d4",
+        "e6"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c7c6",
+        "f1g2",
+        "g8f6",
+        "e1g1",
+        "c8g4",
+        "d2d4",
+        "e7e6"
+      ],
+      "epd": "rn1qkb1r/pp3ppp/2p1pn2/3p4/3P2b1/5NP1/PPP1PPBP/RNBQ1RK1 w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "c3",
+        "Nbd7"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "c2c3",
+        "b8d7"
+      ],
+      "epd": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2P1PN2/PP3PPP/RN1QKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "c3",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "c2c3",
+        "b8c6"
+      ],
+      "epd": "r1bqkb1r/pp3ppp/2n1pn2/2pp2B1/3P4/2P1PN2/PP3PPP/RN1QKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "A46",
+      "name": "Queen's Pawn Game: Torre Attack, Breyer Variation",
+      "variation": "Torre Attack, Breyer Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "Bg5",
+        "d5",
+        "e3",
+        "c5",
+        "c3",
+        "Qb6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "e7e6",
+        "c1g5",
+        "d7d5",
+        "e2e3",
+        "c7c5",
+        "c2c3",
+        "d8b6"
+      ],
+      "epd": "rnb1kb1r/pp3ppp/1q2pn2/2pp2B1/3P4/2P1PN2/PP3PPP/RN1QKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "A48",
+      "name": "Queen's Pawn Game: Torre Attack, Grünfeld Variation, Main Line",
+      "variation": "Torre Attack, Grünfeld Variation, Main Line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bg5",
+        "Bg7",
+        "Nbd2",
+        "d5",
+        "e3",
+        "O-O"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "c1g5",
+        "f8g7",
+        "b1d2",
+        "d7d5",
+        "e2e3",
+        "e8g8"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/5np1/3p2B1/3P4/4PN2/PPPN1PPP/R2QKB1R w KQ -",
+      "plies": 10
+    },
+    {
+      "eco": "A48",
+      "name": "Queen's Pawn Game: Barry Attack, Grünfeld Variation",
+      "variation": "Barry Attack, Grünfeld Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Nc3",
+        "d5",
+        "Bf4",
+        "Bg7",
+        "e3",
+        "O-O",
+        "Be2"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "e8g8",
+        "f1e2"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/5np1/3p4/3P1B2/2N1PN2/PPP1BPPP/R2QK2R b KQ -",
+      "plies": 11
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6",
+        "b3",
+        "c5",
+        "Bb2",
+        "Nc6",
+        "Bd3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "e7e6",
+        "b2b3",
+        "c7c5",
+        "c1b2",
+        "b8c6",
+        "f1d3"
+      ],
+      "epd": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P4/1P1BPN2/PBP2PPP/RN1QK2R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6",
+        "b3",
+        "c5",
+        "Bb2",
+        "Nc6",
+        "Nbd2"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "e2e3",
+        "e7e6",
+        "b2b3",
+        "c7c5",
+        "c1b2",
+        "b8c6",
+        "b1d2"
+      ],
+      "epd": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P4/1P2PN2/PBPN1PPP/R2QKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "D02",
+      "name": "Queen's Pawn Game: London System",
+      "variation": "London System",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bf4",
+        "c5",
+        "e3",
+        "Nc6",
+        "Nbd2",
+        "e6",
+        "c3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3",
+        "b8c6",
+        "b1d2",
+        "e7e6",
+        "c2c3"
+      ],
+      "epd": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2P1PN2/PP1N1PPP/R2QKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "Nbd2",
+        "Nc6",
+        "c3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "b1d2",
+        "b8c6",
+        "c2c3"
+      ],
+      "epd": "r1bqkb1r/pp3ppp/2n1pn2/2pp2B1/3P4/2P1PN2/PP1N1PPP/R2QKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "c3",
+        "Nbd7",
+        "Nbd2"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "c2c3",
+        "b8d7",
+        "b1d2"
+      ],
+      "epd": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2P1PN2/PP1N1PPP/R2QKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "c3",
+        "Nc6",
+        "Bd3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "c2c3",
+        "b8c6",
+        "f1d3"
+      ],
+      "epd": "r1bqkb1r/pp3ppp/2n1pn2/2pp2B1/3P4/2PBPN2/PP3PPP/RN1QK2R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "Nbd2",
+        "Be7",
+        "c3",
+        "Nbd7",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "b1d2",
+        "f8e7",
+        "c2c3",
+        "b8d7",
+        "e2e3"
+      ],
+      "epd": "r1bqk2r/pppnbppp/4pn2/3p2B1/3P4/2P1PN2/PP1N1PPP/R2QKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "c3",
+        "Nbd7",
+        "Nbd2",
+        "Bd6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "c2c3",
+        "b8d7",
+        "b1d2",
+        "f8d6"
+      ],
+      "epd": "r1bqk2r/pp1n1ppp/3bpn2/2pp2B1/3P4/2P1PN2/PP1N1PPP/R2QKB1R w KQkq -",
+      "plies": 12
+    },
+    {
+      "eco": "D03",
+      "name": "Queen's Pawn Game: Torre Attack",
+      "variation": "Torre Attack",
+      "san": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e3",
+        "c5",
+        "c3",
+        "Nbd7",
+        "Nbd2",
+        "Be7"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "c7c5",
+        "c2c3",
+        "b8d7",
+        "b1d2",
+        "f8e7"
+      ],
+      "epd": "r1bqk2r/pp1nbppp/4pn2/2pp2B1/3P4/2P1PN2/PP1N1PPP/R2QKB1R w KQkq -",
+      "plies": 12
+    },
+    {
+      "eco": "D05",
+      "name": "Queen's Pawn Game: Colle System",
+      "variation": "Colle System",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "e3",
+        "b6",
+        "Bd3",
+        "Bb7",
+        "O-O",
+        "c5",
+        "b3",
+        "Be7",
+        "Bb2",
+        "O-O",
+        "Nbd2",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "e7e6",
+        "e2e3",
+        "b7b6",
+        "f1d3",
+        "c8b7",
+        "e1g1",
+        "c7c5",
+        "b2b3",
+        "f8e7",
+        "c1b2",
+        "e8g8",
+        "b1d2",
+        "d7d5"
+      ],
+      "epd": "rn1q1rk1/pb2bppp/1p2pn2/2pp4/3P4/1P1BPN2/PBPN1PPP/R2Q1RK1 w - -",
+      "plies": 16
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "family": "Polish Opening, with d5",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Polish Opening, with d5",
+      "variation": "Main line",
+      "san": [
+        "b4",
+        "d5"
+      ],
+      "uci": [
+        "b2b4",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/1P6/8/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening, with d5",
+      "variation": "Main line",
+      "san": [
+        "b4",
+        "d5",
+        "Bb2",
+        "Nf6",
+        "Nf3"
+      ],
+      "uci": [
+        "b2b4",
+        "d7d5",
+        "c1b2",
+        "g8f6",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/1P6/5N2/PBPPPPPP/RN1QKB1R b KQkq -",
+      "plies": 5
+    }
+  ]
+}

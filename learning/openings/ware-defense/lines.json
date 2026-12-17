@@ -1,0 +1,40 @@
+{
+  "family": "Ware Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Ware Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "a5"
+      ],
+      "uci": [
+        "e2e4",
+        "a7a5"
+      ],
+      "epd": "rnbqkbnr/1ppppppp/8/p7/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B00",
+      "name": "Ware Defense: Snagglepuss Defense",
+      "variation": "Snagglepuss Defense",
+      "san": [
+        "e4",
+        "a5",
+        "d4",
+        "Nc6"
+      ],
+      "uci": [
+        "e2e4",
+        "a7a5",
+        "d2d4",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/1ppppppp/2n5/p7/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    }
+  ]
+}

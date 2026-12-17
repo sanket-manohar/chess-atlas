@@ -1,0 +1,387 @@
+{
+  "Italian Game": {
+    "level": "Beginner to advanced",
+    "idea": "White develops the bishop to c4, aiming at Black's weakest square, f7. It is one of the oldest openings and teaches the classical goals: develop quickly, control the centre with pawns, castle early.",
+    "plans": [
+      "Prepare d2-d4 with c2-c3 to build a big pawn centre (Giuoco Piano).",
+      "In the slow Giuoco Pianissimo (d2-d3), manoeuvre a knight Nb1-d2-f1-g3 and expand with a4/b4.",
+      "Black often answers with ...Bc5 or ...Nf6 (Two Knights Defence) and fights for d5 later with ...d5."
+    ],
+    "traps": [
+      "After 3...Nf6 4.Ng5 White attacks f7; Black usually plays 4...d5. The greedy 4.Ng5 d5 5.exd5 Nxd5? allows the Fried Liver attack 6.Nxf7.",
+      "Legal's mate patterns appear when Black pins the f3-knight too early and White can sacrifice the queen."
+    ]
+  },
+  "Ruy Lopez": {
+    "level": "Intermediate to advanced",
+    "idea": "3.Bb5 attacks the knight that defends e5. White does not win the pawn at once, but builds long-term pressure on the centre. The Ruy Lopez (Spanish) has been a main battleground in world championship matches for over a century.",
+    "plans": [
+      "White: c3 and d4 to build a strong centre, then manoeuvre Nb1-d2-f1-g3 toward the kingside.",
+      "Black: the Morphy Defence 3...a6 and ...b5 gain space on the queenside; the Berlin 3...Nf6 aims for a solid endgame.",
+      "The Marshall Attack (...d5 sacrificing a pawn) gives Black fast piece play against White's king."
+    ],
+    "traps": [
+      "Noah's Ark trap: after ...b5 and ...c5-c4, a careless white bishop on b3 can be trapped by pawns.",
+      "Taking on e5 too early (Bxc6 and Nxe5) often fails to ...Qd4 or ...Qg5 forks."
+    ]
+  },
+  "Sicilian Defense": {
+    "level": "Intermediate to advanced",
+    "idea": "1...c5 fights for d4 from the side instead of copying White. The position becomes unbalanced: Black usually gets the half-open c-file and an extra central pawn, White gets space and attacking chances. It is the most popular reply to 1.e4 at top level.",
+    "plans": [
+      "Open Sicilian (2.Nf3 and 3.d4): White trades the d-pawn for the c-pawn and often castles long to storm the kingside.",
+      "Black counter-attacks on the queenside with ...a6, ...b5 and pressure on the c-file.",
+      "Main systems: Najdorf (...a6), Dragon (...g6), Sveshnikov (...e5), Scheveningen (...e6, ...d6), Taimanov and Kan (...e6)."
+    ],
+    "traps": [
+      "In the Dragon, the Yugoslav Attack (Be3, Qd2, f3, O-O-O, h4-h5) is a fast mating attack; Black must counter-attack in time.",
+      "The Alapin (2.c3) and Smith-Morra Gambit (2.d4 cxd4 3.c3) avoid the main lines; Black should know a simple antidote."
+    ]
+  },
+  "French Defense": {
+    "level": "Beginner to advanced",
+    "idea": "1...e6 and 2...d5 build a solid pawn chain. Black accepts a cramped position and a passive light-squared bishop in return for a firm centre and clear counter-play against White's pawn chain.",
+    "plans": [
+      "Black attacks the base of White's chain with ...c5 and sometimes ...f6.",
+      "In the Advance Variation (3.e5) White gains space; Black hits d4 with ...c5, ...Nc6, ...Qb6.",
+      "Main lines: Winawer (3.Nc3 Bb4), Classical (3.Nc3 Nf6), Tarrasch (3.Nd2)."
+    ],
+    "traps": [
+      "The bishop on c8 can stay locked in for the whole game; plans with ...b6 and ...Ba6 or ...Bd7-b5 trade it.",
+      "In the Advance, ...Qb6 attacking b2 and d4 at the same time is a common trick."
+    ]
+  },
+  "Caro-Kann Defense": {
+    "level": "Beginner to advanced",
+    "idea": "1...c6 prepares ...d5 while keeping the c8-bishop free. Black gets a sound pawn structure and few weaknesses, which makes it a favourite of players who like solid positions.",
+    "plans": [
+      "Classical: 3.Nc3 dxe4 4.Nxe4 Bf5, developing the bishop outside the pawn chain.",
+      "Against the Advance (3.e5) Black plays ...Bf5, ...e6 and ...c5.",
+      "Endgames are often good for Black thanks to the healthy structure."
+    ],
+    "traps": [
+      "4...Nd7 lines: after 5.Qe2 Ngf6?? 6.Nd6# is a famous smothered mate.",
+      "Developing the bishop to f5 too early in some lines allows Qb3 attacking b7."
+    ]
+  },
+  "Scandinavian Defense": {
+    "level": "Beginner",
+    "idea": "1...d5 challenges e4 at once. After 2.exd5 Qxd5 Black's queen comes out early, but White's lead in development is small and the structure is simple.",
+    "plans": [
+      "The queen usually retreats to a5, d6 or d8 after 3.Nc3.",
+      "Black develops ...Nf6, ...Bf5 or ...Bg4, ...c6 and ...e6 for a sturdy setup."
+    ],
+    "traps": [
+      "Leaving the queen on a5 can get it trapped by b4 or by bishop and knight manoeuvres."
+    ]
+  },
+  "Pirc Defense": {
+    "level": "Intermediate",
+    "idea": "A hypermodern defence: Black lets White build a broad centre with 1...d6, 2...Nf6 and ...g6, then attacks it later with ...e5 or ...c5.",
+    "plans": [
+      "The bishop on g7 is Black's best piece; keep the long diagonal open.",
+      "White's sharpest try is the Austrian Attack with f2-f4."
+    ],
+    "traps": [
+      "If Black waits too long, White's e4-e5 push can cramp Black badly."
+    ]
+  },
+  "Alekhine Defense": {
+    "level": "Intermediate",
+    "idea": "1...Nf6 invites White's pawns forward to attack the knight, hoping they become targets later. A provocative, hypermodern opening.",
+    "plans": [
+      "Black hits the advanced pawns with ...d6, ...c5 or ...f6.",
+      "White can grab space with the Four Pawns Attack or play calmly with the Modern Variation (4.Nf3)."
+    ],
+    "traps": [
+      "The knight can run out of squares if Black is careless after c4 and d5."
+    ]
+  },
+  "Petrov's Defense": {
+    "level": "Intermediate",
+    "idea": "1.e4 e5 2.Nf3 Nf6: Black counter-attacks e4 instead of defending e5. Very solid and symmetrical; popular at the highest level as a drawing weapon.",
+    "plans": [
+      "After 3.Nxe5 Black first plays 3...d6, driving the knight back, and only then takes on e4.",
+      "Positions are balanced; small advantages in development matter."
+    ],
+    "traps": [
+      "3.Nxe5 Nxe4?? 4.Qe2 wins material: if the knight moves, Nc6+ uncovers an attack on the queen."
+    ]
+  },
+  "Scotch Game": {
+    "level": "Beginner to intermediate",
+    "idea": "3.d4 opens the centre at once. White gets free piece play and a space edge; Black gets easy development.",
+    "plans": [
+      "After 3...exd4 4.Nxd4 Black chooses between 4...Bc5 and 4...Nf6.",
+      "The Scotch Gambit (4.Bc4) sacrifices a pawn for quick development."
+    ],
+    "traps": [
+      "In the Scotch Gambit, careless play by Black can lead to quick attacks on f7."
+    ]
+  },
+  "Vienna Game": {
+    "level": "Beginner to intermediate",
+    "idea": "2.Nc3 supports a later f2-f4, giving a King's Gambit style attack with more preparation.",
+    "plans": [
+      "Vienna Gambit: 3.f4 hitting e5.",
+      "Calm lines with g3 and Bg2 lead to positional play."
+    ],
+    "traps": [
+      "The Frankenstein-Dracula Variation (2...Nf6 3.Bc4 Nxe4) leads to wild complications."
+    ]
+  },
+  "King's Gambit Accepted": {
+    "level": "Intermediate",
+    "idea": "2.f4 sacrifices a pawn to open the f-file and pull Black's e-pawn away from the centre. The romantic opening of the 19th century.",
+    "plans": [
+      "White aims for d4, Bc4 and quick castling with pressure on f7.",
+      "Black often tries to keep the extra pawn with ...g5 or returns it with ...d5 for easy development."
+    ],
+    "traps": [
+      "The f2-f7 diagonal and the e1-h4 diagonal (Qh4+) are dangerous for both kings."
+    ]
+  },
+  "King's Gambit Declined": {
+    "level": "Intermediate",
+    "idea": "Black declines the f-pawn, usually with 2...Bc5, which stops White from castling short comfortably.",
+    "plans": [
+      "Black keeps pieces active and targets White's weakened king.",
+      "White aims for c3 and d4 to blunt the c5-bishop."
+    ],
+    "traps": [
+      "2...Bc5 3.fxe5?? Qh4+ wins for Black."
+    ]
+  },
+  "Four Knights Game": {
+    "level": "Beginner",
+    "idea": "Both sides develop knights first. Classical and symmetrical, a great way to learn principles.",
+    "plans": [
+      "Spanish Four Knights (4.Bb5) and Scotch Four Knights (4.d4) are the main lines.",
+      "The Halloween Gambit (4.Nxe5) is a surprise piece sacrifice."
+    ],
+    "traps": [
+      "Copying the opponent's moves for too long can fall into a pin or fork."
+    ]
+  },
+  "Philidor Defense": {
+    "level": "Beginner",
+    "idea": "2...d6 defends e5 with a pawn. Solid but slightly passive; Black aims for a compact setup.",
+    "plans": [
+      "Black keeps the e5 strong point with ...Nd7, ...Be7, ...c6.",
+      "White gains space with d4 and quick development."
+    ],
+    "traps": [
+      "Legal's mate is a classic trap from Philidor-type positions."
+    ]
+  },
+  "Queen's Gambit Declined": {
+    "level": "Beginner to advanced",
+    "idea": "1.d4 d5 2.c4 e6: Black keeps a pawn on d5 and builds a firm centre. One of the most respected defences in chess history.",
+    "plans": [
+      "Black's main problem is the c8-bishop; freeing moves are ...c5 or ...e5.",
+      "White can play the Minority Attack (b4-b5) on the queenside in the Exchange Variation.",
+      "Main lines: Orthodox, Tartakower, Lasker, Ragozin, Exchange."
+    ],
+    "traps": [
+      "Elephant Trap: after 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Nbd7 5.cxd5 exd5 6.Nxd5? Nxd5! 7.Bxd8 Bb4+ 8.Qd2 Bxd2+ 9.Kxd2 Kxd8, Black has won a piece."
+    ]
+  },
+  "Queen's Gambit Accepted": {
+    "level": "Intermediate",
+    "idea": "Black takes the c4 pawn, not to keep it but to free development and hit White's centre with ...c5.",
+    "plans": [
+      "White plays e3 and Bxc4 to win the pawn back with a nice centre.",
+      "Black plays ...a6, ...b5 or ...e6, ...c5."
+    ],
+    "traps": [
+      "Trying to keep the pawn with ...b5 often fails to a4 and the queenside breaks apart."
+    ]
+  },
+  "Slav Defense": {
+    "level": "Intermediate",
+    "idea": "2...c6 defends d5 without blocking the c8-bishop. Very solid and strategically rich.",
+    "plans": [
+      "Black often takes on c4 and develops the bishop to f5 or g4.",
+      "White aims for e4 to gain the centre."
+    ],
+    "traps": [
+      "The Geller Gambit and other sharp lines punish slow development."
+    ]
+  },
+  "Semi-Slav Defense": {
+    "level": "Advanced",
+    "idea": "A mix of the Slav (...c6) and the Queen's Gambit Declined (...e6). It leads to some of the sharpest theory in chess, such as the Meran and Botvinnik systems.",
+    "plans": [
+      "Meran: ...dxc4, ...b5, ...a6 and ...c5.",
+      "Botvinnik: very sharp lines with ...dxc4 and ...b5 against Bg5."
+    ],
+    "traps": [
+      "Many lines are deeply analysed; memorised move orders matter."
+    ]
+  },
+  "Nimzo-Indian Defense": {
+    "level": "Intermediate to advanced",
+    "idea": "3...Bb4 pins the c3-knight and fights for e4. Black often gives up the bishop pair to damage White's pawns.",
+    "plans": [
+      "Black plays ...c5, ...d5 or ...b6 with ...Ba6 against doubled c-pawns.",
+      "White's main tries are 4.e3 (Rubinstein), 4.Qc2 (Classical) and 4.a3 (Sämisch)."
+    ],
+    "traps": [
+      "White's bishop pair becomes strong if the position opens."
+    ]
+  },
+  "Queen's Indian Defense": {
+    "level": "Intermediate",
+    "idea": "3...b6 and ...Bb7 control e4 from a distance. A calm, flexible defence.",
+    "plans": [
+      "Black fights for the light squares and plays ...d5 or ...c5 later.",
+      "White often plays g3 and Bg2 to fight on the long diagonal."
+    ],
+    "traps": [
+      "Tactics on the long diagonal a8-h1."
+    ]
+  },
+  "King's Indian Defense": {
+    "level": "Intermediate to advanced",
+    "idea": "Black lets White build a big centre, castles quickly and strikes back with ...e5 or ...c5. In the main lines both sides attack on opposite wings.",
+    "plans": [
+      "Black: ...f5 and ...f4 with a kingside pawn storm.",
+      "White: queenside expansion with c5 and the c-file.",
+      "Main systems: Classical, Sämisch, Four Pawns, Fianchetto."
+    ],
+    "traps": [
+      "Timing is everything: the side whose attack lands first usually wins."
+    ]
+  },
+  "Grünfeld Defense": {
+    "level": "Advanced",
+    "idea": "3...d5 strikes at once. Black allows White a big pawn centre and then attacks it with pieces and ...c5.",
+    "plans": [
+      "Exchange Variation: White builds e4-d4, Black hits d4 with ...Bg7, ...c5, ...Nc6.",
+      "Black's g7-bishop is the key piece."
+    ],
+    "traps": [
+      "Theory runs very deep; inaccurate memory is punished."
+    ]
+  },
+  "Benoni Defense": {
+    "level": "Advanced",
+    "idea": "...c5 provokes d5, creating an unbalanced structure. Black gets a queenside majority and active pieces; White gets space and a central majority.",
+    "plans": [
+      "Black: ...a6, ...b5 and pressure on e4.",
+      "White: the e4-e5 break."
+    ],
+    "traps": [
+      "The Taimanov attack with f4 and Bb5+ is dangerous for Black."
+    ]
+  },
+  "Dutch Defense": {
+    "level": "Intermediate",
+    "idea": "1...f5 controls e4 and prepares a kingside attack, at the cost of weakening the king.",
+    "plans": [
+      "Leningrad (...g6), Stonewall (...d5, ...e6, ...c6) and Classical (...e6, ...d6).",
+      "Black often plays ...Qe8-h5 to attack."
+    ],
+    "traps": [
+      "The Staunton Gambit (2.e4) and early Bg5 lines are tricky."
+    ]
+  },
+  "English Opening": {
+    "level": "Intermediate to advanced",
+    "idea": "1.c4 controls d5 from the side. Flexible and positional; it can transpose to many 1.d4 openings or become a reversed Sicilian.",
+    "plans": [
+      "White often fianchettoes with g3 and Bg2.",
+      "Black can answer with ...e5, ...c5 or ...Nf6."
+    ],
+    "traps": [
+      "Move-order tricks decide which structures are allowed."
+    ]
+  },
+  "Catalan Opening": {
+    "level": "Advanced",
+    "idea": "A Queen's Gambit where White fianchettoes the light-squared bishop on g2, putting long-term pressure on the long diagonal and the queenside.",
+    "plans": [
+      "White may sacrifice the c4 pawn for long-term pressure.",
+      "Black frees the position with ...c5 or ...b6 and ...Bb7."
+    ],
+    "traps": [
+      "Black's queenside pieces can get stuck under the g2-bishop's pressure."
+    ]
+  },
+  "Réti Opening": {
+    "level": "Intermediate",
+    "idea": "1.Nf3 and c4 with a fianchetto: controlling the centre with pieces from a distance.",
+    "plans": [
+      "Flexible play that can transpose into the English or Catalan.",
+      "Pressure on d5 with c4 and Bg2."
+    ],
+    "traps": [
+      "Few direct traps; understanding plans matters more."
+    ]
+  },
+  "London System": {
+    "level": "Beginner to intermediate",
+    "idea": "A system with d4, Bf4, e3, Nf3 and c3 that White can play against almost anything. Easy to learn and very solid.",
+    "plans": [
+      "Typical plan: Nbd2, Bd3, and a kingside attack with Ne5 and Qf3 or h4.",
+      "Black's best tries are ...c5 and ...Qb6 hitting b2."
+    ],
+    "traps": [
+      "The early ...Qb6 trick: be ready to defend b2 with Qb3 or Qc1."
+    ]
+  },
+  "Bird Opening": {
+    "level": "Intermediate",
+    "idea": "1.f4 controls e5, like a reversed Dutch Defence.",
+    "plans": [
+      "Kingside play with Nf3, e3, Be2 or g3.",
+      "From's Gambit (1...e5) is a sharp reply."
+    ],
+    "traps": [
+      "From's Gambit: 1.f4 e5 2.fxe5 d6 3.exd6 Bxd6 4.Nc3?? Qh4+ 5.g3 Qxg3+ 6.hxg3 Bxg3# is a famous quick mate. 4.Nf3 is the safe move."
+    ]
+  },
+  "Modern Defense": {
+    "level": "Intermediate",
+    "idea": "1...g6 and ...Bg7: Black delays ...Nf6 and keeps maximum flexibility against White's centre.",
+    "plans": [
+      "Black waits for White to commit, then hits the centre with ...c5, ...e5 or ...d5.",
+      "Close to the Pirc, but more flexible."
+    ],
+    "traps": [
+      "White's quick 150 Attack (Be3, Qd2, Bh6) can become very dangerous."
+    ]
+  },
+  "Bishop's Opening": {
+    "level": "Beginner",
+    "idea": "2.Bc4 develops toward f7 and keeps options of f4 or d3 open.",
+    "plans": [
+      "Often transposes to the Italian or Vienna.",
+      "Black's simplest answer is 2...Nf6."
+    ],
+    "traps": [
+      "Early Qh5 attacks on f7 are common in beginner games; defend with ...g6 or ...Qe7."
+    ]
+  },
+  "Tarrasch Defense": {
+    "level": "Advanced",
+    "idea": "Black accepts an isolated d-pawn in return for free and active piece play.",
+    "plans": [
+      "Black uses open lines and active pieces.",
+      "White blockades the isolated pawn and aims for good endgames."
+    ],
+    "traps": [
+      "The isolated pawn becomes a long-term weakness if Black plays passively."
+    ]
+  },
+  "Indian Defense": {
+    "level": "Beginner to advanced",
+    "idea": "1.d4 Nf6: Black controls e4 with a piece rather than a pawn. This move leads to the King's Indian, Nimzo-Indian, Queen's Indian, Grünfeld and many others.",
+    "plans": [
+      "Choose a setup that fits your style: solid (Nimzo, Queen's Indian) or dynamic (King's Indian, Grünfeld)."
+    ],
+    "traps": [
+      "Many transpositions; know which system you are heading to."
+    ]
+  }
+}

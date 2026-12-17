@@ -1,0 +1,25 @@
+{
+  "family": "Creepy Crawly Formation",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Creepy Crawly Formation: Classical Defense",
+      "variation": "Classical Defense",
+      "san": [
+        "h3",
+        "d5",
+        "a3",
+        "e5"
+      ],
+      "uci": [
+        "h2h3",
+        "d7d5",
+        "a2a3",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/8/P6P/1PPPPPP1/RNBQKBNR w KQkq -",
+      "plies": 4
+    }
+  ]
+}

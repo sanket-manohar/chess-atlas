@@ -1,0 +1,17 @@
+{
+  "title": "Back-rank mate",
+  "level": "Beginner",
+  "order": 6,
+  "theme": "backRankMate",
+  "practice": [
+    {
+      "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+      "task": "line",
+      "line": [
+        "a1a8"
+      ],
+      "mate": true,
+      "goal": "Mate on the back rank."
+    }
+  ]
+}

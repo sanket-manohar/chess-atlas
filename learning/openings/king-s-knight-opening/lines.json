@@ -1,0 +1,63 @@
+{
+  "family": "King's Knight Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C40",
+      "name": "King's Knight Opening",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C44",
+      "name": "King's Knight Opening: Normal Variation",
+      "variation": "Normal Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C44",
+      "name": "King's Knight Opening: Konstantinopolsky",
+      "variation": "Konstantinopolsky",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "g3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "g2g3"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5NP1/PPPP1P1P/RNBQKB1R b KQkq -",
+      "plies": 5
+    }
+  ]
+}

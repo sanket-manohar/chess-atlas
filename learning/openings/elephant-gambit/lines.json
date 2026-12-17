@@ -1,0 +1,98 @@
+{
+  "family": "Elephant Gambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C40",
+      "name": "Elephant Gambit",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C40",
+      "name": "Elephant Gambit: Maróczy Gambit",
+      "variation": "Maróczy Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d5",
+        "exd5",
+        "Bd6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d5",
+        "e4d5",
+        "f8d6"
+      ],
+      "epd": "rnbqk1nr/ppp2ppp/3b4/3Pp3/8/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C40",
+      "name": "Elephant Gambit: Paulsen Countergambit",
+      "variation": "Paulsen Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d5",
+        "exd5",
+        "e4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d5",
+        "e4d5",
+        "e5e4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3P4/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C40",
+      "name": "Elephant Gambit: Wasp Variation",
+      "variation": "Wasp Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d5",
+        "Nxe5",
+        "dxe4",
+        "Bc4",
+        "Qg5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d5",
+        "f3e5",
+        "d5e4",
+        "f1c4",
+        "d8g5"
+      ],
+      "epd": "rnb1kbnr/ppp2ppp/8/4N1q1/2B1p3/8/PPPP1PPP/RNBQK2R w KQkq -",
+      "plies": 8
+    }
+  ]
+}

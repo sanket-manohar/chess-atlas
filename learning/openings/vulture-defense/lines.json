@@ -1,0 +1,29 @@
+{
+  "family": "Vulture Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A56",
+      "name": "Vulture Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "Ne4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "d4d5",
+        "f6e4"
+      ],
+      "epd": "rnbqkb1r/pp1ppppp/8/2pP4/2P1n3/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    }
+  ]
+}

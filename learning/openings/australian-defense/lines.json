@@ -1,0 +1,21 @@
+{
+  "family": "Australian Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Australian Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Na6"
+      ],
+      "uci": [
+        "d2d4",
+        "b8a6"
+      ],
+      "epd": "r1bqkbnr/pppppppp/n7/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    }
+  ]
+}

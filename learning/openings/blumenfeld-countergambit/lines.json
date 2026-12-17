@@ -1,0 +1,97 @@
+{
+  "family": "Blumenfeld Countergambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "E10",
+      "name": "Blumenfeld Countergambit",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "c5",
+        "d5",
+        "b5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "c7c5",
+        "d4d5",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p2p1ppp/4pn2/1ppP4/2P5/5N2/PP2PPPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "E10",
+      "name": "Blumenfeld Countergambit: Duz-Khotimirsky Variation",
+      "variation": "Duz-Khotimirsky Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "c5",
+        "d5",
+        "b5",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/p2p1ppp/4pn2/1ppP2B1/2P5/5N2/PP2PPPP/RN1QKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "E10",
+      "name": "Blumenfeld Countergambit: Spielmann Variation",
+      "variation": "Spielmann Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "c5",
+        "d5",
+        "b5",
+        "Bg5",
+        "exd5",
+        "cxd5",
+        "h6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "c1g5",
+        "e6d5",
+        "c4d5",
+        "h7h6"
+      ],
+      "epd": "rnbqkb1r/p2p1pp1/5n1p/1ppP2B1/8/5N2/PP2PPPP/RN1QKB1R w KQkq -",
+      "plies": 12
+    }
+  ]
+}

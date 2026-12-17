@@ -1,0 +1,23 @@
+{
+  "family": "Queen's Gambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "D06",
+      "name": "Queen's Gambit",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "c4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c2c4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

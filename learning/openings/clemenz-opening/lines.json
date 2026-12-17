@@ -1,0 +1,36 @@
+{
+  "family": "Clemenz Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Clemenz Opening",
+      "variation": "Main line",
+      "san": [
+        "h3"
+      ],
+      "uci": [
+        "h2h3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/7P/PPPPPPP1/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Clemenz Opening: Spike Lee Gambit",
+      "variation": "Spike Lee Gambit",
+      "san": [
+        "h3",
+        "h5",
+        "g4"
+      ],
+      "uci": [
+        "h2h3",
+        "h7h5",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/ppppppp1/8/7p/6P1/7P/PPPPPP2/RNBQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

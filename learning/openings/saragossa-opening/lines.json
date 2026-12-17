@@ -1,0 +1,19 @@
+{
+  "family": "Saragossa Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Saragossa Opening",
+      "variation": "Main line",
+      "san": [
+        "c3"
+      ],
+      "uci": [
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/2P5/PP1PPPPP/RNBQKBNR b KQkq -",
+      "plies": 1
+    }
+  ]
+}

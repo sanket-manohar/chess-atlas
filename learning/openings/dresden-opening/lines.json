@@ -1,0 +1,31 @@
+{
+  "family": "Dresden Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C44",
+      "name": "Dresden Opening: The Goblin",
+      "variation": "The Goblin",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c4",
+        "Nf6",
+        "Nxe5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "c2c4",
+        "g8f6",
+        "f3e5"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4N3/2P1P3/8/PP1P1PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "family": "King's Indian Attack",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A05",
+      "name": "King's Indian Attack",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Double Fianchetto",
+      "variation": "Double Fianchetto",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "g6"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "g7g6"
+      ],
+      "epd": "rnbqkbnr/ppp1pp1p/6p1/3p4/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Keres Variation",
+      "variation": "Keres Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "Bg4"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c8g4"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/3p4/6b1/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Omega-Delta Gambit",
+      "variation": "Omega-Delta Gambit",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "e5"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Sicilian Variation",
+      "variation": "Sicilian Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "c5"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A05",
+      "name": "King's Indian Attack: Spassky Variation",
+      "variation": "Spassky Variation",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "b5"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p1pppppp/5n2/1p6/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A05",
+      "name": "King's Indian Attack: Symmetrical Defense",
+      "variation": "Symmetrical Defense",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "g6"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A08",
+      "name": "King's Indian Attack: Sicilian Variation",
+      "variation": "Sicilian Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "c5",
+        "Bg2"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c7c5",
+        "f1g2"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/8/5NP1/PPPPPPBP/RNBQK2R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A05",
+      "name": "King's Indian Attack: Smyslov Variation",
+      "variation": "Smyslov Variation",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "g6",
+        "b4"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "g7g6",
+        "b2b4"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/1P6/5NP1/P1PPPP1P/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A08",
+      "name": "King's Indian Attack: French Variation",
+      "variation": "French Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "c5",
+        "Bg2",
+        "Nc6"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c7c5",
+        "f1g2",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pp2pppp/2n5/2pp4/8/5NP1/PPPPPPBP/RNBQK2R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Keres Variation",
+      "variation": "Keres Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "Bg4",
+        "Bg2",
+        "Nd7"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c8g4",
+        "f1g2",
+        "b8d7"
+      ],
+      "epd": "r2qkbnr/pppnpppp/8/3p4/6b1/5NP1/PPPPPPBP/RNBQK2R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Keres Variation",
+      "variation": "Keres Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "c6",
+        "Bg2",
+        "Bg4",
+        "O-O",
+        "Nd7"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c7c6",
+        "f1g2",
+        "c8g4",
+        "e1g1",
+        "b8d7"
+      ],
+      "epd": "r2qkbnr/pp1npppp/2p5/3p4/6b1/5NP1/PPPPPPBP/RNBQ1RK1 w kq -",
+      "plies": 8
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Yugoslav Variation",
+      "variation": "Yugoslav Variation",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bg4"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "e1g1",
+        "c8g4"
+      ],
+      "epd": "rn1qkb1r/pp2pppp/2p2n2/3p4/6b1/5NP1/PPPPPPBP/RNBQ1RK1 w kq -",
+      "plies": 8
+    },
+    {
+      "eco": "A08",
+      "name": "King's Indian Attack: Sicilian Variation",
+      "variation": "Sicilian Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "c5",
+        "Bg2",
+        "Nf6",
+        "O-O",
+        "e6",
+        "d3"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c7c5",
+        "f1g2",
+        "g8f6",
+        "e1g1",
+        "e7e6",
+        "d2d3"
+      ],
+      "epd": "rnbqkb1r/pp3ppp/4pn2/2pp4/8/3P1NP1/PPP1PPBP/RNBQ1RK1 b kq -",
+      "plies": 9
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Yugoslav Variation",
+      "variation": "Yugoslav Variation",
+      "san": [
+        "c4",
+        "e6",
+        "Nf3",
+        "d5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "b6",
+        "O-O"
+      ],
+      "uci": [
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "b7b6",
+        "e1g1"
+      ],
+      "epd": "rnbqkb1r/p1p2ppp/1p2pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 b kq -",
+      "plies": 9
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Pachman System",
+      "variation": "Pachman System",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "g6",
+        "Bg2",
+        "Bg7",
+        "O-O",
+        "e5",
+        "d3",
+        "Ne7"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "g7g6",
+        "f1g2",
+        "f8g7",
+        "e1g1",
+        "e7e5",
+        "d2d3",
+        "g8e7"
+      ],
+      "epd": "rnbqk2r/ppp1npbp/6p1/3pp3/8/3P1NP1/PPP1PPBP/RNBQ1RK1 w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "A05",
+      "name": "King's Indian Attack: Wahls Defense",
+      "variation": "Wahls Defense",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "g6",
+        "Bg2",
+        "Bg7",
+        "O-O",
+        "O-O",
+        "d3",
+        "d5"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "g7g6",
+        "f1g2",
+        "f8g7",
+        "e1g1",
+        "e8g8",
+        "d2d3",
+        "d7d5"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/5np1/3p4/8/3P1NP1/PPP1PPBP/RNBQ1RK1 w - -",
+      "plies": 10
+    },
+    {
+      "eco": "A08",
+      "name": "King's Indian Attack: Sicilian Variation",
+      "variation": "Sicilian Variation",
+      "san": [
+        "e4",
+        "e6",
+        "d3",
+        "d5",
+        "Nd2",
+        "Nf6",
+        "Ngf3",
+        "c5",
+        "g3",
+        "Nc6",
+        "Bg2",
+        "Be7",
+        "O-O",
+        "O-O",
+        "Re1"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e6",
+        "d2d3",
+        "d7d5",
+        "b1d2",
+        "g8f6",
+        "g1f3",
+        "c7c5",
+        "g2g3",
+        "b8c6",
+        "f1g2",
+        "f8e7",
+        "e1g1",
+        "e8g8",
+        "f1e1"
+      ],
+      "epd": "r1bq1rk1/pp2bppp/2n1pn2/2pp4/4P3/3P1NP1/PPPN1PBP/R1BQR1K1 b - -",
+      "plies": 15
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack: Keres Variation",
+      "variation": "Keres Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "g3",
+        "c6",
+        "Bg2",
+        "Bg4",
+        "O-O",
+        "Nd7",
+        "d4",
+        "Ngf6",
+        "c4",
+        "e6",
+        "cxd5",
+        "exd5",
+        "Nc3",
+        "Bd6"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "c7c6",
+        "f1g2",
+        "c8g4",
+        "e1g1",
+        "b8d7",
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "c4d5",
+        "e6d5",
+        "b1c3",
+        "f8d6"
+      ],
+      "epd": "r2qk2r/pp1n1ppp/2pb1n2/3p4/3P2b1/2N2NP1/PP2PPBP/R1BQ1RK1 w kq -",
+      "plies": 16
+    }
+  ]
+}

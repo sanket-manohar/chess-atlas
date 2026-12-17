@@ -1,0 +1,73 @@
+{
+  "family": "Amar Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Amar Opening",
+      "variation": "Main line",
+      "san": [
+        "Nh3"
+      ],
+      "uci": [
+        "g1h3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/7N/PPPPPPPP/RNBQKB1R b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Amar Opening: Paris Gambit",
+      "variation": "Paris Gambit",
+      "san": [
+        "Nh3",
+        "d5",
+        "g3",
+        "e5",
+        "f4"
+      ],
+      "uci": [
+        "g1h3",
+        "d7d5",
+        "g2g3",
+        "e7e5",
+        "f2f4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/5P2/6PN/PPPPP2P/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Amar Opening: Paris Gambit, Gent Gambit",
+      "variation": "Paris Gambit, Gent Gambit",
+      "san": [
+        "Nh3",
+        "d5",
+        "g3",
+        "e5",
+        "f4",
+        "Bxh3",
+        "Bxh3",
+        "exf4",
+        "O-O",
+        "fxg3",
+        "hxg3"
+      ],
+      "uci": [
+        "g1h3",
+        "d7d5",
+        "g2g3",
+        "e7e5",
+        "f2f4",
+        "c8h3",
+        "f1h3",
+        "e5f4",
+        "e1g1",
+        "f4g3",
+        "h2g3"
+      ],
+      "epd": "rn1qkbnr/ppp2ppp/8/3p4/8/6PB/PPPPP3/RNBQ1RK1 b kq -",
+      "plies": 11
+    }
+  ]
+}

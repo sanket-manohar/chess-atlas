@@ -1,0 +1,27 @@
+{
+  "family": "Yusupov-Rubinstein System",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A46",
+      "name": "Yusupov-Rubinstein System",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "e7e6",
+        "e2e3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/8/3P4/4PN2/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    }
+  ]
+}

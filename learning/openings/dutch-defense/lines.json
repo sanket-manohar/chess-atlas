@@ -1,0 +1,1851 @@
+{
+  "family": "Dutch Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A80",
+      "name": "Dutch Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "f5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A84",
+      "name": "Dutch Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "f5",
+        "c4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Alapin Variation",
+      "variation": "Alapin Variation",
+      "san": [
+        "d4",
+        "f5",
+        "Qd3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "d1d3"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/3P4/3Q4/PPP1PPPP/RNB1KBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A81",
+      "name": "Dutch Defense: Fianchetto Attack",
+      "variation": "Fianchetto Attack",
+      "san": [
+        "d4",
+        "f5",
+        "g3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g3"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/3P4/6P1/PPP1PP1P/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Hopton Attack",
+      "variation": "Hopton Attack",
+      "san": [
+        "d4",
+        "f5",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c1g5"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5pB1/3P4/8/PPP1PPPP/RN1QKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Korchnoi Attack",
+      "variation": "Korchnoi Attack",
+      "san": [
+        "d4",
+        "f5",
+        "h3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "h2h3"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/3P4/7P/PPP1PPP1/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Krejcik Gambit",
+      "variation": "Krejcik Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/3P2P1/8/PPP1PP1P/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Raphael Variation",
+      "variation": "Raphael Variation",
+      "san": [
+        "d4",
+        "f5",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/3P4/2N5/PPP1PPPP/R1BQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A82",
+      "name": "Dutch Defense: Staunton Gambit",
+      "variation": "Staunton Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A84",
+      "name": "Dutch Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "e6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "e7e6"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/4p3/5p2/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Hevendehl Gambit",
+      "variation": "Hevendehl Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "g4",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/8/4pp2/3P2P1/8/PPP1PP1P/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A84",
+      "name": "Dutch Defense: Normal Variation",
+      "variation": "Normal Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/5p2/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Omega-Isis Gambit",
+      "variation": "Omega-Isis Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "Nf3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g1f3",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/8/4pp2/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A82",
+      "name": "Dutch Defense: Staunton Gambit Accepted",
+      "variation": "Staunton Gambit Accepted",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/8/3Pp3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Barcza Variation",
+      "variation": "Barcza Variation",
+      "san": [
+        "d4",
+        "f5",
+        "Nf3",
+        "Nf6",
+        "c3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g1f3",
+        "g8f6",
+        "c2c3"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/5p2/3P4/2P2N2/PP2PPPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A84",
+      "name": "Dutch Defense: Bellon Gambit",
+      "variation": "Bellon Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "e6",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "e7e6",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/4p3/5p2/2PPP3/8/PP3PPP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A86",
+      "name": "Dutch Defense: Fianchetto Variation",
+      "variation": "Fianchetto Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/5p2/2PP4/6P1/PP2PP1P/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Janzen-Korchnoi Gambit",
+      "variation": "Janzen-Korchnoi Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "h3",
+        "Nf6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "h2h3",
+        "g8f6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/5p2/3P2P1/7P/PPP1PP2/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Kingfisher Gambit",
+      "variation": "Kingfisher Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "Nc3",
+        "d5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "b1c3",
+        "d7d5",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/ppp1p1pp/8/3p1p2/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Manhattan Gambit, Anti-Classical Line",
+      "variation": "Manhattan Gambit, Anti-Classical Line",
+      "san": [
+        "d4",
+        "f5",
+        "Qd3",
+        "e6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "d1d3",
+        "e7e6",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/4p3/5p2/3P2P1/3Q4/PPP1PP1P/RNB1KBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Manhattan Gambit, Anti-Leningrad",
+      "variation": "Manhattan Gambit, Anti-Leningrad",
+      "san": [
+        "d4",
+        "f5",
+        "Qd3",
+        "g6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "d1d3",
+        "g7g6",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/ppppp2p/6p1/5p2/3P2P1/3Q4/PPP1PP1P/RNB1KBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Manhattan Gambit, Anti-Modern",
+      "variation": "Manhattan Gambit, Anti-Modern",
+      "san": [
+        "d4",
+        "f5",
+        "Qd3",
+        "d6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "d1d3",
+        "d7d6",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/ppp1p1pp/3p4/5p2/3P2P1/3Q4/PPP1PP1P/RNB1KBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Manhattan Gambit, Anti-Stonewall",
+      "variation": "Manhattan Gambit, Anti-Stonewall",
+      "san": [
+        "d4",
+        "f5",
+        "Qd3",
+        "d5",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "d1d3",
+        "d7d5",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/ppp1p1pp/8/3p1p2/3P2P1/3Q4/PPP1PP1P/RNB1KBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A85",
+      "name": "Dutch Defense: Queen's Knight Variation",
+      "variation": "Queen's Knight Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "b1c3"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/5p2/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A84",
+      "name": "Dutch Defense: Rubinstein Variation",
+      "variation": "Rubinstein Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "e6",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "e7e6",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/4p3/5p2/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Senechaud Gambit",
+      "variation": "Senechaud Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "Bf4",
+        "e6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c1f4",
+        "e7e6",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/4p3/5p2/3P1BP1/8/PPP1PP1P/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Spielmann Gambit",
+      "variation": "Spielmann Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "Nc3",
+        "Nf6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "b1c3",
+        "g8f6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/5p2/3P2P1/2N5/PPP1PP1P/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A82",
+      "name": "Dutch Defense: Staunton Gambit, American Attack",
+      "variation": "Staunton Gambit, American Attack",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nd2"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1d2"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/8/3Pp3/8/PPPN1PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A84",
+      "name": "Dutch Defense: Bladel Variation",
+      "variation": "Bladel Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "g6",
+        "Nc3",
+        "Nh6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g7g6",
+        "b1c3",
+        "g8h6"
+      ],
+      "epd": "rnbqkb1r/ppppp2p/6pn/5p2/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A86",
+      "name": "Dutch Defense: Leningrad Variation",
+      "variation": "Leningrad Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "g6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/ppppp2p/5np1/5p2/2PP4/6P1/PP2PP1P/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A81",
+      "name": "Dutch Defense: Semi-Leningrad Variation",
+      "variation": "Semi-Leningrad Variation",
+      "san": [
+        "d4",
+        "f5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "g6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/ppppp2p/5np1/5p2/3P4/6P1/PPP1PPBP/RNBQK1NR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A81",
+      "name": "Dutch Defense: Blackburne Variation",
+      "variation": "Blackburne Variation",
+      "san": [
+        "d4",
+        "f5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "e6",
+        "Nh3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "e7e6",
+        "g1h3"
+      ],
+      "epd": "rnbqkb1r/pppp2pp/4pn2/5p2/3P4/6PN/PPP1PPBP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A82",
+      "name": "Dutch Defense: Blackmar's Second Gambit",
+      "variation": "Blackmar's Second Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3",
+        "Nf6",
+        "f3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A90",
+      "name": "Dutch Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2"
+      ],
+      "epd": "rnbqkb1r/pppp2pp/4pn2/5p2/2PP4/6P1/PP2PPBP/RNBQK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A80",
+      "name": "Dutch Defense: Krejcik Gambit, Tate Gambit",
+      "variation": "Krejcik Gambit, Tate Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "g4",
+        "fxg4",
+        "e4",
+        "d5",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g4",
+        "f5g4",
+        "e2e4",
+        "d7d5",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/ppp1p1pp/8/3p4/3PP1p1/2N5/PPP2P1P/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A81",
+      "name": "Dutch Defense: Leningrad Variation, Carlsbad Variation",
+      "variation": "Leningrad Variation, Carlsbad Variation",
+      "san": [
+        "d4",
+        "f5",
+        "g3",
+        "g6",
+        "Bg2",
+        "Bg7",
+        "Nh3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g3",
+        "g7g6",
+        "f1g2",
+        "f8g7",
+        "g1h3"
+      ],
+      "epd": "rnbqk1nr/ppppp1bp/6p1/5p2/3P4/6PN/PPP1PPBP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A83",
+      "name": "Dutch Defense: Staunton Gambit",
+      "variation": "Staunton Gambit",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3",
+        "Nf6",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A82",
+      "name": "Dutch Defense: Staunton Gambit, Tartakower Variation",
+      "variation": "Staunton Gambit, Tartakower Variation",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3",
+        "Nf6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/ppppp1pp/5n2/8/3Pp1P1/2N5/PPP2P1P/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A91",
+      "name": "Dutch Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7"
+      ],
+      "epd": "rnbqk2r/ppppb1pp/4pn2/5p2/2PP4/6P1/PP2PPBP/RNBQK1NR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A84",
+      "name": "Dutch Defense: Krause Variation",
+      "variation": "Krause Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "Nc3",
+        "d6",
+        "Nf3",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "b1c3",
+        "d7d6",
+        "g1f3",
+        "b8c6"
+      ],
+      "epd": "r1bqkb1r/ppp1p1pp/2np1n2/5p2/2PP4/2N2N2/PP2PPPP/R1BQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A90",
+      "name": "Dutch Defense: Nimzo-Dutch Variation",
+      "variation": "Nimzo-Dutch Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Bb4+"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8b4"
+      ],
+      "epd": "rnbqk2r/pppp2pp/4pn2/5p2/1bPP4/6P1/PP2PPBP/RNBQK1NR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A83",
+      "name": "Dutch Defense: Staunton Gambit, Chigorin Variation",
+      "variation": "Staunton Gambit, Chigorin Variation",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3",
+        "Nf6",
+        "Bg5",
+        "c6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp1pp1pp/2p2n2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A83",
+      "name": "Dutch Defense: Staunton Gambit, Nimzowitsch Variation",
+      "variation": "Staunton Gambit, Nimzowitsch Variation",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3",
+        "Nf6",
+        "Bg5",
+        "b6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "b7b6"
+      ],
+      "epd": "rnbqkb1r/p1ppp1pp/1p3n2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A90",
+      "name": "Dutch Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "d5",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "d7d5",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/ppp3pp/4pn2/3p1p2/2PP4/5NP1/PP2PPBP/RNBQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A91",
+      "name": "Dutch Defense: Classical Variation, Blackburne Attack",
+      "variation": "Classical Variation, Blackburne Attack",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nh3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1h3"
+      ],
+      "epd": "rnbqk2r/ppppb1pp/4pn2/5p2/2PP4/6PN/PP2PPBP/RNBQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A87",
+      "name": "Dutch Defense: Leningrad Variation",
+      "variation": "Leningrad Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "g6",
+        "Bg2",
+        "Bg7",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "g7g6",
+        "f1g2",
+        "f8g7",
+        "g1f3"
+      ],
+      "epd": "rnbqk2r/ppppp1bp/5np1/5p2/2PP4/5NP1/PP2PPBP/RNBQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A83",
+      "name": "Dutch Defense: Staunton Gambit, Alekhine Variation",
+      "variation": "Staunton Gambit, Alekhine Variation",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3",
+        "Nf6",
+        "Bg5",
+        "g6",
+        "h4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "g7g6",
+        "h2h4"
+      ],
+      "epd": "rnbqkb1r/ppppp2p/5np1/6B1/3Pp2P/2N5/PPP2PP1/R2QKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A83",
+      "name": "Dutch Defense: Staunton Gambit, Lasker Variation",
+      "variation": "Staunton Gambit, Lasker Variation",
+      "san": [
+        "d4",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3",
+        "Nf6",
+        "Bg5",
+        "g6",
+        "f3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "g7g6",
+        "f2f3"
+      ],
+      "epd": "rnbqkb1r/ppppp2p/5np1/6B1/3Pp3/2N2P2/PPP3PP/R2QKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A92",
+      "name": "Dutch Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8"
+      ],
+      "epd": "rnbq1rk1/ppppb1pp/4pn2/5p2/2PP4/5NP1/PP2PPBP/RNBQK2R w KQ -",
+      "plies": 10
+    },
+    {
+      "eco": "A86",
+      "name": "Dutch Defense: Hort-Antoshin System",
+      "variation": "Hort-Antoshin System",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "d6",
+        "Bg2",
+        "c6",
+        "Nc3",
+        "Qc7"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "d7d6",
+        "f1g2",
+        "c7c6",
+        "b1c3",
+        "d8c7"
+      ],
+      "epd": "rnb1kb1r/ppq1p1pp/2pp1n2/5p2/2PP4/2N3P1/PP2PPBP/R1BQK1NR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "A81",
+      "name": "Dutch Defense: Leningrad, Basman System",
+      "variation": "Leningrad, Basman System",
+      "san": [
+        "d4",
+        "f5",
+        "g3",
+        "c6",
+        "Bg2",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "O-O",
+        "Nh6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g3",
+        "c7c6",
+        "f1g2",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "e1g1",
+        "g8h6"
+      ],
+      "epd": "rnbqk2r/pp1pp1bp/2p3pn/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "A90",
+      "name": "Dutch Defense: Nimzo-Dutch Variation, Alekhine Variation",
+      "variation": "Nimzo-Dutch Variation, Alekhine Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Bb4+",
+        "Bd2",
+        "Be7"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8b4",
+        "c1d2",
+        "b4e7"
+      ],
+      "epd": "rnbqk2r/ppppb1pp/4pn2/5p2/2PP4/6P1/PP1BPPBP/RN1QK1NR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "A92",
+      "name": "Dutch Defense: Alekhine Variation",
+      "variation": "Alekhine Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "Ne4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "f6e4"
+      ],
+      "epd": "rnbq1rk1/ppppb1pp/4p3/5p2/2PPn3/5NP1/PP2PPBP/RNBQ1RK1 w - -",
+      "plies": 12
+    },
+    {
+      "eco": "A96",
+      "name": "Dutch Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d6"
+      ],
+      "epd": "rnbq1rk1/ppp1b1pp/3ppn2/5p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - -",
+      "plies": 12
+    },
+    {
+      "eco": "A92",
+      "name": "Dutch Defense: Stonewall Variation",
+      "variation": "Stonewall Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d5"
+      ],
+      "epd": "rnbq1rk1/ppp1b1pp/4pn2/3p1p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w - -",
+      "plies": 12
+    },
+    {
+      "eco": "A90",
+      "name": "Dutch Defense: Stonewall Variation, Modern Variation",
+      "variation": "Stonewall Variation, Modern Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "e6",
+        "Nf3",
+        "Nf6",
+        "g3",
+        "c6",
+        "Bg2",
+        "d5",
+        "O-O",
+        "Bd6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "c7c6",
+        "f1g2",
+        "d7d5",
+        "e1g1",
+        "f8d6"
+      ],
+      "epd": "rnbqk2r/pp4pp/2pbpn2/3p1p2/2PP4/5NP1/PP2PPBP/RNBQ1RK1 w kq -",
+      "plies": 12
+    },
+    {
+      "eco": "A92",
+      "name": "Dutch Defense: Stonewall Variation",
+      "variation": "Stonewall Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d5",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d5",
+        "b1c3"
+      ],
+      "epd": "rnbq1rk1/ppp1b1pp/4pn2/3p1p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - -",
+      "plies": 13
+    },
+    {
+      "eco": "A93",
+      "name": "Dutch Defense: Stonewall Variation, Botvinnik Variation",
+      "variation": "Stonewall Variation, Botvinnik Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d5",
+        "b3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d5",
+        "b2b3"
+      ],
+      "epd": "rnbq1rk1/ppp1b1pp/4pn2/3p1p2/2PP4/1P3NP1/P3PPBP/RNBQ1RK1 b - -",
+      "plies": 13
+    },
+    {
+      "eco": "A96",
+      "name": "Dutch Defense: Classical Variation, Buenos Aires Variation",
+      "variation": "Classical Variation, Buenos Aires Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d6",
+        "Nc3",
+        "a5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d6",
+        "b1c3",
+        "a7a5"
+      ],
+      "epd": "rnbq1rk1/1pp1b1pp/3ppn2/p4p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - -",
+      "plies": 14
+    },
+    {
+      "eco": "A96",
+      "name": "Dutch Defense: Classical Variation, Huisl Variation",
+      "variation": "Classical Variation, Huisl Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d6",
+        "Nc3",
+        "Ne4"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d6",
+        "b1c3",
+        "f6e4"
+      ],
+      "epd": "rnbq1rk1/ppp1b1pp/3pp3/5p2/2PPn3/2N2NP1/PP2PPBP/R1BQ1RK1 w - -",
+      "plies": 14
+    },
+    {
+      "eco": "A97",
+      "name": "Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation",
+      "variation": "Classical Variation, Ilyin-Zhenevsky Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d6",
+        "Nc3",
+        "Qe8"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d6",
+        "b1c3",
+        "d8e8"
+      ],
+      "epd": "rnb1qrk1/ppp1b1pp/3ppn2/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - -",
+      "plies": 14
+    },
+    {
+      "eco": "A89",
+      "name": "Dutch Defense: Leningrad Variation, Matulovic Variation",
+      "variation": "Leningrad Variation, Matulovic Variation",
+      "san": [
+        "d4",
+        "f5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "O-O",
+        "O-O",
+        "c4",
+        "d6",
+        "Nc3",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "e1g1",
+        "e8g8",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "b8c6"
+      ],
+      "epd": "r1bq1rk1/ppp1p1bp/2np1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - -",
+      "plies": 14
+    },
+    {
+      "eco": "A88",
+      "name": "Dutch Defense: Leningrad Variation, Warsaw Variation",
+      "variation": "Leningrad Variation, Warsaw Variation",
+      "san": [
+        "d4",
+        "f5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "O-O",
+        "O-O",
+        "c4",
+        "d6",
+        "Nc3",
+        "c6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "e1g1",
+        "e8g8",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "c7c6"
+      ],
+      "epd": "rnbq1rk1/pp2p1bp/2pp1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - -",
+      "plies": 14
+    },
+    {
+      "eco": "A95",
+      "name": "Dutch Defense: Stonewall Variation",
+      "variation": "Stonewall Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d5",
+        "Nc3",
+        "c6"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d5",
+        "b1c3",
+        "c7c6"
+      ],
+      "epd": "rnbq1rk1/pp2b1pp/2p1pn2/3p1p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 w - -",
+      "plies": 14
+    },
+    {
+      "eco": "A98",
+      "name": "Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation, Alatortsev-Lisitsyn Line",
+      "variation": "Classical Variation, Ilyin-Zhenevsky Variation, Alatortsev-Lisitsyn Line",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d6",
+        "Nc3",
+        "Qe8",
+        "Qc2"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d6",
+        "b1c3",
+        "d8e8",
+        "d1c2"
+      ],
+      "epd": "rnb1qrk1/ppp1b1pp/3ppn2/5p2/2PP4/2N2NP1/PPQ1PPBP/R1B2RK1 b - -",
+      "plies": 15
+    },
+    {
+      "eco": "A99",
+      "name": "Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation, Modern Main Line",
+      "variation": "Classical Variation, Ilyin-Zhenevsky Variation, Modern Main Line",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d6",
+        "Nc3",
+        "Qe8",
+        "b3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d6",
+        "b1c3",
+        "d8e8",
+        "b2b3"
+      ],
+      "epd": "rnb1qrk1/ppp1b1pp/3ppn2/5p2/2PP4/1PN2NP1/P3PPBP/R1BQ1RK1 b - -",
+      "plies": 15
+    },
+    {
+      "eco": "A97",
+      "name": "Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation, Winter Variation",
+      "variation": "Classical Variation, Ilyin-Zhenevsky Variation, Winter Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d6",
+        "Nc3",
+        "Qe8",
+        "Re1"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d6",
+        "b1c3",
+        "d8e8",
+        "f1e1"
+      ],
+      "epd": "rnb1qrk1/ppp1b1pp/3ppn2/5p2/2PP4/2N2NP1/PP2PPBP/R1BQR1K1 b - -",
+      "plies": 15
+    },
+    {
+      "eco": "A94",
+      "name": "Dutch Defense: Stonewall Variation",
+      "variation": "Stonewall Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d5",
+        "b3",
+        "c6",
+        "Ba3"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d5",
+        "b2b3",
+        "c7c6",
+        "c1a3"
+      ],
+      "epd": "rnbq1rk1/pp2b1pp/2p1pn2/3p1p2/2PP4/BP3NP1/P3PPBP/RN1Q1RK1 b - -",
+      "plies": 15
+    },
+    {
+      "eco": "A95",
+      "name": "Dutch Defense: Stonewall Variation, Chekhover Variation",
+      "variation": "Stonewall Variation, Chekhover Variation",
+      "san": [
+        "d4",
+        "f5",
+        "c4",
+        "Nf6",
+        "g3",
+        "e6",
+        "Bg2",
+        "Be7",
+        "Nf3",
+        "O-O",
+        "O-O",
+        "d5",
+        "Nc3",
+        "c6",
+        "Qc2",
+        "Qe8",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "e8g8",
+        "e1g1",
+        "d7d5",
+        "b1c3",
+        "c7c6",
+        "d1c2",
+        "d8e8",
+        "c1g5"
+      ],
+      "epd": "rnb1qrk1/pp2b1pp/2p1pn2/3p1pB1/2PP4/2N2NP1/PPQ1PPBP/R4RK1 b - -",
+      "plies": 17
+    }
+  ]
+}

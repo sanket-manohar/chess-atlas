@@ -1,0 +1,23 @@
+{
+  "family": "Canard Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A45",
+      "name": "Canard Opening",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "f4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "f2f4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P1P2/8/PPP1P1PP/RNBQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

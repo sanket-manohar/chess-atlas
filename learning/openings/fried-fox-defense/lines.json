@@ -1,0 +1,25 @@
+{
+  "family": "Fried Fox Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Fried Fox Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "f6",
+        "d4",
+        "Kf7"
+      ],
+      "uci": [
+        "e2e4",
+        "f7f6",
+        "d2d4",
+        "e8f7"
+      ],
+      "epd": "rnbq1bnr/pppppkpp/5p2/8/3PP3/8/PPP2PPP/RNBQKBNR w KQ -",
+      "plies": 4
+    }
+  ]
+}

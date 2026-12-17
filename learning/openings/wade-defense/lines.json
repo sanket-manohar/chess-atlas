@@ -1,0 +1,25 @@
+{
+  "family": "Wade Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A41",
+      "name": "Wade Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d6",
+        "Nf3",
+        "Bg4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "c8g4"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/3p4/8/3P2b1/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    }
+  ]
+}

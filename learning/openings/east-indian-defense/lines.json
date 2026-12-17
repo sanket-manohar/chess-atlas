@@ -1,0 +1,25 @@
+{
+  "family": "East Indian Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A48",
+      "name": "East Indian Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    }
+  ]
+}

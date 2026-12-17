@@ -1,0 +1,267 @@
+{
+  "family": "Latvian Gambit Accepted",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "exf5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "e4f5"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/8/4pP2/8/5N2/PPPP1PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Foltys-Leonhardt Variation",
+      "variation": "Foltys-Leonhardt Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "Nc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "e5c4"
+      ],
+      "epd": "rnb1kbnr/pppp2pp/5q2/5p2/2N1P3/8/PPPP1PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Main Line",
+      "variation": "Main Line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "d2d4"
+      ],
+      "epd": "rnb1kbnr/pppp2pp/5q2/4Np2/3PP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Bilguer Variation",
+      "variation": "Bilguer Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "d4",
+        "d6",
+        "Nc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "d2d4",
+        "d7d6",
+        "e5c4"
+      ],
+      "epd": "rnb1kbnr/ppp3pp/3p1q2/5p2/2NPP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Foltys Variation",
+      "variation": "Foltys Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "Nc4",
+        "fxe4",
+        "d3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "e5c4",
+        "f5e4",
+        "d2d3"
+      ],
+      "epd": "rnb1kbnr/pppp2pp/5q2/8/2N1p3/3P4/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Leonhardt Variation",
+      "variation": "Leonhardt Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "Nc4",
+        "fxe4",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "e5c4",
+        "f5e4",
+        "b1c3"
+      ],
+      "epd": "rnb1kbnr/pppp2pp/5q2/8/2N1p3/2N5/PPPP1PPP/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Bronstein Attack",
+      "variation": "Bronstein Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "d4",
+        "d6",
+        "Nc4",
+        "fxe4",
+        "Be2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "d2d4",
+        "d7d6",
+        "e5c4",
+        "f5e4",
+        "f1e2"
+      ],
+      "epd": "rnb1kbnr/ppp3pp/3p1q2/8/2NPp3/8/PPP1BPPP/RNBQK2R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Nimzowitsch Attack",
+      "variation": "Nimzowitsch Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "d4",
+        "d6",
+        "Nc4",
+        "fxe4",
+        "Ne3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "d2d4",
+        "d7d6",
+        "e5c4",
+        "f5e4",
+        "c4e3"
+      ],
+      "epd": "rnb1kbnr/ppp3pp/3p1q2/8/3Pp3/4N3/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C40",
+      "name": "Latvian Gambit Accepted: Bronstein Gambit",
+      "variation": "Bronstein Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "f5",
+        "Nxe5",
+        "Qf6",
+        "d4",
+        "d6",
+        "Nc4",
+        "fxe4",
+        "Qh5+",
+        "g6",
+        "Qe2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "f7f5",
+        "f3e5",
+        "d8f6",
+        "d2d4",
+        "d7d6",
+        "e5c4",
+        "f5e4",
+        "d1h5",
+        "g7g6",
+        "h5e2"
+      ],
+      "epd": "rnb1kbnr/ppp4p/3p1qp1/8/2NPp3/8/PPP1QPPP/RNB1KB1R b KQkq -",
+      "plies": 13
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "family": "Polish Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Polish Opening",
+      "variation": "Main line",
+      "san": [
+        "b4"
+      ],
+      "uci": [
+        "b2b4"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/1P6/8/P1PPPPPP/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Birmingham Gambit",
+      "variation": "Birmingham Gambit",
+      "san": [
+        "b4",
+        "c5"
+      ],
+      "uci": [
+        "b2b4",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/8/2p5/1P6/8/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Dutch Defense",
+      "variation": "Dutch Defense",
+      "san": [
+        "b4",
+        "f5"
+      ],
+      "uci": [
+        "b2b4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/1P6/8/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Grigorian Variation",
+      "variation": "Grigorian Variation",
+      "san": [
+        "b4",
+        "Nc6"
+      ],
+      "uci": [
+        "b2b4",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppppppp/2n5/8/1P6/8/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Karniewski Variation",
+      "variation": "Karniewski Variation",
+      "san": [
+        "b4",
+        "Nh6"
+      ],
+      "uci": [
+        "b2b4",
+        "g8h6"
+      ],
+      "epd": "rnbqkb1r/pppppppp/7n/8/1P6/8/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Outflank Variation",
+      "variation": "Outflank Variation",
+      "san": [
+        "b4",
+        "c6"
+      ],
+      "uci": [
+        "b2b4",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/2p5/8/1P6/8/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Symmetrical Variation",
+      "variation": "Symmetrical Variation",
+      "san": [
+        "b4",
+        "b5"
+      ],
+      "uci": [
+        "b2b4",
+        "b7b5"
+      ],
+      "epd": "rnbqkbnr/p1pppppp/8/1p6/1P6/8/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Bugayev Attack",
+      "variation": "Bugayev Attack",
+      "san": [
+        "b4",
+        "e5",
+        "a3"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e5",
+        "a2a3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/1P6/P7/2PPPPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Baltic Defense",
+      "variation": "Baltic Defense",
+      "san": [
+        "b4",
+        "d5",
+        "Bb2",
+        "Bf5"
+      ],
+      "uci": [
+        "b2b4",
+        "d7d5",
+        "c1b2",
+        "c8f5"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/3p1b2/1P6/8/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Czech Defense",
+      "variation": "Czech Defense",
+      "san": [
+        "b4",
+        "e5",
+        "Bb2",
+        "d6"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e5",
+        "c1b2",
+        "d7d6"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4p3/1P6/8/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: German Defense",
+      "variation": "German Defense",
+      "san": [
+        "b4",
+        "d5",
+        "Bb2",
+        "Qd6"
+      ],
+      "uci": [
+        "b2b4",
+        "d7d5",
+        "c1b2",
+        "d8d6"
+      ],
+      "epd": "rnb1kbnr/ppp1pppp/3q4/3p4/1P6/8/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: King's Indian Variation",
+      "variation": "King's Indian Variation",
+      "san": [
+        "b4",
+        "Nf6",
+        "Bb2",
+        "g6"
+      ],
+      "uci": [
+        "b2b4",
+        "g8f6",
+        "c1b2",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/1P6/8/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Wolferts Gambit",
+      "variation": "Wolferts Gambit",
+      "san": [
+        "b4",
+        "e5",
+        "Bb2",
+        "c5"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e5",
+        "c1b2",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp1p1ppp/8/2p1p3/1P6/8/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Bugayev Advance Variation",
+      "variation": "Bugayev Advance Variation",
+      "san": [
+        "b4",
+        "e5",
+        "Bb2",
+        "f6",
+        "b5"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e5",
+        "c1b2",
+        "f7f6",
+        "b4b5"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/5p2/1P2p3/8/8/PBPPPPPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: King's Indian Variation, Schiffler Attack",
+      "variation": "King's Indian Variation, Schiffler Attack",
+      "san": [
+        "b4",
+        "Nf6",
+        "Bb2",
+        "g6",
+        "e4"
+      ],
+      "uci": [
+        "b2b4",
+        "g8f6",
+        "c1b2",
+        "g7g6",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/1P2P3/8/PBPP1PPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Myers Variation",
+      "variation": "Myers Variation",
+      "san": [
+        "b4",
+        "d5",
+        "Bb2",
+        "c6",
+        "a4"
+      ],
+      "uci": [
+        "b2b4",
+        "d7d5",
+        "c1b2",
+        "c7c6",
+        "a2a4"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/2p5/3p4/PP6/8/1BPPPPPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Outflank Variation, Schuehler Gambit",
+      "variation": "Outflank Variation, Schuehler Gambit",
+      "san": [
+        "b4",
+        "c6",
+        "Bb2",
+        "a5",
+        "b5"
+      ],
+      "uci": [
+        "b2b4",
+        "c7c6",
+        "c1b2",
+        "a7a5",
+        "b4b5"
+      ],
+      "epd": "rnbqkbnr/1p1ppppp/2p5/pP6/8/8/PBPPPPPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Tartakower Gambit",
+      "variation": "Tartakower Gambit",
+      "san": [
+        "b4",
+        "e5",
+        "Bb2",
+        "f6",
+        "e4"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e5",
+        "c1b2",
+        "f7f6",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/5p2/4p3/1P2P3/8/PBPP1PPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A05",
+      "name": "Polish Opening: Zukertort System",
+      "variation": "Zukertort System",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "b4",
+        "g6",
+        "Bb2"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "b2b4",
+        "g7g6",
+        "c1b2"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/1P6/5N2/PBPPPPPP/RN1QKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Queen's Indian Variation",
+      "variation": "Queen's Indian Variation",
+      "san": [
+        "b4",
+        "e6",
+        "Bb2",
+        "Nf6",
+        "b5",
+        "b6"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e6",
+        "c1b2",
+        "g8f6",
+        "b4b5",
+        "b7b6"
+      ],
+      "epd": "rnbqkb1r/p1pp1ppp/1p2pn2/1P6/8/8/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Queenside Defense",
+      "variation": "Queenside Defense",
+      "san": [
+        "b4",
+        "e6",
+        "Bb2",
+        "Nf6",
+        "b5",
+        "a6"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e6",
+        "c1b2",
+        "g8f6",
+        "b4b5",
+        "a7a6"
+      ],
+      "epd": "rnbqkb1r/1ppp1ppp/p3pn2/1P6/8/8/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Schiffler-Sokolsky Variation",
+      "variation": "Schiffler-Sokolsky Variation",
+      "san": [
+        "b4",
+        "e6",
+        "Bb2",
+        "Nf6",
+        "b5",
+        "d5",
+        "e3"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e6",
+        "c1b2",
+        "g8f6",
+        "b4b5",
+        "d7d5",
+        "e2e3"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/1P1p4/8/4P3/PBPP1PPP/RN1QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Schuehler Gambit",
+      "variation": "Schuehler Gambit",
+      "san": [
+        "b4",
+        "c6",
+        "Bb2",
+        "a5",
+        "b5",
+        "cxb5",
+        "e4"
+      ],
+      "uci": [
+        "b2b4",
+        "c7c6",
+        "c1b2",
+        "a7a5",
+        "b4b5",
+        "c6b5",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/1p1ppppp/8/pp6/4P3/8/PBPP1PPP/RN1QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: King's Indian Variation, Sokolsky Attack",
+      "variation": "King's Indian Variation, Sokolsky Attack",
+      "san": [
+        "b4",
+        "Nf6",
+        "Bb2",
+        "g6",
+        "c4",
+        "Bg7",
+        "e3",
+        "d6",
+        "Nf3",
+        "O-O",
+        "d4"
+      ],
+      "uci": [
+        "b2b4",
+        "g8f6",
+        "c1b2",
+        "g7g6",
+        "c2c4",
+        "f8g7",
+        "e2e3",
+        "d7d6",
+        "g1f3",
+        "e8g8",
+        "d2d4"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/3p1np1/8/1PPP4/4PN2/PB3PPP/RN1QKB1R b KQ -",
+      "plies": 11
+    },
+    {
+      "eco": "A00",
+      "name": "Polish Opening: Rooks Swap Line",
+      "variation": "Rooks Swap Line",
+      "san": [
+        "b4",
+        "e6",
+        "Bb2",
+        "Nf6",
+        "b5",
+        "a6",
+        "a4",
+        "axb5",
+        "axb5",
+        "Rxa1",
+        "Bxa1"
+      ],
+      "uci": [
+        "b2b4",
+        "e7e6",
+        "c1b2",
+        "g8f6",
+        "b4b5",
+        "a7a6",
+        "a2a4",
+        "a6b5",
+        "a4b5",
+        "a8a1",
+        "b2a1"
+      ],
+      "epd": "1nbqkb1r/1ppp1ppp/4pn2/1P6/8/8/2PPPPPP/BN1QKBNR b Kk -",
+      "plies": 11
+    }
+  ]
+}

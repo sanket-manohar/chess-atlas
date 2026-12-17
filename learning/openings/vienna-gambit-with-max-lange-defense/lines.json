@@ -1,0 +1,457 @@
+{
+  "family": "Vienna Gambit, with Max Lange Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Knight Variation",
+      "variation": "Knight Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/8/4Pp2/2N2N2/PPPP2PP/R1BQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit",
+      "variation": "Steinitz Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "d2d4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/8/3PPp2/2N5/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "variation": "Cunningham Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "Be7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "f8e7"
+      ],
+      "epd": "r1bqk1nr/ppppbppp/2n5/8/4Pp2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Quelle Gambit",
+      "variation": "Quelle Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "Bc5",
+        "fxe5",
+        "d6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "f8c5",
+        "f4e5",
+        "d7d6"
+      ],
+      "epd": "r1bqk1nr/ppp2ppp/2np4/2b1P3/4P3/2N5/PPPP2PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Pierce Gambit",
+      "variation": "Pierce Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "g7g5",
+        "d2d4"
+      ],
+      "epd": "r1bqkbnr/pppp1p1p/2n5/6p1/3PPp2/2N2N2/PPP3PP/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Main Line",
+      "variation": "Steinitz Gambit, Main Line",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "d4",
+        "Qh4+",
+        "Ke2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "d2d4",
+        "d8h4",
+        "e1e2"
+      ],
+      "epd": "r1b1kbnr/pppp1ppp/2n5/8/3PPp1q/2N5/PPP1K1PP/R1BQ1BNR b kq -",
+      "plies": 9
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Fraser-Minckwitz Defense",
+      "variation": "Steinitz Gambit, Fraser-Minckwitz Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "d4",
+        "Qh4+",
+        "Ke2",
+        "b6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "d2d4",
+        "d8h4",
+        "e1e2",
+        "b7b6"
+      ],
+      "epd": "r1b1kbnr/p1pp1ppp/1pn5/8/3PPp1q/2N5/PPP1K1PP/R1BQ1BNR w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Paulsen Defense",
+      "variation": "Steinitz Gambit, Paulsen Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "d4",
+        "Qh4+",
+        "Ke2",
+        "d6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "d2d4",
+        "d8h4",
+        "e1e2",
+        "d7d6"
+      ],
+      "epd": "r1b1kbnr/ppp2ppp/2np4/8/3PPp1q/2N5/PPP1K1PP/R1BQ1BNR w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Sörensen Defense",
+      "variation": "Steinitz Gambit, Sörensen Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "d4",
+        "Qh4+",
+        "Ke2",
+        "g5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "d2d4",
+        "d8h4",
+        "e1e2",
+        "g7g5"
+      ],
+      "epd": "r1b1kbnr/pppp1p1p/2n5/6p1/3PPp1q/2N5/PPP1K1PP/R1BQ1BNR w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Steinitz Gambit, Zukertort Defense",
+      "variation": "Steinitz Gambit, Zukertort Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "d4",
+        "Qh4+",
+        "Ke2",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "d2d4",
+        "d8h4",
+        "e1e2",
+        "d7d5"
+      ],
+      "epd": "r1b1kbnr/ppp2ppp/2n5/3p4/3PPp1q/2N5/PPP1K1PP/R1BQ1BNR w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit",
+      "variation": "Hamppe-Allgaier Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "h4",
+        "g4",
+        "Ng5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "g7g5",
+        "h2h4",
+        "g5g4",
+        "f3g5"
+      ],
+      "epd": "r1bqkbnr/pppp1p1p/2n5/6N1/4PppP/2N5/PPPP2P1/R1BQKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit, Alapin Variation",
+      "variation": "Hamppe-Allgaier Gambit, Alapin Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "h4",
+        "g4",
+        "Ng5",
+        "d6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "g7g5",
+        "h2h4",
+        "g5g4",
+        "f3g5",
+        "d7d6"
+      ],
+      "epd": "r1bqkbnr/ppp2p1p/2np4/6N1/4PppP/2N5/PPPP2P1/R1BQKB1R w KQkq -",
+      "plies": 12
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Hamppe-Muzio Gambit",
+      "variation": "Hamppe-Muzio Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "Bc4",
+        "g4",
+        "O-O",
+        "gxf3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "g7g5",
+        "f1c4",
+        "g5g4",
+        "e1g1",
+        "g4f3"
+      ],
+      "epd": "r1bqkbnr/pppp1p1p/2n5/8/2B1Pp2/2N2p2/PPPP2PP/R1BQ1RK1 w kq -",
+      "plies": 12
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Gambit, with Max Lange Defense: Hamppe-Allgaier Gambit, Thorold Variation",
+      "variation": "Hamppe-Allgaier Gambit, Thorold Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "exf4",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "g5",
+        "h4",
+        "g4",
+        "Ng5",
+        "h6",
+        "Nxf7",
+        "Kxf7",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "b8c6",
+        "b1c3",
+        "g7g5",
+        "h2h4",
+        "g5g4",
+        "f3g5",
+        "h7h6",
+        "g5f7",
+        "e8f7",
+        "d2d4"
+      ],
+      "epd": "r1bq1bnr/pppp1k2/2n4p/8/3PPppP/2N5/PPP3P1/R1BQKB1R b KQ -",
+      "plies": 15
+    }
+  ]
+}

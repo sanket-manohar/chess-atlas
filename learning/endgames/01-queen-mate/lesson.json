@@ -1,0 +1,13 @@
+{
+  "title": "King and queen against king",
+  "level": "Beginner",
+  "order": 1,
+  "theme": null,
+  "practice": [
+    {
+      "fen": "8/8/8/4k3/8/8/8/3QK3 w - - 0 1",
+      "task": "win",
+      "goal": "Checkmate the lone king."
+    }
+  ]
+}

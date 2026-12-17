@@ -1,0 +1,1401 @@
+{
+  "family": "King's Gambit Declined",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit",
+      "variation": "Falkbeer Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Keene's Defense",
+      "variation": "Keene's Defense",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Qh4+"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d8h4"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/8/4p3/4PP1q/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Mafia Defense",
+      "variation": "Mafia Defense",
+      "san": [
+        "e4",
+        "c5",
+        "f4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "c7c5",
+        "f2f4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pp1p1ppp/8/2p1p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Norwalde Variation",
+      "variation": "Norwalde Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Qf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d8f6"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/5q2/4p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Panteldakis Countergambit",
+      "variation": "Panteldakis Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/8/4pp2/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Petrov's Defense",
+      "variation": "Petrov's Defense",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Queen's Knight Defense",
+      "variation": "Queen's Knight Defense",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Nc6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Zilbermints Double Countergambit",
+      "variation": "Zilbermints Double Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "g5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/pppp1p1p/8/4p1p1/4PP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical Variation, Walthoffen Attack",
+      "variation": "Classical Variation, Walthoffen Attack",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Qh5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "d1h5"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/2b1p2Q/4PP2/8/PPPP2PP/RNB1KBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit Accepted",
+      "variation": "Falkbeer Countergambit Accepted",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3Pp3/5P2/8/PPPP2PP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Blackburne Attack",
+      "variation": "Falkbeer Countergambit, Blackburne Attack",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "g1f3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/5N2/PPPP2PP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Hinrichsen Gambit",
+      "variation": "Falkbeer Countergambit, Hinrichsen Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "d2d4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/3PPP2/8/PPP3PP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Milner-Barry Variation",
+      "variation": "Falkbeer Countergambit, Milner-Barry Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Keene's Defense",
+      "variation": "Keene's Defense",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Qh4+",
+        "g3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d8h4",
+        "g2g3"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/8/4p3/4PP1q/6P1/PPPP3P/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Miles Gambit",
+      "variation": "Falkbeer Countergambit, Miles Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "f8c5"
+      ],
+      "epd": "rnbqk1nr/ppp2ppp/8/2bPp3/5P2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Modern Transfer",
+      "variation": "Falkbeer Countergambit, Modern Transfer",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "exf4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5f4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3P4/5p2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit",
+      "variation": "Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp3ppp/2p5/3Pp3/5P2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Staunton Line",
+      "variation": "Falkbeer Countergambit, Staunton Line",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3P4/4pP2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Keene Defense",
+      "variation": "Keene Defense",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Qh4+",
+        "g3",
+        "Qe7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d8h4",
+        "g2g3",
+        "h4e7"
+      ],
+      "epd": "rnb1kbnr/ppppqppp/8/4p3/4PP2/6P1/PPPP3P/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Miles Defense",
+      "variation": "Miles Defense",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Nc6",
+        "Nf3",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "b8c6",
+        "g1f3",
+        "f7f5"
+      ],
+      "epd": "r1bqkbnr/pppp2pp/2n5/4pp2/4PP2/5N2/PPPP2PP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Panteldakis Countergambit, Greco Variation",
+      "variation": "Panteldakis Countergambit, Greco Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "f5",
+        "exf5",
+        "Qh4+"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "d8h4"
+      ],
+      "epd": "rnb1kbnr/pppp2pp/8/4pP2/5P1q/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Panteldakis Countergambit, Schiller's Defense",
+      "variation": "Panteldakis Countergambit, Schiller's Defense",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "f5",
+        "exf5",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "f8c5"
+      ],
+      "epd": "rnbqk1nr/pppp2pp/8/2b1pP2/5P2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Senechaud Countergambit",
+      "variation": "Senechaud Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "g5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "g7g5"
+      ],
+      "epd": "rnbqk1nr/pppp1p1p/8/2b1p1p1/4PP2/5N2/PPPP2PP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Soller-Zilbermints Gambit",
+      "variation": "Soller-Zilbermints Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "f6",
+        "fxe5",
+        "Nc6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f6",
+        "f4e5",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppp2pp/2n2p2/4P3/4P3/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Zilbermints Double Gambit",
+      "variation": "Zilbermints Double Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Nc6",
+        "Nf3",
+        "g5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "b8c6",
+        "g1f3",
+        "g7g5"
+      ],
+      "epd": "r1bqkbnr/pppp1p1p/2n5/4p1p1/4PP2/5N2/PPPP2PP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "d6",
+        "c3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "d7d6",
+        "c2c3"
+      ],
+      "epd": "rnbqk1nr/ppp2ppp/3p4/2b1p3/4PP2/2P2N2/PP1P2PP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical Variation, Rotlewi Countergambit",
+      "variation": "Classical Variation, Rotlewi Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "d6",
+        "b4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "d7d6",
+        "b2b4"
+      ],
+      "epd": "rnbqk1nr/ppp2ppp/3p4/2b1p3/1P2PP2/5N2/P1PP2PP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical, Soldatenkov Variation",
+      "variation": "Classical, Soldatenkov Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "d6",
+        "fxe5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "d7d6",
+        "f4e5"
+      ],
+      "epd": "rnbqk1nr/ppp2ppp/3p4/2b1P3/4P3/5N2/PPPP2PP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Anderssen Attack",
+      "variation": "Falkbeer Countergambit, Anderssen Attack",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "Bb5+"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "f1b5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/1B1P4/4pP2/8/PPPP2PP/RNBQK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit",
+      "variation": "Falkbeer Countergambit, Charousek Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3P4/4pP2/3P4/PPP3PP/RNBQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Norwalde Variation, Schubert Variation",
+      "variation": "Norwalde Variation, Schubert Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Qf6",
+        "Nc3",
+        "Qxf4",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d8f6",
+        "b1c3",
+        "f6f4",
+        "d2d4"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/8/4p3/3PPq2/2N5/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical Variation, Rubinstein Countergambit",
+      "variation": "Classical Variation, Rubinstein Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "d6",
+        "c3",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "d7d6",
+        "c2c3",
+        "f7f5"
+      ],
+      "epd": "rnbqk1nr/ppp3pp/3p4/2b1pp2/4PP2/2P2N2/PP1P2PP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical, Hanham Variation",
+      "variation": "Classical, Hanham Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "d6",
+        "Nc3",
+        "Nd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "d7d6",
+        "b1c3",
+        "b8d7"
+      ],
+      "epd": "r1bqk1nr/pppn1ppp/3p4/2b1p3/4PP2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Pickler Gambit",
+      "variation": "Falkbeer Countergambit, Pickler Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "c6",
+        "dxc6",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "d5c6",
+        "f8c5"
+      ],
+      "epd": "rnbqk1nr/pp3ppp/2P5/2b1p3/5P2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Hobbs-Zilbermints Gambit",
+      "variation": "Hobbs-Zilbermints Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Nc6",
+        "Nf3",
+        "g5",
+        "fxg5",
+        "h6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "b8c6",
+        "g1f3",
+        "g7g5",
+        "f4g5",
+        "h7h6"
+      ],
+      "epd": "r1bqkbnr/pppp1p2/2n4p/4p1P1/4P3/5N2/PPPP2PP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Panteldakis Countergambit, Shirazi Line",
+      "variation": "Panteldakis Countergambit, Shirazi Line",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "f5",
+        "exf5",
+        "exf4",
+        "Qh5+",
+        "Ke7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "e5f4",
+        "d1h5",
+        "e8e7"
+      ],
+      "epd": "rnbq1bnr/ppppk1pp/8/5P1Q/5p2/8/PPPP2PP/RNB1KBNR w KQ -",
+      "plies": 8
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit Accepted",
+      "variation": "Falkbeer Countergambit, Charousek Gambit Accepted",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "dxe4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "d3e4"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/3P4/4PP2/8/PPP3PP/RNBQKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit, Keres Variation",
+      "variation": "Falkbeer Countergambit, Charousek Gambit, Keres Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "Nd2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "b1d2"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/3P4/4pP2/3P4/PPPN2PP/R1BQKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit, Old Line",
+      "variation": "Falkbeer Countergambit, Charousek Gambit, Old Line",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "Qe2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "d1e2"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/3P4/4pP2/3P4/PPP1Q1PP/RNB1KBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Rubinstein Variation",
+      "variation": "Falkbeer Countergambit, Rubinstein Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "Nc3",
+        "Nf6",
+        "Qe2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "b1c3",
+        "g8f6",
+        "d1e2"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/3P4/4pP2/2N5/PPPPQ1PP/R1B1KBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Norwalde Variation, Bücker Gambit",
+      "variation": "Norwalde Variation, Bücker Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Qf6",
+        "Nc3",
+        "Qxf4",
+        "Nf3",
+        "Bb4",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d8f6",
+        "b1c3",
+        "f6f4",
+        "g1f3",
+        "f8b4",
+        "f1c4"
+      ],
+      "epd": "rnb1k1nr/pppp1ppp/8/4p3/1bB1Pq2/2N2N2/PPPP2PP/R1BQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical Variation, Euwe Attack",
+      "variation": "Classical Variation, Euwe Attack",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "d6",
+        "c3",
+        "Bg4",
+        "fxe5",
+        "dxe5",
+        "Qa4+"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "d7d6",
+        "c2c3",
+        "c8g4",
+        "f4e5",
+        "d6e5",
+        "d1a4"
+      ],
+      "epd": "rn1qk1nr/ppp2ppp/8/2b1p3/Q3P1b1/2P2N2/PP1P2PP/RNB1KB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit",
+      "variation": "Falkbeer Countergambit, Charousek Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "dxe4",
+        "Nxe4",
+        "Qe2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "d3e4",
+        "f6e4",
+        "d1e2"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/8/3P4/4nP2/8/PPP1Q1PP/RNB1KBNR b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Panteldakis Countergambit, Pawn Sacrifice Line",
+      "variation": "Panteldakis Countergambit, Pawn Sacrifice Line",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "f5",
+        "exf5",
+        "exf4",
+        "Qh5+",
+        "g6",
+        "fxg6",
+        "Qe7+",
+        "Kd1"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "e5f4",
+        "d1h5",
+        "g7g6",
+        "f5g6",
+        "d8e7",
+        "e1d1"
+      ],
+      "epd": "rnb1kbnr/ppppq2p/6P1/7Q/5p2/8/PPPP2PP/RNBK1BNR b kq -",
+      "plies": 11
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Panteldakis Countergambit, Symmetrical Variation",
+      "variation": "Panteldakis Countergambit, Symmetrical Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "f5",
+        "exf5",
+        "exf4",
+        "Nf3",
+        "d5",
+        "d4",
+        "Bd6",
+        "Bd3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "e5f4",
+        "g1f3",
+        "d7d5",
+        "d2d4",
+        "f8d6",
+        "f1d3"
+      ],
+      "epd": "rnbqk1nr/ppp3pp/3b4/3p1P2/3P1p2/3B1N2/PPP3PP/RNBQK2R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C31",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit, Morphy Defense",
+      "variation": "Falkbeer Countergambit, Charousek Gambit, Morphy Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Bb4",
+        "Bd2",
+        "e3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "f8b4",
+        "c1d2",
+        "e4e3"
+      ],
+      "epd": "rnbqk2r/ppp2ppp/5n2/3P4/1b3P2/2NPp3/PPPB2PP/R2QKBNR w KQkq -",
+      "plies": 12
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical, Réti Variation",
+      "variation": "Classical, Réti Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "Bc5",
+        "Nf3",
+        "d6",
+        "c3",
+        "f5",
+        "fxe5",
+        "dxe5",
+        "d4",
+        "exd4",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f8c5",
+        "g1f3",
+        "d7d6",
+        "c2c3",
+        "f7f5",
+        "f4e5",
+        "d6e5",
+        "d2d4",
+        "e5d4",
+        "f1c4"
+      ],
+      "epd": "rnbqk1nr/ppp3pp/8/2b2p2/2BpP3/2P2N2/PP4PP/RNBQK2R b KQkq -",
+      "plies": 13
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit, Main Line",
+      "variation": "Falkbeer Countergambit, Charousek Gambit, Main Line",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "dxe4",
+        "Nxe4",
+        "Nf3",
+        "Bc5",
+        "Qe2",
+        "Bf5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "d3e4",
+        "f6e4",
+        "g1f3",
+        "f8c5",
+        "d1e2",
+        "c8f5"
+      ],
+      "epd": "rn1qk2r/ppp2ppp/8/2bP1b2/4nP2/5N2/PPP1Q1PP/RNB1KB1R w KQkq -",
+      "plies": 14
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Variation",
+      "variation": "Falkbeer Countergambit, Charousek Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "dxe4",
+        "Nxe4",
+        "Qe2",
+        "Qxd5",
+        "Nd2",
+        "f5",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "d3e4",
+        "f6e4",
+        "d1e2",
+        "d8d5",
+        "b1d2",
+        "f7f5",
+        "g2g4"
+      ],
+      "epd": "rnb1kb1r/ppp3pp/8/3q1p2/4nPP1/8/PPPNQ2P/R1B1KBNR b KQkq -",
+      "plies": 15
+    },
+    {
+      "eco": "C30",
+      "name": "King's Gambit Declined: Classical, Svenonius Variation",
+      "variation": "Classical, Svenonius Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Bc4",
+        "Nc6",
+        "Nc3",
+        "Nf6",
+        "d3",
+        "Bc5",
+        "f4",
+        "d6",
+        "Nf3",
+        "Bg4",
+        "h3",
+        "Bxf3",
+        "Qxf3",
+        "exf4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f1c4",
+        "b8c6",
+        "b1c3",
+        "g8f6",
+        "d2d3",
+        "f8c5",
+        "f2f4",
+        "d7d6",
+        "g1f3",
+        "c8g4",
+        "h2h3",
+        "g4f3",
+        "d1f3",
+        "e5f4"
+      ],
+      "epd": "r2qk2r/ppp2ppp/2np1n2/2b5/2B1Pp2/2NP1Q1P/PPP3P1/R1B1K2R w KQkq -",
+      "plies": 16
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Tarrasch Variation",
+      "variation": "Falkbeer Countergambit, Tarrasch Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "dxe4",
+        "Nxe4",
+        "Nf3",
+        "Bc5",
+        "Qe2",
+        "Bf5",
+        "g4",
+        "O-O"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "d3e4",
+        "f6e4",
+        "g1f3",
+        "f8c5",
+        "d1e2",
+        "c8f5",
+        "g2g4",
+        "e8g8"
+      ],
+      "epd": "rn1q1rk1/ppp2ppp/8/2bP1b2/4nPP1/5N2/PPP1Q2P/RNB1KB1R w KQ -",
+      "plies": 16
+    },
+    {
+      "eco": "C32",
+      "name": "King's Gambit Declined: Falkbeer Countergambit, Alapin Variation",
+      "variation": "Falkbeer Countergambit, Alapin Variation",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "exd5",
+        "e4",
+        "d3",
+        "Nf6",
+        "dxe4",
+        "Nxe4",
+        "Nf3",
+        "Bc5",
+        "Qe2",
+        "Bf2+",
+        "Kd1",
+        "Qxd5+",
+        "Nfd2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "e4d5",
+        "e5e4",
+        "d2d3",
+        "g8f6",
+        "d3e4",
+        "f6e4",
+        "g1f3",
+        "f8c5",
+        "d1e2",
+        "c5f2",
+        "e1d1",
+        "d8d5",
+        "f3d2"
+      ],
+      "epd": "rnb1k2r/ppp2ppp/8/3q4/4nP2/8/PPPNQbPP/RNBK1B1R b kq -",
+      "plies": 17
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "family": "Englund Gambit Declined",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Declined",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "e5",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4d5"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/3Pp3/8/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Declined: Reversed Alekhine",
+      "variation": "Reversed Alekhine",
+      "san": [
+        "d4",
+        "e5",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "g1f3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Declined: Reversed French",
+      "variation": "Reversed French",
+      "san": [
+        "d4",
+        "e5",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "e2e3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/3P4/4P3/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Declined: Reversed Krebs",
+      "variation": "Reversed Krebs",
+      "san": [
+        "d4",
+        "e5",
+        "Nf3",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "g1f3",
+        "e5e4"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/3Pp3/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Declined: Reversed Brooklyn",
+      "variation": "Reversed Brooklyn",
+      "san": [
+        "d4",
+        "e5",
+        "Nf3",
+        "e4",
+        "Ng1"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "g1f3",
+        "e5e4",
+        "f3g1"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/3Pp3/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Declined: Reversed Mokele Mbembe",
+      "variation": "Reversed Mokele Mbembe",
+      "san": [
+        "d4",
+        "e5",
+        "Nf3",
+        "e4",
+        "Ne5"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "g1f3",
+        "e5e4",
+        "f3e5"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4N3/3Pp3/8/PPP1PPPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit Declined: Diemer Counterattack",
+      "variation": "Diemer Counterattack",
+      "san": [
+        "d4",
+        "e5",
+        "d5",
+        "Bc5",
+        "e4",
+        "Qh4"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4d5",
+        "f8c5",
+        "e2e4",
+        "d8h4"
+      ],
+      "epd": "rnb1k1nr/pppp1ppp/8/2bPp3/4P2q/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    }
+  ]
+}

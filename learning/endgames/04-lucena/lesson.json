@@ -1,0 +1,13 @@
+{
+  "title": "The Lucena position",
+  "level": "Advanced",
+  "order": 4,
+  "theme": null,
+  "practice": [
+    {
+      "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+      "task": "win",
+      "goal": "Build a bridge and promote."
+    }
+  ]
+}

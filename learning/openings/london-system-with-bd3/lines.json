@@ -1,0 +1,35 @@
+{
+  "family": "London System, with Bd3",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A48",
+      "name": "London System, with Bd3",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bf4",
+        "Bg7",
+        "e3",
+        "d6",
+        "Bd3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "d7d6",
+        "f1d3"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3P1B2/3BPN2/PPP2PPP/RN1QK2R b KQkq -",
+      "plies": 9
+    }
+  ]
+}

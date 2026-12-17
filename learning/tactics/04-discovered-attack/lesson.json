@@ -1,0 +1,16 @@
+{
+  "title": "Discovered attack and discovered check",
+  "level": "Intermediate",
+  "order": 4,
+  "theme": "discoveredAttack",
+  "practice": [
+    {
+      "fen": "1q2k3/8/8/4B3/8/8/8/4R1K1 w - - 0 1",
+      "task": "line",
+      "line": [
+        "e5b8"
+      ],
+      "goal": "Take the queen with discovered check."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "The board and the pieces",
+  "level": "Beginner",
+  "order": 1,
+  "theme": null,
+  "practice": [
+    {
+      "fen": "8/8/8/8/3N4/8/8/K6k w - - 0 1",
+      "task": "free",
+      "goal": "Move the knight around and see the L-shape."
+    }
+  ]
+}

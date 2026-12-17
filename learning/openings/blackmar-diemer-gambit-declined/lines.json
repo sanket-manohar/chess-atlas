@@ -1,0 +1,251 @@
+{
+  "family": "Blackmar-Diemer Gambit Declined",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Brombacher Countergambit",
+      "variation": "Brombacher Countergambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "c5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "c7c5"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/5n2/2p5/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Elbert Countergambit",
+      "variation": "Elbert Countergambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/4p3/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Gedult Defense",
+      "variation": "Gedult Defense",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "a6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "a7a6"
+      ],
+      "epd": "rnbqkb1r/1pp1pppp/p4n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Lamb Defense",
+      "variation": "Lamb Defense",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "b8c6"
+      ],
+      "epd": "r1bqkb1r/ppp1pppp/2n2n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Langeheinicke Defense",
+      "variation": "Langeheinicke Defense",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "e3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "e4e3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/8/3P4/2N1pP2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: O'Kelly Defense",
+      "variation": "O'Kelly Defense",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "c6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/2p2n2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Vienna Defense",
+      "variation": "Vienna Defense",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "Bf5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "c8f5"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/5b2/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Weinsbach Defense",
+      "variation": "Weinsbach Defense",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "e6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "e7e6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/8/3Pp3/2N2P2/PPP3PP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit Declined: Weinsbach Defense, Pfrang Gambit",
+      "variation": "Weinsbach Defense, Pfrang Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "f3",
+        "e6",
+        "fxe4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "e7e6",
+        "f3e4"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/8/3PP3/2N5/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 9
+    }
+  ]
+}

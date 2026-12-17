@@ -1,0 +1,122 @@
+{
+  "family": "Barnes Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Barnes Opening",
+      "variation": "Main line",
+      "san": [
+        "f3"
+      ],
+      "uci": [
+        "f2f3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/5P2/PPPPP1PP/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Barnes Opening: Hammerschlag",
+      "variation": "Hammerschlag",
+      "san": [
+        "f3",
+        "e5",
+        "Kf2"
+      ],
+      "uci": [
+        "f2f3",
+        "e7e5",
+        "e1f2"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/8/5P2/PPPPPKPP/RNBQ1BNR b kq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Barnes Opening: Fool's Mate",
+      "variation": "Fool's Mate",
+      "san": [
+        "f3",
+        "e5",
+        "g4",
+        "Qh4#"
+      ],
+      "uci": [
+        "f2f3",
+        "e7e5",
+        "g2g4",
+        "d8h4"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/8/4p3/6Pq/5P2/PPPPP2P/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Barnes Opening: Gedult Gambit",
+      "variation": "Gedult Gambit",
+      "san": [
+        "f3",
+        "f5",
+        "e4",
+        "fxe4",
+        "Nc3"
+      ],
+      "uci": [
+        "f2f3",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/8/4p3/2N2P2/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C20",
+      "name": "Barnes Opening: Walkerling",
+      "variation": "Walkerling",
+      "san": [
+        "f3",
+        "e5",
+        "e4",
+        "Nf6",
+        "Bc4"
+      ],
+      "uci": [
+        "f2f3",
+        "e7e5",
+        "e2e4",
+        "g8f6",
+        "f1c4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/5P2/PPPP2PP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Barnes Opening: Gedult Gambit",
+      "variation": "Gedult Gambit",
+      "san": [
+        "f3",
+        "d5",
+        "e4",
+        "g6",
+        "d4",
+        "dxe4",
+        "c3"
+      ],
+      "uci": [
+        "f2f3",
+        "d7d5",
+        "e2e4",
+        "g7g6",
+        "d2d4",
+        "d5e4",
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/ppp1pp1p/6p1/8/3Pp3/2P2P2/PP4PP/RNBQKBNR b KQkq -",
+      "plies": 7
+    }
+  ]
+}

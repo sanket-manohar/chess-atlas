@@ -1,0 +1,23 @@
+{
+  "family": "Basque Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A45",
+      "name": "Basque Opening",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "b3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "b2b3"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P4/1P6/P1P1PPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

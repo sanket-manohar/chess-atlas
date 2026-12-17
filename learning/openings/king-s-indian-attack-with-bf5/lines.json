@@ -1,0 +1,165 @@
+{
+  "family": "King's Indian Attack, with Bf5",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack, with Bf5",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bf5"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "e1g1",
+        "c8f5"
+      ],
+      "epd": "rn1qkb1r/pp2pppp/2p2n2/3p1b2/8/5NP1/PPPPPPBP/RNBQ1RK1 w kq -",
+      "plies": 8
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack, with Bf5",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bf5",
+        "d3",
+        "h6"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "e1g1",
+        "c8f5",
+        "d2d3",
+        "h7h6"
+      ],
+      "epd": "rn1qkb1r/pp2ppp1/2p2n1p/3p1b2/8/3P1NP1/PPP1PPBP/RNBQ1RK1 w kq -",
+      "plies": 10
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack, with Bf5",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bf5",
+        "d3",
+        "e6",
+        "Nbd2"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "e1g1",
+        "c8f5",
+        "d2d3",
+        "e7e6",
+        "b1d2"
+      ],
+      "epd": "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/8/3P1NP1/PPPNPPBP/R1BQ1RK1 b kq -",
+      "plies": 11
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack, with Bf5",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bf5",
+        "d3",
+        "e6",
+        "Nh4"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "e1g1",
+        "c8f5",
+        "d2d3",
+        "e7e6",
+        "f3h4"
+      ],
+      "epd": "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/7N/3P2P1/PPP1PPBP/RNBQ1RK1 b kq -",
+      "plies": 11
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack, with Bf5",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "c6",
+        "O-O",
+        "Bf5",
+        "d3",
+        "h6",
+        "c4",
+        "dxc4"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "e1g1",
+        "c8f5",
+        "d2d3",
+        "h7h6",
+        "c2c4",
+        "d5c4"
+      ],
+      "epd": "rn1qkb1r/pp2ppp1/2p2n1p/5b2/2p5/3P1NP1/PP2PPBP/RNBQ1RK1 w kq -",
+      "plies": 12
+    }
+  ]
+}

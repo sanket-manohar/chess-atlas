@@ -1,0 +1,176 @@
+{
+  "family": "Danish Gambit Accepted",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C21",
+      "name": "Danish Gambit Accepted",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "dxc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3",
+        "d4c3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/4P3/2p5/PP3PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C21",
+      "name": "Danish Gambit Accepted: Svenonius Defense",
+      "variation": "Svenonius Defense",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "Ne7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3",
+        "g8e7"
+      ],
+      "epd": "rnbqkb1r/ppppnppp/8/8/3pP3/2P5/PP3PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C21",
+      "name": "Danish Gambit Accepted: Chigorin Defense",
+      "variation": "Chigorin Defense",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "dxc3",
+        "Bc4",
+        "cxb2",
+        "Bxb2",
+        "Qe7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3",
+        "d4c3",
+        "f1c4",
+        "c3b2",
+        "c1b2",
+        "d8e7"
+      ],
+      "epd": "rnb1kbnr/ppppqppp/8/8/2B1P3/8/PB3PPP/RN1QK1NR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C21",
+      "name": "Danish Gambit Accepted: Classical Defense",
+      "variation": "Classical Defense",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "dxc3",
+        "Bc4",
+        "cxb2",
+        "Bxb2",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3",
+        "d4c3",
+        "f1c4",
+        "c3b2",
+        "c1b2",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/8/2B1P3/8/PB3PPP/RN1QK1NR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C21",
+      "name": "Danish Gambit Accepted: Copenhagen Defense",
+      "variation": "Copenhagen Defense",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "dxc3",
+        "Bc4",
+        "cxb2",
+        "Bxb2",
+        "Bb4+"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3",
+        "d4c3",
+        "f1c4",
+        "c3b2",
+        "c1b2",
+        "f8b4"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/8/1bB1P3/8/PB3PPP/RN1QK1NR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C21",
+      "name": "Danish Gambit Accepted: Schlechter Defense",
+      "variation": "Schlechter Defense",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "dxc3",
+        "Bc4",
+        "cxb2",
+        "Bxb2",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3",
+        "d4c3",
+        "f1c4",
+        "c3b2",
+        "c1b2",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3p4/2B1P3/8/PB3PPP/RN1QK1NR w KQkq -",
+      "plies": 10
+    }
+  ]
+}

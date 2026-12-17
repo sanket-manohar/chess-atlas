@@ -1,0 +1,33 @@
+{
+  "family": "Zaire Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Zaire Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nc6",
+        "d5",
+        "Nb8",
+        "e4",
+        "Nf6",
+        "e5",
+        "Ng8"
+      ],
+      "uci": [
+        "d2d4",
+        "b8c6",
+        "d4d5",
+        "c6b8",
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6g8"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/3PP3/8/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 8
+    }
+  ]
+}

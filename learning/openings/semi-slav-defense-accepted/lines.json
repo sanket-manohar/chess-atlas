@@ -1,0 +1,37 @@
+{
+  "family": "Semi-Slav Defense Accepted",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "D44",
+      "name": "Semi-Slav Defense Accepted",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "c4",
+        "c6",
+        "Nf3",
+        "Nf6",
+        "Nc3",
+        "e6",
+        "Bg5",
+        "dxc4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "b1c3",
+        "e7e6",
+        "c1g5",
+        "d5c4"
+      ],
+      "epd": "rnbqkb1r/pp3ppp/2p1pn2/6B1/2pP4/2N2N2/PP2PPPP/R2QKB1R w KQkq -",
+      "plies": 10
+    }
+  ]
+}

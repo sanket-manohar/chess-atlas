@@ -1,0 +1,102 @@
+{
+  "family": "St. George Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "St. George Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "a6"
+      ],
+      "uci": [
+        "e2e4",
+        "a7a6"
+      ],
+      "epd": "rnbqkbnr/1ppppppp/p7/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B00",
+      "name": "St. George Defense: Zilbermints Gambit",
+      "variation": "Zilbermints Gambit",
+      "san": [
+        "e4",
+        "a6",
+        "d4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "a7a6",
+        "d2d4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/1ppp1ppp/p7/4p3/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B00",
+      "name": "St. George Defense: Polish Variation",
+      "variation": "Polish Variation",
+      "san": [
+        "e4",
+        "a6",
+        "d4",
+        "b5",
+        "Nf3",
+        "Bb7",
+        "Bd3",
+        "e6"
+      ],
+      "uci": [
+        "e2e4",
+        "a7a6",
+        "d2d4",
+        "b7b5",
+        "g1f3",
+        "c8b7",
+        "f1d3",
+        "e7e6"
+      ],
+      "epd": "rn1qkbnr/1bpp1ppp/p3p3/1p6/3PP3/3B1N2/PPP2PPP/RNBQK2R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B00",
+      "name": "St. George Defense: San Jorge Variation",
+      "variation": "San Jorge Variation",
+      "san": [
+        "e4",
+        "a6",
+        "d4",
+        "b5",
+        "Nf3",
+        "Bb7",
+        "Bd3",
+        "d6",
+        "O-O",
+        "g6",
+        "c3",
+        "Bg7"
+      ],
+      "uci": [
+        "e2e4",
+        "a7a6",
+        "d2d4",
+        "b7b5",
+        "g1f3",
+        "c8b7",
+        "f1d3",
+        "d7d6",
+        "e1g1",
+        "g7g6",
+        "c2c3",
+        "f8g7"
+      ],
+      "epd": "rn1qk1nr/1bp1ppbp/p2p2p1/1p6/3PP3/2PB1N2/PP3PPP/RNBQ1RK1 w kq -",
+      "plies": 12
+    }
+  ]
+}

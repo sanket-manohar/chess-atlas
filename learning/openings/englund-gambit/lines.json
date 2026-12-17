@@ -1,0 +1,195 @@
+{
+  "family": "Englund Gambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Englund Gambit",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Hartlaub-Charlick Gambit",
+      "variation": "Hartlaub-Charlick Gambit",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "d7d6"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4P3/8/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Mosquito Gambit",
+      "variation": "Mosquito Gambit",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Qh4"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "d8h4"
+      ],
+      "epd": "rnb1kbnr/pppp1ppp/8/4P3/7q/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Soller Gambit",
+      "variation": "Soller Gambit",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "f6"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "f7f6"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/5p2/4P3/8/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Felbecker Gambit",
+      "variation": "Felbecker Gambit",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "Bc5"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "b8c6",
+        "g1f3",
+        "f8c5"
+      ],
+      "epd": "r1bqk1nr/pppp1ppp/2n5/2b1P3/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Main Line",
+      "variation": "Main Line",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "Qe7"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "b8c6",
+        "g1f3",
+        "d8e7"
+      ],
+      "epd": "r1b1kbnr/ppppqppp/2n5/4P3/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Soller Gambit Deferred",
+      "variation": "Soller Gambit Deferred",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "f6"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "b8c6",
+        "g1f3",
+        "f7f6"
+      ],
+      "epd": "r1bqkbnr/pppp2pp/2n2p2/4P3/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Zilbermints Gambit",
+      "variation": "Zilbermints Gambit",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "Nge7"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "b8c6",
+        "g1f3",
+        "g8e7"
+      ],
+      "epd": "r1bqkb1r/ppppnppp/2n5/4P3/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A40",
+      "name": "Englund Gambit: Stockholm Variation",
+      "variation": "Stockholm Variation",
+      "san": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "Qe7",
+        "Qd5"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "b8c6",
+        "g1f3",
+        "d8e7",
+        "d1d5"
+      ],
+      "epd": "r1b1kbnr/ppppqppp/2n5/3QP3/8/5N2/PPP1PPPP/RNB1KB1R b KQkq -",
+      "plies": 7
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "family": "Döry Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A46",
+      "name": "Döry Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "Ne4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "f6e4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/8/8/3Pn3/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "family": "Queen's Pawn, Mengarini Attack",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "E60",
+      "name": "Queen's Pawn, Mengarini Attack",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Qc2"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "d1c2"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/2PP4/8/PPQ1PPPP/RNB1KBNR b KQkq -",
+      "plies": 5
+    }
+  ]
+}

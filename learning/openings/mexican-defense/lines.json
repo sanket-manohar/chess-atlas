@@ -1,0 +1,50 @@
+{
+  "family": "Mexican Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A50",
+      "name": "Mexican Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "b8c6"
+      ],
+      "epd": "r1bqkb1r/pppppppp/2n2n2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A50",
+      "name": "Mexican Defense: Horsefly Gambit",
+      "variation": "Horsefly Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "Nc6",
+        "d5",
+        "Ne5",
+        "f4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "b8c6",
+        "d4d5",
+        "c6e5",
+        "f2f4"
+      ],
+      "epd": "r1bqkb1r/pppppppp/5n2/3Pn3/2P2P2/8/PP2P1PP/RNBQKBNR b KQkq -",
+      "plies": 7
+    }
+  ]
+}

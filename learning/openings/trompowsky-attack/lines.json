@@ -1,0 +1,250 @@
+{
+  "family": "Trompowsky Attack",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/6B1/3P4/8/PPP1PPPP/RN1QKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Classical Defense",
+      "variation": "Classical Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "e6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "e7e6"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/6B1/3P4/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Classical Defense, Big Center Variation",
+      "variation": "Classical Defense, Big Center Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "e6",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/6B1/3PP3/8/PPP2PPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Edge Variation",
+      "variation": "Edge Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "Ne4",
+        "Bh4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "f6e4",
+        "g5h4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/8/8/3Pn2B/8/PPP1PPPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Raptor Variation",
+      "variation": "Raptor Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "Ne4",
+        "h4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "f6e4",
+        "h2h4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/8/6B1/3Pn2P/8/PPP1PPP1/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Borg Variation",
+      "variation": "Borg Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "Ne4",
+        "Bf4",
+        "g5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "f6e4",
+        "g5f4",
+        "g7g5"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/8/6p1/3PnB2/8/PPP1PPPP/RN1QKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Poisoned Pawn Variation",
+      "variation": "Poisoned Pawn Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "c5",
+        "d5",
+        "Qb6",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "c7c5",
+        "d4d5",
+        "d8b6",
+        "b1c3"
+      ],
+      "epd": "rnb1kb1r/pp1ppppp/1q3n2/2pP2B1/8/2N5/PPP1PPPP/R2QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Raptor Variation, Hergert Gambit",
+      "variation": "Raptor Variation, Hergert Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "Ne4",
+        "h4",
+        "Nxg5",
+        "hxg5",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "f6e4",
+        "h2h4",
+        "e4g5",
+        "h4g5",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4p1P1/3P4/8/PPP1PPP1/RN1QKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Edge Variation, Hergert Gambit",
+      "variation": "Edge Variation, Hergert Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "Ne4",
+        "Bh4",
+        "d5",
+        "f3",
+        "Nf6",
+        "Nc3",
+        "Bf5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "f6e4",
+        "g5h4",
+        "d7d5",
+        "f2f3",
+        "e4f6",
+        "b1c3",
+        "c8f5",
+        "e2e4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/3p1b2/3PP2B/2N2P2/PPP3PP/R2QKBNR b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "A45",
+      "name": "Trompowsky Attack: Edge Variation, Hergert Gambit",
+      "variation": "Edge Variation, Hergert Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "Ne4",
+        "Bh4",
+        "c6",
+        "Nd2",
+        "Qa5",
+        "c3",
+        "Nxd2",
+        "Qxd2",
+        "d5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1g5",
+        "f6e4",
+        "g5h4",
+        "c7c6",
+        "b1d2",
+        "d8a5",
+        "c2c3",
+        "e4d2",
+        "d1d2",
+        "d7d5",
+        "e2e4"
+      ],
+      "epd": "rnb1kb1r/pp2pppp/2p5/q2p4/3PP2B/2P5/PP1Q1PPP/R3KBNR b KQkq -",
+      "plies": 13
+    }
+  ]
+}

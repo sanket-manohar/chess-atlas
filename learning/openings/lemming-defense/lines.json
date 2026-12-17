@@ -1,0 +1,21 @@
+{
+  "family": "Lemming Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Lemming Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "Na6"
+      ],
+      "uci": [
+        "e2e4",
+        "b8a6"
+      ],
+      "epd": "r1bqkbnr/pppppppp/n7/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+name: Update database
+
+# Collects players, photos, games, openings and puzzles, encrypts the games with the
+# CHESS_ATLAS_KEY secret, commits the result and redeploys the website.
+on:
+  workflow_dispatch:
+    inputs:
+      top:
+        description: "How many top FIDE players to track"
+        default: "1000"
+      months:
+        description: "Broadcast months to ingest in this run (newest unprocessed first)"
+        default: "6"
+      puzzles:
+        description: "Rebuild the puzzle set"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 2 * * 1"   # every Monday 02:17 UTC: refresh ratings and add new games
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install -r pipeline/requirements.txt
+
+      - name: Openings (lichess-org/chess-openings, CC0)
+        run: |
+          git clone --depth 1 https://github.com/lichess-org/chess-openings /tmp/chess-openings
+          python pipeline/build_openings.py /tmp/chess-openings
+
+      - name: Players (FIDE rating list)
+        run: python pipeline/fetch_players.py --top "${{ inputs.top || '1000' }}"
+
+      - name: Photos (Wikidata / Wikimedia Commons)
+        continue-on-error: true
+        run: python pipeline/fetch_photos.py
+
+      - name: Games (Lichess broadcast database, CC0) - encrypted
+        env:
+          CHESS_ATLAS_KEY: ${{ secrets.CHESS_ATLAS_KEY }}
+        run: python pipeline/fetch_games.py --months "${{ inputs.months || '3' }}"
+
+      - name: Opening games for the learning library
+        env:
+          CHESS_ATLAS_KEY: ${{ secrets.CHESS_ATLAS_KEY }}
+        run: python pipeline/build_learning_games.py
+
+      - name: Puzzles (Lichess puzzle database, CC0)
+        if: ${{ inputs.puzzles || hashFiles('learning/puzzles/puzzles.json') == '' }}
+        run: python pipeline/fetch_puzzles.py
+
+      - name: Commit
+        run: |
+          git config user.name "chess-atlas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A database learning pipeline/state.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Update database $(date -u +%Y-%m-%d)"
+          git push
+
+  deploy:
+    needs: ingest
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

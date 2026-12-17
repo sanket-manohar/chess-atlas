@@ -1,0 +1,44 @@
+{
+  "family": "Amazon Attack",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "D00",
+      "name": "Amazon Attack",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "Qd3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "d1d3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3P4/3Q4/PPP1PPPP/RNB1KBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A45",
+      "name": "Amazon Attack: Siberian Attack",
+      "variation": "Siberian Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nc3",
+        "d5",
+        "Qd3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "d7d5",
+        "d1d3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P4/2NQ4/PPP1PPPP/R1B1KBNR b KQkq -",
+      "plies": 5
+    }
+  ]
+}

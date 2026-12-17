@@ -1,0 +1,25 @@
+{
+  "family": "Center Game Accepted",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C21",
+      "name": "Center Game Accepted",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "d2d4",
+        "e5d4"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/3pP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    }
+  ]
+}

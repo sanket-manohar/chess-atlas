@@ -1,0 +1,23 @@
+{
+  "family": "Global Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Global Opening",
+      "variation": "Main line",
+      "san": [
+        "h3",
+        "e5",
+        "a3"
+      ],
+      "uci": [
+        "h2h3",
+        "e7e5",
+        "a2a3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/8/P6P/1PPPPPP1/RNBQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

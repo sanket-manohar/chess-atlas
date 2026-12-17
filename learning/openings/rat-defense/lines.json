@@ -1,0 +1,225 @@
+{
+  "family": "Rat Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Rat Defense: Harmonist",
+      "variation": "Harmonist",
+      "san": [
+        "e4",
+        "d6",
+        "f4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "f2f4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/3p4/8/4PP2/8/PPPP2PP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "B00",
+      "name": "Rat Defense: Petruccioli Attack",
+      "variation": "Petruccioli Attack",
+      "san": [
+        "e4",
+        "d6",
+        "h4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "h2h4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/3p4/8/4P2P/8/PPPP1PP1/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "B00",
+      "name": "Rat Defense: Spike Attack",
+      "variation": "Spike Attack",
+      "san": [
+        "e4",
+        "d6",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/3p4/8/4P1P1/8/PPPP1P1P/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "B00",
+      "name": "Rat Defense: Antal Defense",
+      "variation": "Antal Defense",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nd7"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "b8d7"
+      ],
+      "epd": "r1bqkbnr/pppnpppp/3p4/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A82",
+      "name": "Rat Defense: Balogh Defense",
+      "variation": "Balogh Defense",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppp1p1pp/3p4/5p2/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A41",
+      "name": "Rat Defense: English Rat",
+      "variation": "English Rat",
+      "san": [
+        "d4",
+        "d6",
+        "c4",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C00",
+      "name": "Rat Defense: Small Center Defense",
+      "variation": "Small Center Defense",
+      "san": [
+        "d4",
+        "e6",
+        "e4",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e6",
+        "e2e4",
+        "d7d6"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3pp3/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B06",
+      "name": "Rat Defense: Accelerated Gurgenidze",
+      "variation": "Accelerated Gurgenidze",
+      "san": [
+        "e4",
+        "g6",
+        "d4",
+        "d6",
+        "Nc3",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "g7g6",
+        "d2d4",
+        "d7d6",
+        "b1c3",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp2pp1p/2pp2p1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A41",
+      "name": "Rat Defense: English Rat, Lisbon Gambit",
+      "variation": "English Rat, Lisbon Gambit",
+      "san": [
+        "d4",
+        "d6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/ppp2ppp/2np4/4P3/2P5/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A41",
+      "name": "Rat Defense: English Rat, Pounds Gambit",
+      "variation": "English Rat, Pounds Gambit",
+      "san": [
+        "d4",
+        "d6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Be6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "c8e6"
+      ],
+      "epd": "rn1qkbnr/ppp2ppp/3pb3/4P3/2P5/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B00",
+      "name": "Rat Defense: Fuller Gambit",
+      "variation": "Fuller Gambit",
+      "san": [
+        "e4",
+        "d6",
+        "f4",
+        "d5",
+        "exd5",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "f2f4",
+        "d6d5",
+        "e4d5",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3P4/5P2/8/PPPP2PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    }
+  ]
+}

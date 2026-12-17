@@ -1,0 +1,44 @@
+{
+  "family": "Zukertort Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A04",
+      "name": "Zukertort Defense: Kingside Variation",
+      "variation": "Kingside Variation",
+      "san": [
+        "Nf3",
+        "Nh6",
+        "d4",
+        "g6"
+      ],
+      "uci": [
+        "g1f3",
+        "g8h6",
+        "d2d4",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/6pn/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A04",
+      "name": "Zukertort Defense: Sicilian Knight Variation",
+      "variation": "Sicilian Knight Variation",
+      "san": [
+        "Nf3",
+        "Na6",
+        "e4",
+        "c5"
+      ],
+      "uci": [
+        "g1f3",
+        "b8a6",
+        "e2e4",
+        "c7c5"
+      ],
+      "epd": "r1bqkbnr/pp1ppppp/n7/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    }
+  ]
+}

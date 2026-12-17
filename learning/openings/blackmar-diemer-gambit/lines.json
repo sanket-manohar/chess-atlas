@@ -1,0 +1,446 @@
+{
+  "family": "Blackmar-Diemer Gambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Blackmar Gambit",
+      "variation": "Blackmar Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "f3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "f2f3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/3Pp3/5P2/PPP3PP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Diemer-Rosenberg Attack",
+      "variation": "Diemer-Rosenberg Attack",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Be3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "c1e3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/3Pp3/4B3/PPP2PPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Fritz Attack",
+      "variation": "Fritz Attack",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Bc4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "f1c4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/2BPp3/8/PPP2PPP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/8/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Lemberger Countergambit",
+      "variation": "Lemberger Countergambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Netherlands Variation",
+      "variation": "Netherlands Variation",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "f5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppp1p1pp/8/5p2/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Reversed Albin Countergambit",
+      "variation": "Reversed Albin Countergambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "c5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2p5/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Zeller Defense",
+      "variation": "Zeller Defense",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Bf5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "c8f5"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/5b2/3Pp3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Lemberger Countergambit, Endgame Variation",
+      "variation": "Lemberger Countergambit, Endgame Variation",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "e5",
+        "dxe5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "e7e5",
+        "d4e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4P3/4p3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Lemberger Countergambit, Lange Gambit",
+      "variation": "Lemberger Countergambit, Lange Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "e5",
+        "Nxe4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "e7e5",
+        "c3e4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/3PN3/8/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Lemberger Countergambit, Rasmussen Attack",
+      "variation": "Lemberger Countergambit, Rasmussen Attack",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "e5",
+        "Nge2"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "e7e5",
+        "g1e2"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/3Pp3/2N5/PPP1NPPP/R1BQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Lemberger Countergambit, Sneiders Attack",
+      "variation": "Lemberger Countergambit, Sneiders Attack",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "e5",
+        "Qh5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "e7e5",
+        "d1h5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p2Q/3Pp3/2N5/PPP2PPP/R1B1KBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Lemberger Countergambit, Soller Attack",
+      "variation": "Lemberger Countergambit, Soller Attack",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "e5",
+        "Be3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "e7e5",
+        "c1e3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/3Pp3/2N1B3/PPP2PPP/R2QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Rasa-Studier Gambit",
+      "variation": "Rasa-Studier Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "Be3"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "c1e3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/8/3Pp3/2N1B3/PPP2PPP/R2QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: von Popiel Gambit",
+      "variation": "von Popiel Gambit",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/6B1/3Pp3/2N5/PPP2PPP/R2QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: Zeller Defense, Soller Attack",
+      "variation": "Zeller Defense, Soller Attack",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Bf5",
+        "f3",
+        "Nf6",
+        "Bc4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "c8f5",
+        "f2f3",
+        "g8f6",
+        "f1c4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/5b2/2BPp3/2N2P2/PPP3PP/R1BQK1NR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "D00",
+      "name": "Blackmar-Diemer Gambit: von Popiel Gambit, Zilbermints Variation",
+      "variation": "von Popiel Gambit, Zilbermints Variation",
+      "san": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6",
+        "Bg5",
+        "Bf5",
+        "Bxf6",
+        "exf6",
+        "g4",
+        "Bg6",
+        "Qe2",
+        "Bb4",
+        "Qb5+"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "c8f5",
+        "g5f6",
+        "e7f6",
+        "g2g4",
+        "f5g6",
+        "d1e2",
+        "f8b4",
+        "e2b5"
+      ],
+      "epd": "rn1qk2r/ppp2ppp/5pb1/1Q6/1b1Pp1P1/2N5/PPP2P1P/R3KBNR b KQkq -",
+      "plies": 15
+    }
+  ]
+}

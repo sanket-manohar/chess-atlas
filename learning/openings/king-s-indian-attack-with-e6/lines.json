@@ -1,0 +1,56 @@
+{
+  "family": "King's Indian Attack, with e6",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack, with e6",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "e6"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "e7e6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/3p4/8/5NP1/PPPPPPBP/RNBQK2R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A07",
+      "name": "King's Indian Attack, with e6",
+      "variation": "Main line",
+      "san": [
+        "Nf3",
+        "Nf6",
+        "g3",
+        "d5",
+        "Bg2",
+        "e6",
+        "O-O",
+        "Be7"
+      ],
+      "uci": [
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "e7e6",
+        "e1g1",
+        "f8e7"
+      ],
+      "epd": "rnbqk2r/ppp1bppp/4pn2/3p4/8/5NP1/PPPPPPBP/RNBQ1RK1 w kq -",
+      "plies": 8
+    }
+  ]
+}

@@ -1,0 +1,1127 @@
+{
+  "family": "Indian Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A45",
+      "name": "Indian Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Accelerated London System",
+      "variation": "Accelerated London System",
+      "san": [
+        "d4",
+        "Nf6",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c1f4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Gibbins-Weidenhagen Gambit",
+      "variation": "Gibbins-Weidenhagen Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P2P1/8/PPP1PP1P/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A46",
+      "name": "Indian Defense: Knights Variation",
+      "variation": "Knights Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A50",
+      "name": "Indian Defense: Normal Variation",
+      "variation": "Normal Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Omega Gambit",
+      "variation": "Omega Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Pawn Push Variation",
+      "variation": "Pawn Push Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "d4d5"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/3P4/8/8/PPP1PPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Tartakower Attack",
+      "variation": "Tartakower Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "g3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g2g3"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P4/6P1/PPP1PP1P/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A51",
+      "name": "Indian Defense: Budapest Gambit",
+      "variation": "Budapest Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A46",
+      "name": "Indian Defense: Czech-Indian",
+      "variation": "Czech-Indian",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "c6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp1ppppp/2p2n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Gibbins-Weidenhagen Gambit Accepted",
+      "variation": "Gibbins-Weidenhagen Gambit Accepted",
+      "san": [
+        "d4",
+        "Nf6",
+        "g4",
+        "Nxg4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g2g4",
+        "f6g4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/8/8/3P2n1/8/PPP1PP1P/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Gibbins-Weidenhagen Gambit, Oshima Defense",
+      "variation": "Gibbins-Weidenhagen Gambit, Oshima Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "g4",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g2g4",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/3P2P1/8/PPP1PP1P/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A46",
+      "name": "Indian Defense: Knights Variation, Alburt-Miles Variation",
+      "variation": "Knights Variation, Alburt-Miles Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "a6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "a7a6"
+      ],
+      "epd": "rnbqkb1r/1ppppppp/p4n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Lazard Gambit",
+      "variation": "Lazard Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nd2",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "b1d2",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/3P4/8/PPPNPPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Maddigan Gambit",
+      "variation": "Maddigan Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nc3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A50",
+      "name": "Indian Defense: Medusa Gambit",
+      "variation": "Medusa Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g5"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5n2/6p1/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A46",
+      "name": "Indian Defense: Polish Variation",
+      "variation": "Polish Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "b5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p1pppppp/5n2/1p6/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A50",
+      "name": "Indian Defense: Pyrenees Gambit",
+      "variation": "Pyrenees Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "b5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p1pppppp/5n2/1p6/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Reversed Chigorin Defense",
+      "variation": "Reversed Chigorin Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nc3",
+        "c5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "c7c5"
+      ],
+      "epd": "rnbqkb1r/pp1ppppp/5n2/2p5/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A46",
+      "name": "Indian Defense: Spielmann-Indian",
+      "variation": "Spielmann-Indian",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "c5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c7c5"
+      ],
+      "epd": "rnbqkb1r/pp1ppppp/5n2/2p5/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A46",
+      "name": "Indian Defense: Wade-Tartakower Defense",
+      "variation": "Wade-Tartakower Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "d7d6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/3p1n2/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "E60",
+      "name": "Indian Defense: West Indian Defense",
+      "variation": "West Indian Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "E00",
+      "name": "Indian Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Qb3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "d1b3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/1Q6/PP2PPPP/RNB1KBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "E60",
+      "name": "Indian Defense: Anti-Grünfeld, Advance Variation",
+      "variation": "Anti-Grünfeld, Advance Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "d5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "d4d5"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/3P4/2P5/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "E60",
+      "name": "Indian Defense: Anti-Grünfeld, Alekhine Variation",
+      "variation": "Anti-Grünfeld, Alekhine Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "f3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "f2f3"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/2PP4/5P2/PP2P1PP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "E60",
+      "name": "Indian Defense: Anti-Grünfeld, Basman-Williams Attack",
+      "variation": "Anti-Grünfeld, Basman-Williams Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "h4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "h2h4"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/2PP3P/8/PP2PPP1/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "E10",
+      "name": "Indian Defense: Anti-Nimzo-Indian",
+      "variation": "Anti-Nimzo-Indian",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A51",
+      "name": "Indian Defense: Budapest Gambit Accepted",
+      "variation": "Budapest Gambit Accepted",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4P3/2P5/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "E00",
+      "name": "Indian Defense: Devin Gambit",
+      "variation": "Devin Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/8/2PP2P1/8/PP2PP1P/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Gedult Attack",
+      "variation": "Gedult Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "f3",
+        "d5",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "f2f3",
+        "d7d5",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3P2P1/5P2/PPP1P2P/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A46",
+      "name": "Indian Defense: London System",
+      "variation": "London System",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "e6",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "e7e6",
+        "c1f4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/8/3P1B2/5N2/PPP1PPPP/RN1QKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Paleface Attack, Blackmar-Diemer Gambit Deferred",
+      "variation": "Paleface Attack, Blackmar-Diemer Gambit Deferred",
+      "san": [
+        "d4",
+        "Nf6",
+        "f3",
+        "d5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "f2f3",
+        "d7d5",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/3PP3/5P2/PPP3PP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A49",
+      "name": "Indian Defense: Przepiorka Variation",
+      "variation": "Przepiorka Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "g3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "g2g3"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/3P4/5NP1/PPP1PP1P/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "E00",
+      "name": "Indian Defense: Seirawan Attack",
+      "variation": "Seirawan Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4pn2/6B1/2PP4/8/PP2PPPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "E60",
+      "name": "Indian Defense: Anti-Grünfeld, Adorjan Gambit",
+      "variation": "Anti-Grünfeld, Adorjan Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "d5",
+        "b5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "d4d5",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p1pppp1p/5np1/1p1P4/2P5/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "E60",
+      "name": "Indian Defense: Anti-Grünfeld, Alekhine Variation, Leko Gambit",
+      "variation": "Anti-Grünfeld, Alekhine Variation, Leko Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "f3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "f2f3",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/pppp1p1p/5np1/4p3/2PP4/5P2/PP2P1PP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A51",
+      "name": "Indian Defense: Budapest Gambit Accepted, Fajarowicz Defense",
+      "variation": "Budapest Gambit Accepted, Fajarowicz Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ne4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6e4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4P3/2P1n3/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A52",
+      "name": "Indian Defense: Budapest Gambit Accepted, Main Line",
+      "variation": "Budapest Gambit Accepted, Main Line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ng4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6g4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4P3/2P3n1/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "E10",
+      "name": "Indian Defense: Dzindzi-Indian Defense",
+      "variation": "Dzindzi-Indian Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "a6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "a7a6"
+      ],
+      "epd": "rnbqkb1r/1ppp1ppp/p3pn2/8/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "E10",
+      "name": "Indian Defense: Döry Indian",
+      "variation": "Döry Indian",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "Ne4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "f6e4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/4p3/8/2PPn3/5N2/PP2PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A43",
+      "name": "Indian Defense: Pseudo-Benko",
+      "variation": "Pseudo-Benko",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "c5",
+        "d5",
+        "b5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c7c5",
+        "d4d5",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p2ppppp/5n2/1ppP4/8/5N2/PPP1PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A47",
+      "name": "Indian Defense: Schnepper Gambit",
+      "variation": "Schnepper Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "b6",
+        "c3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "b7b6",
+        "c2c3",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/p1pp1ppp/1p3n2/4p3/3P4/2P2N2/PP2PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A51",
+      "name": "Indian Defense: Budapest Gambit Accepted, Fajarowicz Defense, Bonsdorf Variation",
+      "variation": "Budapest Gambit Accepted, Fajarowicz Defense, Bonsdorf Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ne4",
+        "a3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6e4",
+        "a2a3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4P3/2P1n3/P7/1P2PPPP/RNBQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A51",
+      "name": "Indian Defense: Budapest Gambit Accepted, Fajarowicz Defense, Steiner Variation",
+      "variation": "Budapest Gambit Accepted, Fajarowicz Defense, Steiner Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ne4",
+        "Qc2"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6e4",
+        "d1c2"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4P3/2P1n3/8/PPQ1PPPP/RNB1KBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A52",
+      "name": "Indian Defense: Budapest Gambit Accepted, Main Line, Adler Variation",
+      "variation": "Budapest Gambit Accepted, Main Line, Adler Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ng4",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6g4",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A52",
+      "name": "Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation",
+      "variation": "Budapest Gambit Accepted, Main Line, Alekhine Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ng4",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6g4",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4P3/2P1P1n1/8/PP3PPP/RNBQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A52",
+      "name": "Indian Defense: Budapest Gambit Accepted, Main Line, Rubinstein Variation",
+      "variation": "Budapest Gambit Accepted, Main Line, Rubinstein Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ng4",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6g4",
+        "c1f4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4P3/2P2Bn1/8/PP2PPPP/RN1QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Gibbins-Weidenhagen Gambit, Maltese Falcon",
+      "variation": "Gibbins-Weidenhagen Gambit, Maltese Falcon",
+      "san": [
+        "d4",
+        "Nf6",
+        "g4",
+        "Nxg4",
+        "f3",
+        "Nf6",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g2g4",
+        "f6g4",
+        "f2f3",
+        "g4f6",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3PP3/5P2/PPP4P/RNBQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Omega Gambit, Arafat Gambit",
+      "variation": "Omega Gambit, Arafat Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "e4",
+        "Nxe4",
+        "Bd3",
+        "Nf6",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "e2e4",
+        "f6e4",
+        "f1d3",
+        "e4f6",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/6B1/3P4/3B4/PPP2PPP/RN1QK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A52",
+      "name": "Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation, Abonyi Variation",
+      "variation": "Budapest Gambit Accepted, Main Line, Alekhine Variation, Abonyi Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ng4",
+        "e4",
+        "Nxe5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6g4",
+        "e2e4",
+        "g4e5"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4n3/2P1P3/8/PP3PPP/RNBQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A52",
+      "name": "Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation, Tartakower Defense",
+      "variation": "Budapest Gambit Accepted, Main Line, Alekhine Variation, Tartakower Defense",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Ng4",
+        "e4",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "f6g4",
+        "e2e4",
+        "d7d6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p4/4P3/2P1P1n1/8/PP3PPP/RNBQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A48",
+      "name": "Indian Defense: Colle System, King's Indian Variation",
+      "variation": "Colle System, King's Indian Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "e3",
+        "Bg7",
+        "Bd3",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "e2e3",
+        "f8g7",
+        "f1d3",
+        "d7d6"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3P4/3BPN2/PPP2PPP/RNBQK2R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A45",
+      "name": "Indian Defense: Gibbins-Weidenhagen Gambit, Stummer Gambit",
+      "variation": "Gibbins-Weidenhagen Gambit, Stummer Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "g4",
+        "Nxg4",
+        "e4",
+        "d6",
+        "Be2",
+        "Nf6",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g2g4",
+        "f6g4",
+        "e2e4",
+        "d7d6",
+        "f1e2",
+        "g4f6",
+        "b1c3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/2N5/PPP1BP1P/R1BQK1NR b KQkq -",
+      "plies": 9
+    }
+  ]
+}

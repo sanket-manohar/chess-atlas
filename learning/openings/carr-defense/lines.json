@@ -1,0 +1,40 @@
+{
+  "family": "Carr Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Carr Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "h6"
+      ],
+      "uci": [
+        "e2e4",
+        "h7h6"
+      ],
+      "epd": "rnbqkbnr/ppppppp1/7p/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B00",
+      "name": "Carr Defense: Zilbermints Gambit",
+      "variation": "Zilbermints Gambit",
+      "san": [
+        "e4",
+        "h6",
+        "d4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "h7h6",
+        "d2d4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp1pp1/7p/4p3/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    }
+  ]
+}

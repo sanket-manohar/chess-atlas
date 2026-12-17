@@ -1,0 +1,42 @@
+{
+  "family": "Polish Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Polish Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "b5"
+      ],
+      "uci": [
+        "d2d4",
+        "b7b5"
+      ],
+      "epd": "rnbqkbnr/p1pppppp/8/1p6/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A40",
+      "name": "Polish Defense: Spassky Gambit Accepted",
+      "variation": "Spassky Gambit Accepted",
+      "san": [
+        "d4",
+        "b5",
+        "e4",
+        "Bb7",
+        "Bxb5"
+      ],
+      "uci": [
+        "d2d4",
+        "b7b5",
+        "e2e4",
+        "c8b7",
+        "f1b5"
+      ],
+      "epd": "rn1qkbnr/pbpppppp/8/1B6/3PP3/8/PPP2PPP/RNBQK1NR b KQkq -",
+      "plies": 5
+    }
+  ]
+}

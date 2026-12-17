@@ -1,0 +1,21 @@
+{
+  "family": "Duras Gambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Duras Gambit",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    }
+  ]
+}

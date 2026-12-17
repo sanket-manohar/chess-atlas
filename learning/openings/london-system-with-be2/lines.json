@@ -1,0 +1,99 @@
+{
+  "family": "London System, with Be2",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A48",
+      "name": "London System, with Be2",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bf4",
+        "Bg7",
+        "e3",
+        "d6",
+        "Be2"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "d7d6",
+        "f1e2"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3P1B2/4PN2/PPP1BPPP/RN1QK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A48",
+      "name": "London System, with Be2",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bf4",
+        "Bg7",
+        "e3",
+        "d6",
+        "Be2",
+        "O-O"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "d7d6",
+        "f1e2",
+        "e8g8"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/3p1np1/8/3P1B2/4PN2/PPP1BPPP/RN1QK2R w KQ -",
+      "plies": 10
+    },
+    {
+      "eco": "A48",
+      "name": "London System, with Be2",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "Bf4",
+        "Bg7",
+        "e3",
+        "d6",
+        "h3",
+        "c5",
+        "Be2"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "d7d6",
+        "h2h3",
+        "c7c5",
+        "f1e2"
+      ],
+      "epd": "rnbqk2r/pp2ppbp/3p1np1/2p5/3P1B2/4PN1P/PPP1BPP1/RN1QK2R b KQkq -",
+      "plies": 11
+    }
+  ]
+}

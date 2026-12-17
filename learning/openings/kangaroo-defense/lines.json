@@ -1,0 +1,46 @@
+{
+  "family": "Kangaroo Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Kangaroo Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "e6",
+        "c4",
+        "Bb4+"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e6",
+        "c2c4",
+        "f8b4"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/4p3/8/1bPP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A40",
+      "name": "Kangaroo Defense: Keres Defense, Transpositional Variation",
+      "variation": "Keres Defense, Transpositional Variation",
+      "san": [
+        "d4",
+        "e6",
+        "c4",
+        "Bb4+",
+        "Nc3"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e6",
+        "c2c4",
+        "f8b4",
+        "b1c3"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/4p3/8/1bPP4/2N5/PP2PPPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    }
+  ]
+}

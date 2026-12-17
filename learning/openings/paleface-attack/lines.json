@@ -1,0 +1,23 @@
+{
+  "family": "Paleface Attack",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A45",
+      "name": "Paleface Attack",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "f3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "f2f3"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/3P4/5P2/PPP1P1PP/RNBQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

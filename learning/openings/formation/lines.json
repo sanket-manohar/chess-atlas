@@ -1,0 +1,80 @@
+{
+  "family": "Formation",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Formation: Hippopotamus Attack",
+      "variation": "Hippopotamus Attack",
+      "san": [
+        "a3",
+        "e5",
+        "b3",
+        "d5",
+        "c3",
+        "Nf6",
+        "d3",
+        "Nc6",
+        "e3",
+        "Bd6",
+        "f3",
+        "O-O",
+        "g3"
+      ],
+      "uci": [
+        "a2a3",
+        "e7e5",
+        "b2b3",
+        "d7d5",
+        "c2c3",
+        "g8f6",
+        "d2d3",
+        "b8c6",
+        "e2e3",
+        "f8d6",
+        "f2f3",
+        "e8g8",
+        "g2g3"
+      ],
+      "epd": "r1bq1rk1/ppp2ppp/2nb1n2/3pp3/8/PPPPPPP1/7P/RNBQKBNR b KQ -",
+      "plies": 13
+    },
+    {
+      "eco": "A00",
+      "name": "Formation: Shy Attack",
+      "variation": "Shy Attack",
+      "san": [
+        "a3",
+        "e5",
+        "g3",
+        "d5",
+        "Bg2",
+        "Nf6",
+        "d3",
+        "Nc6",
+        "Nd2",
+        "Bd6",
+        "e3",
+        "O-O",
+        "h3"
+      ],
+      "uci": [
+        "a2a3",
+        "e7e5",
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "g8f6",
+        "d2d3",
+        "b8c6",
+        "b1d2",
+        "f8d6",
+        "e2e3",
+        "e8g8",
+        "h2h3"
+      ],
+      "epd": "r1bq1rk1/ppp2ppp/2nb1n2/3pp3/8/P2PP1PP/1PPN1PB1/R1BQK1NR b KQ -",
+      "plies": 13
+    }
+  ]
+}

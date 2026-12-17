@@ -1,0 +1,707 @@
+{
+  "family": "Van Geet Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening",
+      "variation": "Main line",
+      "san": [
+        "Nc3"
+      ],
+      "uci": [
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Laroche Gambit",
+      "variation": "Laroche Gambit",
+      "san": [
+        "Nc3",
+        "b5"
+      ],
+      "uci": [
+        "b1c3",
+        "b7b5"
+      ],
+      "epd": "rnbqkbnr/p1pppppp/8/1p6/8/2N5/PPPPPPPP/R1BQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Reversed Nimzowitsch",
+      "variation": "Reversed Nimzowitsch",
+      "san": [
+        "Nc3",
+        "e5"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/8/2N5/PPPPPPPP/R1BQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Battambang Variation",
+      "variation": "Battambang Variation",
+      "san": [
+        "a3",
+        "e5",
+        "Nc3"
+      ],
+      "uci": [
+        "a2a3",
+        "e7e5",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/8/P1N5/1PPPPPPP/R1BQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Düsseldorf Gambit",
+      "variation": "Düsseldorf Gambit",
+      "san": [
+        "Nc3",
+        "c5",
+        "b4"
+      ],
+      "uci": [
+        "b1c3",
+        "c7c5",
+        "b2b4"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/8/2p5/1P6/2N5/P1PPPPPP/R1BQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Myers Attack",
+      "variation": "Myers Attack",
+      "san": [
+        "Nc3",
+        "g6",
+        "h4"
+      ],
+      "uci": [
+        "b1c3",
+        "g7g6",
+        "h2h4"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/6p1/8/7P/2N5/PPPPPPP1/R1BQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Twyble Attack",
+      "variation": "Twyble Attack",
+      "san": [
+        "Nc3",
+        "c5",
+        "Rb1"
+      ],
+      "uci": [
+        "b1c3",
+        "c7c5",
+        "a1b1"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/8/2p5/8/2N5/PPPPPPPP/1RBQKBNR b Kkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Tübingen Gambit",
+      "variation": "Tübingen Gambit",
+      "san": [
+        "Nc3",
+        "Nf6",
+        "g4"
+      ],
+      "uci": [
+        "b1c3",
+        "g8f6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/6P1/2N5/PPPPPP1P/R1BQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Billockus-Johansen Gambit",
+      "variation": "Billockus-Johansen Gambit",
+      "san": [
+        "Nc3",
+        "e5",
+        "Nf3",
+        "Bc5"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5",
+        "g1f3",
+        "f8c5"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/2b1p3/8/2N2N2/PPPPPPPP/R1BQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Damhaug Gambit",
+      "variation": "Damhaug Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "f4",
+        "e5"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "f2f4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/5P2/2N5/PPPPP1PP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Warsteiner Gambit",
+      "variation": "Warsteiner Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "f4",
+        "g5"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "f2f4",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/ppp1pp1p/8/3p2p1/5P2/2N5/PPPPP1PP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Dougherty Gambit",
+      "variation": "Dougherty Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "e4",
+        "dxe4",
+        "f3"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "f2f3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/4p3/2N2P2/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Dunst-Perrenet Gambit",
+      "variation": "Dunst-Perrenet Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "e4",
+        "dxe4",
+        "d3"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "d2d3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/4p3/2NP4/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Hector Gambit",
+      "variation": "Hector Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "e4",
+        "dxe4",
+        "Bc4"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "f1c4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/2B1p3/2N5/PPPP1PPP/R1BQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Kluever Gambit",
+      "variation": "Kluever Gambit",
+      "san": [
+        "Nc3",
+        "f5",
+        "e4",
+        "fxe4",
+        "d3"
+      ],
+      "uci": [
+        "b1c3",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "d2d3"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/8/4p3/2NP4/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Napoleon Attack",
+      "variation": "Napoleon Attack",
+      "san": [
+        "Nc3",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "d4"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "d2d4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/3P4/2N2N2/PPP1PPPP/R1BQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Nowokunski Gambit",
+      "variation": "Nowokunski Gambit",
+      "san": [
+        "Nc3",
+        "e5",
+        "f4",
+        "exf4",
+        "e4"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5",
+        "f2f4",
+        "e5f4",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/4Pp2/2N5/PPPP2PP/R1BQKBNR b KQkq e3",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Venezolana Variation",
+      "variation": "Venezolana Variation",
+      "san": [
+        "Nc3",
+        "d5",
+        "d3",
+        "Nf6",
+        "g3"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "d2d3",
+        "g8f6",
+        "g2g3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3p4/8/2NP2P1/PPP1PP1P/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "B01",
+      "name": "Van Geet Opening: Grünfeld Defense",
+      "variation": "Grünfeld Defense",
+      "san": [
+        "e4",
+        "d5",
+        "Nc3",
+        "dxe4",
+        "Nxe4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "b1c3",
+        "d5e4",
+        "c3e4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/4N3/8/PPPP1PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Hergert Gambit",
+      "variation": "Hergert Gambit",
+      "san": [
+        "Nc3",
+        "d6",
+        "f4",
+        "e5",
+        "fxe5",
+        "Nc6"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d6",
+        "f2f4",
+        "e7e5",
+        "f4e5",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/ppp2ppp/2np4/4P3/8/2N5/PPPPP1PP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Hulsemann Gambit",
+      "variation": "Hulsemann Gambit",
+      "san": [
+        "Nc3",
+        "e5",
+        "e3",
+        "d5",
+        "Qh5",
+        "Be6"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5",
+        "e2e3",
+        "d7d5",
+        "d1h5",
+        "c8e6"
+      ],
+      "epd": "rn1qkbnr/ppp2ppp/4b3/3pp2Q/8/2N1P3/PPPP1PPP/R1B1KBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Liebig Gambit",
+      "variation": "Liebig Gambit",
+      "san": [
+        "Nc3",
+        "e5",
+        "e3",
+        "d5",
+        "Qh5",
+        "Nf6"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5",
+        "e2e3",
+        "d7d5",
+        "d1h5",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/3pp2Q/8/2N1P3/PPPP1PPP/R1B1KBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Melleby Gambit",
+      "variation": "Melleby Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "f4",
+        "d4",
+        "Ne4",
+        "c5"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "f2f4",
+        "d5d4",
+        "c3e4",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2p5/3pNP2/8/PPPPP1PP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Pfeiffer Gambit",
+      "variation": "Pfeiffer Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "f4",
+        "d4",
+        "Ne4",
+        "e5"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "f2f4",
+        "d5d4",
+        "c3e4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/3pNP2/8/PPPPP1PP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Sleipnir Gambit",
+      "variation": "Sleipnir Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "e3",
+        "e5",
+        "d4",
+        "Bb4"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "e2e3",
+        "e7e5",
+        "d2d4",
+        "f8b4"
+      ],
+      "epd": "rnbqk1nr/ppp2ppp/8/3pp3/1b1P4/2N1P3/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B00",
+      "name": "Van Geet Opening: Berlin Gambit",
+      "variation": "Berlin Gambit",
+      "san": [
+        "e4",
+        "Nc6",
+        "d4",
+        "d5",
+        "Nc3",
+        "dxe4",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "b8c6",
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "d5e4",
+        "d4d5"
+      ],
+      "epd": "r1bqkbnr/ppp1pppp/2n5/3P4/4p3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Gladbacher Gambit",
+      "variation": "Gladbacher Gambit",
+      "san": [
+        "Nc3",
+        "e5",
+        "b3",
+        "d5",
+        "e4",
+        "dxe4",
+        "d3"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5",
+        "b2b3",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "d2d3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/4p3/1PNP4/P1P2PPP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C31",
+      "name": "Van Geet Opening: Grünfeld Defense, Steiner Gambit",
+      "variation": "Grünfeld Defense, Steiner Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "f4",
+        "d5",
+        "Nc3",
+        "dxe4",
+        "Nxe4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "d7d5",
+        "b1c3",
+        "d5e4",
+        "c3e4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/4NP2/8/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Novosibirsk Variation",
+      "variation": "Novosibirsk Variation",
+      "san": [
+        "Nc3",
+        "c5",
+        "d4",
+        "cxd4",
+        "Qxd4",
+        "Nc6",
+        "Qh4"
+      ],
+      "uci": [
+        "b1c3",
+        "c7c5",
+        "d2d4",
+        "c5d4",
+        "d1d4",
+        "b8c6",
+        "d4h4"
+      ],
+      "epd": "r1bqkbnr/pp1ppppp/2n5/8/7Q/2N5/PPP1PPPP/R1B1KBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Pfeiffer Gambit, Sleipnir Countergambit",
+      "variation": "Pfeiffer Gambit, Sleipnir Countergambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "f4",
+        "d4",
+        "Ne4",
+        "e5",
+        "Nf3"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "f2f4",
+        "d5d4",
+        "c3e4",
+        "e7e5",
+        "g1f3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/3pNP2/5N2/PPPPP1PP/R1BQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Reversed Scandinavian",
+      "variation": "Reversed Scandinavian",
+      "san": [
+        "Nc3",
+        "e5",
+        "d4",
+        "exd4",
+        "Qxd4",
+        "Nc6",
+        "Qa4"
+      ],
+      "uci": [
+        "b1c3",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "d1d4",
+        "b8c6",
+        "d4a4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/8/Q7/2N5/PPP1PPPP/R1B1KBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Sicilian Two Knights",
+      "variation": "Sicilian Two Knights",
+      "san": [
+        "Nc3",
+        "c5",
+        "Nf3",
+        "Nc6",
+        "d4",
+        "cxd4",
+        "Nxd4"
+      ],
+      "uci": [
+        "b1c3",
+        "c7c5",
+        "g1f3",
+        "b8c6",
+        "d2d4",
+        "c5d4",
+        "f3d4"
+      ],
+      "epd": "r1bqkbnr/pp1ppppp/2n5/8/3N4/2N5/PPP1PPPP/R1BQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Van Geet Opening: Jendrossek Gambit",
+      "variation": "Jendrossek Gambit",
+      "san": [
+        "Nc3",
+        "d5",
+        "f4",
+        "d4",
+        "Ne4",
+        "f5",
+        "Nf2",
+        "Nf6",
+        "Nf3",
+        "c5",
+        "b4"
+      ],
+      "uci": [
+        "b1c3",
+        "d7d5",
+        "f2f4",
+        "d5d4",
+        "c3e4",
+        "f7f5",
+        "e4f2",
+        "g8f6",
+        "g1f3",
+        "c7c5",
+        "b2b4"
+      ],
+      "epd": "rnbqkb1r/pp2p1pp/5n2/2p2p2/1P1p1P2/5N2/P1PPPNPP/R1BQKB1R b KQkq -",
+      "plies": 11
+    }
+  ]
+}

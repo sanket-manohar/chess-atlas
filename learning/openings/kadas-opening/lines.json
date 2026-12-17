@@ -1,0 +1,171 @@
+{
+  "family": "Kádas Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Kádas Opening",
+      "variation": "Main line",
+      "san": [
+        "h4"
+      ],
+      "uci": [
+        "h2h4"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/7P/8/PPPPPPP1/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Koola-Koola Variation",
+      "variation": "Koola-Koola Variation",
+      "san": [
+        "h4",
+        "a5"
+      ],
+      "uci": [
+        "h2h4",
+        "a7a5"
+      ],
+      "epd": "rnbqkbnr/1ppppppp/8/p7/7P/8/PPPPPPP1/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Schneider Gambit",
+      "variation": "Schneider Gambit",
+      "san": [
+        "h4",
+        "g5"
+      ],
+      "uci": [
+        "h2h4",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/8/6p1/7P/8/PPPPPPP1/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Beginner's Trap",
+      "variation": "Beginner's Trap",
+      "san": [
+        "h4",
+        "d5",
+        "Rh3"
+      ],
+      "uci": [
+        "h2h4",
+        "d7d5",
+        "h1h3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/7P/7R/PPPPPPP1/RNBQKBN1 b Qkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Kádas Gambit",
+      "variation": "Kádas Gambit",
+      "san": [
+        "h4",
+        "c5",
+        "b4"
+      ],
+      "uci": [
+        "h2h4",
+        "c7c5",
+        "b2b4"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/8/2p5/1P5P/8/P1PPPPP1/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Kádas Gambit",
+      "variation": "Kádas Gambit",
+      "san": [
+        "h4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3"
+      ],
+      "uci": [
+        "h2h4",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/3p3P/2P5/PP2PPP1/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Myers Variation",
+      "variation": "Myers Variation",
+      "san": [
+        "h4",
+        "d5",
+        "d4",
+        "c5",
+        "e4"
+      ],
+      "uci": [
+        "h2h4",
+        "d7d5",
+        "d2d4",
+        "c7c5",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/3PP2P/8/PPP2PP1/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Steinbok Gambit",
+      "variation": "Steinbok Gambit",
+      "san": [
+        "h4",
+        "f5",
+        "e4",
+        "fxe4",
+        "d3"
+      ],
+      "uci": [
+        "h2h4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "d2d3"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/8/4p2P/3P4/PPP2PP1/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Kádas Opening: Kádas Gambit",
+      "variation": "Kádas Gambit",
+      "san": [
+        "h4",
+        "d5",
+        "d4",
+        "c5",
+        "Nf3",
+        "cxd4",
+        "c3"
+      ],
+      "uci": [
+        "h2h4",
+        "d7d5",
+        "d2d4",
+        "c7c5",
+        "g1f3",
+        "c5d4",
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/3p4/3p3P/2P2N2/PP2PPP1/RNBQKB1R b KQkq -",
+      "plies": 7
+    }
+  ]
+}

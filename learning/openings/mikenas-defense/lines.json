@@ -1,0 +1,94 @@
+{
+  "family": "Mikenas Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "Mikenas Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppppppp/2n5/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A40",
+      "name": "Mikenas Defense: Cannstatter Variation",
+      "variation": "Cannstatter Variation",
+      "san": [
+        "d4",
+        "Nc6",
+        "c4",
+        "e5",
+        "d5",
+        "Nd4"
+      ],
+      "uci": [
+        "d2d4",
+        "b8c6",
+        "c2c4",
+        "e7e5",
+        "d4d5",
+        "c6d4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/8/3Pp3/2Pn4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A40",
+      "name": "Mikenas Defense: Lithuanian Variation",
+      "variation": "Lithuanian Variation",
+      "san": [
+        "d4",
+        "Nc6",
+        "c4",
+        "e5",
+        "d5",
+        "Nce7"
+      ],
+      "uci": [
+        "d2d4",
+        "b8c6",
+        "c2c4",
+        "e7e5",
+        "d4d5",
+        "c6e7"
+      ],
+      "epd": "r1bqkbnr/ppppnppp/8/3Pp3/2P5/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A40",
+      "name": "Mikenas Defense: Pozarek Gambit",
+      "variation": "Pozarek Gambit",
+      "san": [
+        "d4",
+        "Nc6",
+        "c4",
+        "e5",
+        "dxe5",
+        "Nxe5",
+        "Nc3",
+        "Nxc4"
+      ],
+      "uci": [
+        "d2d4",
+        "b8c6",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "c6e5",
+        "b1c3",
+        "e5c4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/8/8/2n5/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "plies": 8
+    }
+  ]
+}

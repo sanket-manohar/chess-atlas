@@ -1,0 +1,27 @@
+{
+  "family": "Irish Gambit",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C44",
+      "name": "Irish Gambit",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nxe5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f3e5"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4N3/4P3/8/PPPP1PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    }
+  ]
+}

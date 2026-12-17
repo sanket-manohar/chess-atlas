@@ -1,0 +1,13 @@
+{
+  "title": "King and rook against king",
+  "level": "Beginner",
+  "order": 2,
+  "theme": null,
+  "practice": [
+    {
+      "fen": "8/8/8/4k3/8/8/8/R3K3 w - - 0 1",
+      "task": "win",
+      "goal": "Checkmate with king and rook."
+    }
+  ]
+}

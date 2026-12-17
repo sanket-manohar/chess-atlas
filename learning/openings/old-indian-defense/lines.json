@@ -1,0 +1,336 @@
+{
+  "family": "Old Indian Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A41",
+      "name": "Old Indian Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d6",
+        "c4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6",
+        "c2c4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/3p4/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/3p1n2/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense: Aged Gibbon Gambit",
+      "variation": "Aged Gibbon Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "g4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/3p1n2/8/2PP2P1/8/PP2PP1P/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense: Czech Variation, with Nc3",
+      "variation": "Czech Variation, with Nc3",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "c6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/2pp1n2/8/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense: Czech Variation, with Nf3",
+      "variation": "Czech Variation, with Nf3",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nf3",
+        "c6"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "g1f3",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/2pp1n2/8/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense: Janowski Variation",
+      "variation": "Janowski Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "Bf5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "c8f5"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/3p1n2/5b2/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A54",
+      "name": "Old Indian Defense: Tartakower-Indian",
+      "variation": "Tartakower-Indian",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nf3",
+        "Bg4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "g1f3",
+        "c8g4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/3p1n2/8/2PP2b1/5N2/PP2PPPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A54",
+      "name": "Old Indian Defense: Ukrainian Variation",
+      "variation": "Ukrainian Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p1n2/4p3/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense: Janowski Variation, Fianchetto Variation",
+      "variation": "Janowski Variation, Fianchetto Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "Bf5",
+        "g3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "c8f5",
+        "g2g3"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/3p1n2/5b2/2PP4/2N3P1/PP2PP1P/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense: Janowski Variation, Grinberg Gambit",
+      "variation": "Janowski Variation, Grinberg Gambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "Bf5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "c8f5",
+        "e2e4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/3p1n2/5b2/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A53",
+      "name": "Old Indian Defense: Janowski Variation, Main Line",
+      "variation": "Janowski Variation, Main Line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "Bf5",
+        "f3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "c8f5",
+        "f2f3"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/3p1n2/5b2/2PP4/2N2P2/PP2P1PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A54",
+      "name": "Old Indian Defense: Two Knights Variation",
+      "variation": "Two Knights Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "e5",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "e7e5",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p1n2/4p3/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A54",
+      "name": "Old Indian Defense: Duz-Khotimirsky Variation",
+      "variation": "Duz-Khotimirsky Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "e5",
+        "e3",
+        "Nbd7",
+        "Bd3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "e7e5",
+        "e2e3",
+        "b8d7",
+        "f1d3"
+      ],
+      "epd": "r1bqkb1r/pppn1ppp/3p1n2/4p3/2PP4/2NBP3/PP3PPP/R1BQK1NR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A55",
+      "name": "Old Indian Defense: Normal Variation",
+      "variation": "Normal Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "d6",
+        "Nc3",
+        "Nbd7",
+        "e4",
+        "e5",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "d7d6",
+        "b1c3",
+        "b8d7",
+        "e2e4",
+        "e7e5",
+        "g1f3"
+      ],
+      "epd": "r1bqkb1r/pppn1ppp/3p1n2/4p3/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq -",
+      "plies": 9
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Bishop and knight mate",
+  "level": "Master",
+  "order": 6,
+  "theme": null,
+  "practice": [
+    {
+      "fen": "8/8/8/4k3/8/8/8/2B1KN2 w - - 0 1",
+      "task": "win",
+      "goal": "Mate with bishop and knight within 50 moves."
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "family": "Pirc Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Pirc Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "d6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/3p4/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B00",
+      "name": "Pirc Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "d6",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/3p4/8/3PP3/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "B00",
+      "name": "Pirc Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B00",
+      "name": "Pirc Defense: Roscher Gambit",
+      "variation": "Roscher Gambit",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/3p1n2/8/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack",
+      "variation": "Austrian Attack",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PPP2/2N5/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: Byrne Variation",
+      "variation": "Byrne Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Bg5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/3p1np1/6B1/3PP3/2N5/PPP2PPP/R2QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B08",
+      "name": "Pirc Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: Kholmov System",
+      "variation": "Kholmov System",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f1c4"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/3p1np1/8/2BPP3/2N5/PPP2PPP/R1BQK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: Sveshnikov System",
+      "variation": "Sveshnikov System",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "g3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g2g3"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N3P1/PPP2P1P/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B08",
+      "name": "Pirc Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3",
+        "Bg7"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g1f3",
+        "f8g7"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: 150 Attack",
+      "variation": "150 Attack",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Be3",
+        "c6",
+        "Qd2"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "c1e3",
+        "c7c6",
+        "d1d2"
+      ],
+      "epd": "rnbqkb1r/pp2pp1p/2pp1np1/8/3PP3/2N1B3/PPPQ1PPP/R3KBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: 150 Attack, Sveshnikov-Jansa Attack",
+      "variation": "150 Attack, Sveshnikov-Jansa Attack",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Be3",
+        "c6",
+        "h3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "c1e3",
+        "c7c6",
+        "h2h3"
+      ],
+      "epd": "rnbqkb1r/pp2pp1p/2pp1np1/8/3PP3/2N1B2P/PPP2PP1/R2QKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack, Ljubojevic Variation",
+      "variation": "Austrian Attack, Ljubojevic Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4",
+        "Bg7",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4",
+        "f8g7",
+        "f1c4"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/2BPPP2/2N5/PPP3PP/R1BQK1NR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: Bayonet Attack",
+      "variation": "Bayonet Attack",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Be2",
+        "Bg7",
+        "h4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f1e2",
+        "f8g7",
+        "h2h4"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3PP2P/2N5/PPP1BPP1/R1BQK1NR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: Chinese Variation",
+      "variation": "Chinese Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Be2",
+        "Bg7",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f1e2",
+        "f8g7",
+        "g2g4"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3PP1P1/2N5/PPP1BP1P/R1BQK1NR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B08",
+      "name": "Pirc Defense: Classical Variation, Quiet System",
+      "variation": "Classical Variation, Quiet System",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Be2"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "f1e2"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B08",
+      "name": "Pirc Defense: Classical Variation, Schlechter Variation",
+      "variation": "Classical Variation, Schlechter Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "h3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "h2h3"
+      ],
+      "epd": "rnbqk2r/ppp1ppbp/3p1np1/8/3PP3/2N2N1P/PPP2PP1/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B07",
+      "name": "Pirc Defense: 150 Attack, Inner Doll Defense",
+      "variation": "150 Attack, Inner Doll Defense",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Be3",
+        "c6",
+        "Qd2",
+        "Bg4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "c1e3",
+        "c7c6",
+        "d1d2",
+        "c8g4"
+      ],
+      "epd": "rn1qkb1r/pp2pp1p/2pp1np1/8/3PP1b1/2N1B3/PPPQ1PPP/R3KBNR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack",
+      "variation": "Austrian Attack",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4",
+        "Bg7",
+        "Nf3",
+        "O-O"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4",
+        "f8g7",
+        "g1f3",
+        "e8g8"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/3p1np1/8/3PPP2/2N2N2/PPP3PP/R1BQKB1R w KQ -",
+      "plies": 10
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack, Dragon Formation",
+      "variation": "Austrian Attack, Dragon Formation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4",
+        "Bg7",
+        "Nf3",
+        "c5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4",
+        "f8g7",
+        "g1f3",
+        "c7c5"
+      ],
+      "epd": "rnbqk2r/pp2ppbp/3p1np1/2p5/3PPP2/2N2N2/PPP3PP/R1BQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack, Kurajica Variation",
+      "variation": "Austrian Attack, Kurajica Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4",
+        "Bg7",
+        "Nf3",
+        "O-O",
+        "Be3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4",
+        "f8g7",
+        "g1f3",
+        "e8g8",
+        "c1e3"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/3p1np1/8/3PPP2/2N1BN2/PPP3PP/R2QKB1R b KQ -",
+      "plies": 11
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack, Unzicker Attack",
+      "variation": "Austrian Attack, Unzicker Attack",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4",
+        "Bg7",
+        "Nf3",
+        "O-O",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4",
+        "f8g7",
+        "g1f3",
+        "e8g8",
+        "e4e5"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/3p1np1/4P3/3P1P2/2N2N2/PPP3PP/R1BQKB1R b KQ -",
+      "plies": 11
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack, Weiss Variation",
+      "variation": "Austrian Attack, Weiss Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4",
+        "Bg7",
+        "Nf3",
+        "O-O",
+        "Bd3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4",
+        "f8g7",
+        "g1f3",
+        "e8g8",
+        "f1d3"
+      ],
+      "epd": "rnbq1rk1/ppp1ppbp/3p1np1/8/3PPP2/2NB1N2/PPP3PP/R1BQK2R b KQ -",
+      "plies": 11
+    },
+    {
+      "eco": "B08",
+      "name": "Pirc Defense: Classical Variation, Quiet System, Chigorin Line",
+      "variation": "Classical Variation, Quiet System, Chigorin Line",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Be2",
+        "O-O",
+        "O-O",
+        "Nc6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "f1e2",
+        "e8g8",
+        "e1g1",
+        "b8c6"
+      ],
+      "epd": "r1bq1rk1/ppp1ppbp/2np1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 w - -",
+      "plies": 12
+    },
+    {
+      "eco": "B08",
+      "name": "Pirc Defense: Classical Variation, Quiet System, Czech Defense",
+      "variation": "Classical Variation, Quiet System, Czech Defense",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Be2",
+        "O-O",
+        "O-O",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "f1e2",
+        "e8g8",
+        "e1g1",
+        "c7c6"
+      ],
+      "epd": "rnbq1rk1/pp2ppbp/2pp1np1/8/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 w - -",
+      "plies": 12
+    },
+    {
+      "eco": "B08",
+      "name": "Pirc Defense: Classical Variation, Quiet System, Parma Defense",
+      "variation": "Classical Variation, Quiet System, Parma Defense",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "Nf3",
+        "Bg7",
+        "Be2",
+        "O-O",
+        "O-O",
+        "Bg4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "f1e2",
+        "e8g8",
+        "e1g1",
+        "c8g4"
+      ],
+      "epd": "rn1q1rk1/ppp1ppbp/3p1np1/8/3PP1b1/2N2N2/PPP1BPPP/R1BQ1RK1 w - -",
+      "plies": 12
+    },
+    {
+      "eco": "B09",
+      "name": "Pirc Defense: Austrian Attack, Unzicker Attack, Bronstein Variation",
+      "variation": "Austrian Attack, Unzicker Attack, Bronstein Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6",
+        "f4",
+        "Bg7",
+        "Nf3",
+        "O-O",
+        "e5",
+        "Nfd7",
+        "h4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "g7g6",
+        "f2f4",
+        "f8g7",
+        "g1f3",
+        "e8g8",
+        "e4e5",
+        "f6d7",
+        "h2h4"
+      ],
+      "epd": "rnbq1rk1/pppnppbp/3p2p1/4P3/3P1P1P/2N2N2/PPP3P1/R1BQKB1R b KQ -",
+      "plies": 13
+    }
+  ]
+}

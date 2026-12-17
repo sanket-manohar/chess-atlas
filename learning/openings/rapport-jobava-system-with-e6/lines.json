@@ -1,0 +1,27 @@
+{
+  "family": "Rapport-Jobava System, with e6",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "D01",
+      "name": "Rapport-Jobava System, with e6",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "d5",
+        "Nc3",
+        "e6",
+        "Bf4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "e7e6",
+        "c1f4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/4p3/3p4/3P1B2/2N5/PPP1PPPP/R2QKBNR b KQkq -",
+      "plies": 5
+    }
+  ]
+}

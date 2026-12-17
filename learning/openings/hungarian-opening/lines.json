@@ -1,0 +1,410 @@
+{
+  "family": "Hungarian Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening",
+      "variation": "Main line",
+      "san": [
+        "g3"
+      ],
+      "uci": [
+        "g2g3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/6P1/PPPPPP1P/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Dutch Defense",
+      "variation": "Dutch Defense",
+      "san": [
+        "g3",
+        "f5"
+      ],
+      "uci": [
+        "g2g3",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/8/6P1/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Indian Defense",
+      "variation": "Indian Defense",
+      "san": [
+        "g3",
+        "Nf6"
+      ],
+      "uci": [
+        "g2g3",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/8/6P1/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Myers Defense",
+      "variation": "Myers Defense",
+      "san": [
+        "g3",
+        "g5"
+      ],
+      "uci": [
+        "g2g3",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/8/6p1/8/6P1/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Sicilian Invitation",
+      "variation": "Sicilian Invitation",
+      "san": [
+        "g3",
+        "c5"
+      ],
+      "uci": [
+        "g2g3",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/8/2p5/8/6P1/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Symmetrical Variation",
+      "variation": "Symmetrical Variation",
+      "san": [
+        "g3",
+        "g6"
+      ],
+      "uci": [
+        "g2g3",
+        "g7g6"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/6p1/8/8/6P1/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Reversed Alekhine",
+      "variation": "Reversed Alekhine",
+      "san": [
+        "g3",
+        "e5",
+        "Nf3"
+      ],
+      "uci": [
+        "g2g3",
+        "e7e5",
+        "g1f3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/8/5NP1/PPPPPP1P/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Catalan Formation",
+      "variation": "Catalan Formation",
+      "san": [
+        "g3",
+        "d5",
+        "Bg2",
+        "e6"
+      ],
+      "uci": [
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "e7e6"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/4p3/3p4/8/6P1/PPPPPPBP/RNBQK1NR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Reversed Modern Defense",
+      "variation": "Reversed Modern Defense",
+      "san": [
+        "g3",
+        "d5",
+        "Bg2",
+        "c5"
+      ],
+      "uci": [
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/8/6P1/PPPPPPBP/RNBQK1NR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Slav Formation",
+      "variation": "Slav Formation",
+      "san": [
+        "g3",
+        "d5",
+        "Bg2",
+        "c6"
+      ],
+      "uci": [
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/2p5/3p4/8/6P1/PPPPPPBP/RNBQK1NR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Van Kuijk Gambit",
+      "variation": "Van Kuijk Gambit",
+      "san": [
+        "g3",
+        "h5",
+        "Nf3",
+        "h4"
+      ],
+      "uci": [
+        "g2g3",
+        "h7h5",
+        "g1f3",
+        "h5h4"
+      ],
+      "epd": "rnbqkbnr/ppppppp1/8/8/7p/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A07",
+      "name": "Hungarian Opening: Wiedenhagen-Beta Gambit",
+      "variation": "Wiedenhagen-Beta Gambit",
+      "san": [
+        "g3",
+        "d5",
+        "Nf3",
+        "g5"
+      ],
+      "uci": [
+        "g2g3",
+        "d7d5",
+        "g1f3",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/ppp1pp1p/8/3p2p1/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Bücker Gambit",
+      "variation": "Bücker Gambit",
+      "san": [
+        "g3",
+        "d5",
+        "Bg2",
+        "e5",
+        "b4"
+      ],
+      "uci": [
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "e7e5",
+        "b2b4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/1P6/6P1/P1PPPPBP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Reversed Norwegian Defense",
+      "variation": "Reversed Norwegian Defense",
+      "san": [
+        "g3",
+        "e5",
+        "Nf3",
+        "e4",
+        "Nh4"
+      ],
+      "uci": [
+        "g2g3",
+        "e7e5",
+        "g1f3",
+        "e5e4",
+        "f3h4"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/8/4p2N/6P1/PPPPPP1P/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Pachman Gambit",
+      "variation": "Pachman Gambit",
+      "san": [
+        "g3",
+        "f5",
+        "e4",
+        "fxe4",
+        "Qh5+",
+        "g6"
+      ],
+      "uci": [
+        "g2g3",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "d1h5",
+        "g7g6"
+      ],
+      "epd": "rnbqkbnr/ppppp2p/6p1/7Q/4p3/6P1/PPPP1P1P/RNB1KBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Reversed Brooklyn Defense, Brooklyn Benko Gambit",
+      "variation": "Reversed Brooklyn Defense, Brooklyn Benko Gambit",
+      "san": [
+        "g3",
+        "e5",
+        "Nf3",
+        "e4",
+        "Ng1",
+        "Nf6",
+        "b4"
+      ],
+      "uci": [
+        "g2g3",
+        "e7e5",
+        "g1f3",
+        "e5e4",
+        "f3g1",
+        "g8f6",
+        "b2b4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/8/1P2p3/6P1/P1PPPP1P/RNBQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Winterberg Gambit",
+      "variation": "Winterberg Gambit",
+      "san": [
+        "g3",
+        "d5",
+        "Bg2",
+        "e5",
+        "c4",
+        "dxc4",
+        "b3"
+      ],
+      "uci": [
+        "g2g3",
+        "d7d5",
+        "f1g2",
+        "e7e5",
+        "c2c4",
+        "d5c4",
+        "b2b3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/2p5/1P4P1/P2PPPBP/RNBQK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Burk Gambit",
+      "variation": "Burk Gambit",
+      "san": [
+        "g3",
+        "e5",
+        "a3",
+        "d5",
+        "Nf3",
+        "e4",
+        "Nh4",
+        "Be7",
+        "d3"
+      ],
+      "uci": [
+        "g2g3",
+        "e7e5",
+        "a2a3",
+        "d7d5",
+        "g1f3",
+        "e5e4",
+        "f3h4",
+        "f8e7",
+        "d2d3"
+      ],
+      "epd": "rnbqk1nr/ppp1bppp/8/3p4/4p2N/P2P2P1/1PP1PP1P/RNBQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Paris Gambit",
+      "variation": "Paris Gambit",
+      "san": [
+        "g3",
+        "e5",
+        "Nh3",
+        "d5",
+        "f4",
+        "Bxh3",
+        "Bxh3",
+        "exf4",
+        "O-O"
+      ],
+      "uci": [
+        "g2g3",
+        "e7e5",
+        "g1h3",
+        "d7d5",
+        "f2f4",
+        "c8h3",
+        "f1h3",
+        "e5f4",
+        "e1g1"
+      ],
+      "epd": "rn1qkbnr/ppp2ppp/8/3p4/5p2/6PB/PPPPP2P/RNBQ1RK1 b kq -",
+      "plies": 9
+    },
+    {
+      "eco": "A00",
+      "name": "Hungarian Opening: Asten Gambit",
+      "variation": "Asten Gambit",
+      "san": [
+        "g3",
+        "Nc6",
+        "Nc3",
+        "d5",
+        "d4",
+        "e5",
+        "dxe5",
+        "d4",
+        "Ne4",
+        "f5"
+      ],
+      "uci": [
+        "g2g3",
+        "b8c6",
+        "b1c3",
+        "d7d5",
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "d5d4",
+        "c3e4",
+        "f7f5"
+      ],
+      "epd": "r1bqkbnr/ppp3pp/2n5/4Pp2/3pN3/6P1/PPP1PP1P/R1BQKBNR w KQkq f6",
+      "plies": 10
+    }
+  ]
+}

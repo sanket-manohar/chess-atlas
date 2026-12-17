@@ -1,0 +1,21 @@
+{
+  "family": "Lasker Simul Special",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Lasker Simul Special",
+      "variation": "Main line",
+      "san": [
+        "g3",
+        "h5"
+      ],
+      "uci": [
+        "g2g3",
+        "h7h5"
+      ],
+      "epd": "rnbqkbnr/ppppppp1/8/7p/8/6P1/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    }
+  ]
+}

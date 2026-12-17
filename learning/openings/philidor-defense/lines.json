@@ -1,0 +1,1268 @@
+{
+  "family": "Philidor Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C41",
+      "name": "Philidor Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "f1c4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "Bc4",
+        "Be7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "f1c4",
+        "f8e7"
+      ],
+      "epd": "rnbqk1nr/ppp1bppp/3p4/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Exchange Variation",
+      "variation": "Exchange Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Hanham Variation",
+      "variation": "Hanham Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7"
+      ],
+      "epd": "r1bqkbnr/pppn1ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lopez Countergambit",
+      "variation": "Lopez Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "Bc4",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "f1c4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppp3pp/3p4/4pp2/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Nimzowitsch Variation",
+      "variation": "Nimzowitsch Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p1n2/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Philidor Countergambit",
+      "variation": "Philidor Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppp3pp/3p4/4pp2/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Philidor Gambit",
+      "variation": "Philidor Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Bd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "c8d7"
+      ],
+      "epd": "rn1qkbnr/pppb1ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Bird Gambit",
+      "variation": "Bird Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "c3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/8/3pP3/2P2N2/PP3PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Exchange Variation",
+      "variation": "Exchange Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Nxd4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "f3d4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Morphy Gambit",
+      "variation": "Morphy Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "f1c4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/8/2BpP3/5N2/PPP2PPP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Nimzowitsch Variation",
+      "variation": "Nimzowitsch Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "dxe5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "d4e5"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p1n2/4P3/4P3/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Nimzowitsch Variation, Klein Variation",
+      "variation": "Nimzowitsch Variation, Klein Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "f1c4"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p1n2/4p3/2BPP3/5N2/PPP2PPP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Nimzowitsch, Locock Variation",
+      "variation": "Nimzowitsch, Locock Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Ng5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "f3g5"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p1n2/4p1N1/3PP3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Philidor Countergambit, Zukertort Variation",
+      "variation": "Philidor Countergambit, Zukertort Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "f5",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "f7f5",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/ppp3pp/3p4/4pp2/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Steinitz Variation",
+      "variation": "Steinitz Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "Bc4",
+        "Be7",
+        "c3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "f1c4",
+        "f8e7",
+        "c2c3"
+      ],
+      "epd": "rnbqk1nr/ppp1bppp/3p4/4p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Albin-Blackburne Gambit",
+      "variation": "Albin-Blackburne Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Bg4",
+        "dxe5",
+        "Nd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "c8g4",
+        "d4e5",
+        "b8d7"
+      ],
+      "epd": "r2qkbnr/pppn1ppp/3p4/4P3/4P1b1/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Boden Variation",
+      "variation": "Boden Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Qxd4",
+        "Bd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "d1d4",
+        "c8d7"
+      ],
+      "epd": "rn1qkbnr/pppb1ppp/3p4/8/3QP3/5N2/PPP2PPP/RNB1KB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Exchange Variation",
+      "variation": "Exchange Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Hanham Variation, Sharp Variation",
+      "variation": "Hanham Variation, Sharp Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7",
+        "Bc4",
+        "Nb6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7",
+        "f1c4",
+        "d7b6"
+      ],
+      "epd": "r1bqkbnr/ppp2ppp/1n1p4/4p3/2BPP3/5N2/PPP2PPP/RNBQK2R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Larsen Variation",
+      "variation": "Larsen Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "g6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "g7g6"
+      ],
+      "epd": "rnbqkbnr/ppp2p1p/3p2p1/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation",
+      "variation": "Lion Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7"
+      ],
+      "epd": "r1bqkb1r/pppn1ppp/3p1n2/4p3/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Hanham Variation, Delmar Variation",
+      "variation": "Hanham Variation, Delmar Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7",
+        "Bc4",
+        "c6",
+        "c3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7",
+        "f1c4",
+        "c7c6",
+        "c2c3"
+      ],
+      "epd": "r1bqkbnr/pp1n1ppp/2pp4/4p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Hanham Variation, Krause Variation",
+      "variation": "Hanham Variation, Krause Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7",
+        "Bc4",
+        "c6",
+        "O-O"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7",
+        "f1c4",
+        "c7c6",
+        "e1g1"
+      ],
+      "epd": "r1bqkbnr/pp1n1ppp/2pp4/4p3/2BPP3/5N2/PPP2PPP/RNBQ1RK1 b kq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Hanham Variation, Schlechter Variation",
+      "variation": "Hanham Variation, Schlechter Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7",
+        "Bc4",
+        "c6",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7",
+        "f1c4",
+        "c7c6",
+        "b1c3"
+      ],
+      "epd": "r1bqkbnr/pp1n1ppp/2pp4/4p3/2BPP3/2N2N2/PPP2PPP/R1BQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Hanham, Kmoch Variation",
+      "variation": "Hanham, Kmoch Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7",
+        "Bc4",
+        "c6",
+        "Ng5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7",
+        "f1c4",
+        "c7c6",
+        "f3g5"
+      ],
+      "epd": "r1bqkbnr/pp1n1ppp/2pp4/4p1N1/2BPP3/8/PPP2PPP/RNBQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation, Shirov Gambit",
+      "variation": "Lion Variation, Shirov Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7",
+        "Nc3",
+        "Ngf6",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7",
+        "b1c3",
+        "g8f6",
+        "g2g4"
+      ],
+      "epd": "r1bqkb1r/pppn1ppp/3p1n2/4p3/3PP1P1/2N2N2/PPP2P1P/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Nimzowitsch Variation, Rellstab Variation",
+      "variation": "Nimzowitsch Variation, Rellstab Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "dxe5",
+        "Nxe4",
+        "Qd5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "d4e5",
+        "f6e4",
+        "d1d5"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p4/3QP3/4n3/5N2/PPP2PPP/RNB1KB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Nimzowitsch Variation, Sokolsky Variation",
+      "variation": "Nimzowitsch Variation, Sokolsky Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "dxe5",
+        "Nxe4",
+        "Nbd2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "d4e5",
+        "f6e4",
+        "b1d2"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/3p4/4P3/4n3/5N2/PPPN1PPP/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Paulsen Attack",
+      "variation": "Paulsen Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "d5",
+        "exd5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "d6d5",
+        "e4d5"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3P4/3N4/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Hanham Variation, Steiner Variation",
+      "variation": "Hanham Variation, Steiner Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nd7",
+        "Bc4",
+        "c6",
+        "O-O",
+        "Be7",
+        "dxe5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "b8d7",
+        "f1c4",
+        "c7c6",
+        "e1g1",
+        "f8e7",
+        "d4e5"
+      ],
+      "epd": "r1bqk1nr/pp1nbppp/2pp4/4P3/2B1P3/5N2/PPP2PPP/RNBQ1RK1 b kq -",
+      "plies": 11
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation, Bishop Sacrifice",
+      "variation": "Lion Variation, Bishop Sacrifice",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "Bc4",
+        "Be7",
+        "Bxf7+"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f1c4",
+        "f8e7",
+        "c4f7"
+      ],
+      "epd": "r1bqk2r/pppnbBpp/3p1n2/4p3/3PP3/2N2N2/PPP2PPP/R1BQK2R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lopez Countergambit, Jaenisch Variation",
+      "variation": "Lopez Countergambit, Jaenisch Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "f5",
+        "Bc4",
+        "exd4",
+        "Ng5",
+        "Nh6",
+        "Nxh7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "f7f5",
+        "f1c4",
+        "e5d4",
+        "f3g5",
+        "g8h6",
+        "g5h7"
+      ],
+      "epd": "rnbqkb1r/ppp3pN/3p3n/5p2/2BpP3/8/PPP2PPP/RNBQK2R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Philidor Countergambit, del Rio Attack",
+      "variation": "Philidor Countergambit, del Rio Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "f5",
+        "dxe5",
+        "fxe4",
+        "Ng5",
+        "d5",
+        "e6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "f7f5",
+        "d4e5",
+        "f5e4",
+        "f3g5",
+        "d6d5",
+        "e5e6"
+      ],
+      "epd": "rnbqkbnr/ppp3pp/4P3/3p2N1/4p3/8/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation, Lion's Claw, with Bc4 and h6",
+      "variation": "Lion Variation, Lion's Claw, with Bc4 and h6",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "Bc4",
+        "Be7",
+        "O-O",
+        "h6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f1c4",
+        "f8e7",
+        "e1g1",
+        "h7h6"
+      ],
+      "epd": "r1bqk2r/pppnbpp1/3p1n1p/4p3/2BPP3/2N2N2/PPP2PPP/R1BQ1RK1 w kq -",
+      "plies": 12
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation, Lion's Claw, with Be2 and c6",
+      "variation": "Lion Variation, Lion's Claw, with Be2 and c6",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "Be2",
+        "Be7",
+        "O-O",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f1e2",
+        "f8e7",
+        "e1g1",
+        "c7c6"
+      ],
+      "epd": "r1bqk2r/pp1nbppp/2pp1n2/4p3/3PP3/2N2N2/PPP1BPPP/R1BQ1RK1 w kq -",
+      "plies": 12
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation, Delayed Bishop Sacrifice",
+      "variation": "Lion Variation, Delayed Bishop Sacrifice",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "Nf3",
+        "e5",
+        "Bc4",
+        "Be7",
+        "dxe5",
+        "dxe5",
+        "Bxf7+"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "g1f3",
+        "e7e5",
+        "f1c4",
+        "f8e7",
+        "d4e5",
+        "d6e5",
+        "c4f7"
+      ],
+      "epd": "r1bqk2r/pppnbBpp/5n2/4p3/4P3/2N2N2/PPP2PPP/R1BQK2R b KQkq -",
+      "plies": 13
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Nimzowitsch, Larobok Variation",
+      "variation": "Nimzowitsch, Larobok Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "Bc4",
+        "Be7",
+        "Ng5",
+        "O-O",
+        "Bxf7+"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f1c4",
+        "f8e7",
+        "f3g5",
+        "e8g8",
+        "c4f7"
+      ],
+      "epd": "r1bq1rk1/pppnbBpp/3p1n2/4p1N1/3PP3/2N5/PPP2PPP/R1BQK2R b KQ -",
+      "plies": 13
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Philidor Countergambit, Berger Variation",
+      "variation": "Philidor Countergambit, Berger Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "f5",
+        "dxe5",
+        "fxe4",
+        "Ng5",
+        "d5",
+        "e6",
+        "Bc5",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "f7f5",
+        "d4e5",
+        "f5e4",
+        "f3g5",
+        "d6d5",
+        "e5e6",
+        "f8c5",
+        "b1c3"
+      ],
+      "epd": "rnbqk1nr/ppp3pp/4P3/2bp2N1/4p3/2N5/PPP2PPP/R1BQKB1R b KQkq -",
+      "plies": 13
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation, Forcing Line",
+      "variation": "Lion Variation, Forcing Line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "Nbd7",
+        "Bc4",
+        "Be7",
+        "Ng5",
+        "O-O",
+        "Bxf7+",
+        "Rxf7",
+        "Ne6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f1c4",
+        "f8e7",
+        "f3g5",
+        "e8g8",
+        "c4f7",
+        "f8f7",
+        "g5e6"
+      ],
+      "epd": "r1bq2k1/pppnbrpp/3pNn2/4p3/3PP3/2N5/PPP2PPP/R1BQK2R b KQ -",
+      "plies": 15
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Lion Variation, Sozin Variation",
+      "variation": "Lion Variation, Sozin Variation",
+      "san": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "e5",
+        "Nf3",
+        "Nbd7",
+        "Bc4",
+        "Be7",
+        "O-O",
+        "O-O",
+        "Qe2",
+        "c6",
+        "a4",
+        "exd4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d6",
+        "d2d4",
+        "g8f6",
+        "b1c3",
+        "e7e5",
+        "g1f3",
+        "b8d7",
+        "f1c4",
+        "f8e7",
+        "e1g1",
+        "e8g8",
+        "d1e2",
+        "c7c6",
+        "a2a4",
+        "e5d4"
+      ],
+      "epd": "r1bq1rk1/pp1nbppp/2pp1n2/8/P1BpP3/2N2N2/1PP1QPPP/R1B2RK1 w - -",
+      "plies": 16
+    },
+    {
+      "eco": "C41",
+      "name": "Philidor Defense: Berger Variation",
+      "variation": "Berger Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4",
+        "Nxd4",
+        "Nf6",
+        "Nc3",
+        "Be7",
+        "Be2",
+        "O-O",
+        "O-O",
+        "c5",
+        "Nf3",
+        "Nc6",
+        "Bg5",
+        "Be6",
+        "Re1"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "g8f6",
+        "b1c3",
+        "f8e7",
+        "f1e2",
+        "e8g8",
+        "e1g1",
+        "c7c5",
+        "d4f3",
+        "b8c6",
+        "c1g5",
+        "c8e6",
+        "f1e1"
+      ],
+      "epd": "r2q1rk1/pp2bppp/2npbn2/2p3B1/4P3/2N2N2/PPP1BPPP/R2QR1K1 b - -",
+      "plies": 19
+    }
+  ]
+}

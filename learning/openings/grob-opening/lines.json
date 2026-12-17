@@ -1,0 +1,436 @@
+{
+  "family": "Grob Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Grob Opening",
+      "variation": "Main line",
+      "san": [
+        "g4"
+      ],
+      "uci": [
+        "g2g4"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/6P1/8/PPPPPP1P/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Alessi Gambit",
+      "variation": "Alessi Gambit",
+      "san": [
+        "g4",
+        "f5"
+      ],
+      "uci": [
+        "g2g4",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/6P1/8/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Double Grob",
+      "variation": "Double Grob",
+      "san": [
+        "g4",
+        "g5"
+      ],
+      "uci": [
+        "g2g4",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/8/6p1/6P1/8/PPPPPP1P/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Double Grob, Coca-Cola Gambit",
+      "variation": "Double Grob, Coca-Cola Gambit",
+      "san": [
+        "g4",
+        "g5",
+        "f4"
+      ],
+      "uci": [
+        "g2g4",
+        "g7g5",
+        "f2f4"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/8/6p1/5PP1/8/PPPPP2P/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Grob Gambit",
+      "variation": "Grob Gambit",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/6P1/8/PPPPPPBP/RNBQK1NR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Grob Gambit Declined",
+      "variation": "Grob Gambit Declined",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "c6"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/2p5/3p4/6P1/8/PPPPPPBP/RNBQK1NR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: London Defense",
+      "variation": "London Defense",
+      "san": [
+        "g4",
+        "e5",
+        "h3",
+        "Nc6"
+      ],
+      "uci": [
+        "g2g4",
+        "e7e5",
+        "h2h3",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/6P1/7P/PPPPPP2/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Grob Gambit, Basman Gambit",
+      "variation": "Grob Gambit, Basman Gambit",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "h5",
+        "gxh5"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "h7h5",
+        "g4h5"
+      ],
+      "epd": "rnbqkbnr/ppp1ppp1/8/3p3P/8/8/PPPPPPBP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Grob Gambit, Fritz Gambit",
+      "variation": "Grob Gambit, Fritz Gambit",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "Bxg4",
+        "c4"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "c8g4",
+        "c2c4"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/3p4/2P3b1/8/PP1PPPBP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Spike Attack",
+      "variation": "Spike Attack",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "c6",
+        "g5"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "g4g5"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/2p5/3p2P1/8/8/PPPPPPBP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Spike, Hurst Attack",
+      "variation": "Spike, Hurst Attack",
+      "san": [
+        "g4",
+        "e5",
+        "Bg2",
+        "d5",
+        "c4"
+      ],
+      "uci": [
+        "g2g4",
+        "e7e5",
+        "f1g2",
+        "d7d5",
+        "c2c4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3pp3/2P3P1/8/PP1PPPBP/RNBQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Zilbermints Gambit",
+      "variation": "Zilbermints Gambit",
+      "san": [
+        "g4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/4p1P1/2N5/PPPP1P1P/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Keene Defense",
+      "variation": "Keene Defense",
+      "san": [
+        "g4",
+        "d5",
+        "h3",
+        "e5",
+        "Bg2",
+        "c6"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "h2h3",
+        "e7e5",
+        "f1g2",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp3ppp/2p5/3pp3/6P1/7P/PPPPPPB1/RNBQK1NR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Romford Countergambit",
+      "variation": "Romford Countergambit",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "Bxg4",
+        "c4",
+        "d4"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "c8g4",
+        "c2c4",
+        "d5d4"
+      ],
+      "epd": "rn1qkbnr/ppp1pppp/8/8/2Pp2b1/8/PP1PPPBP/RNBQK1NR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Zilbermints Gambit, Schiller Defense",
+      "variation": "Zilbermints Gambit, Schiller Defense",
+      "san": [
+        "g4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "h5"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "h7h5"
+      ],
+      "epd": "rnbqkbnr/ppp1ppp1/8/7p/4p1P1/2N5/PPPP1P1P/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Grob Gambit, Keres Gambit",
+      "variation": "Grob Gambit, Keres Gambit",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "e5",
+        "d4",
+        "exd4",
+        "c3"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "e7e5",
+        "d2d4",
+        "e5d4",
+        "c2c3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/3p4/3p2P1/2P5/PP2PPBP/RNBQK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Grob Gambit, Richter-Grob Gambit",
+      "variation": "Grob Gambit, Richter-Grob Gambit",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "c6",
+        "c4",
+        "dxc4",
+        "b3"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "c7c6",
+        "c2c4",
+        "d5c4",
+        "b2b3"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/2p5/8/2p3P1/1P6/P2PPPBP/RNBQK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Zilbermints Gambit, Zilbermints-Hartlaub Gambit",
+      "variation": "Zilbermints Gambit, Zilbermints-Hartlaub Gambit",
+      "san": [
+        "g4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "e5",
+        "d3"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "e7e5",
+        "d2d3"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/8/4p3/4p1P1/2NP4/PPP2P1P/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Grob Gambit, Fritz Gambit, Romford Countergambit",
+      "variation": "Grob Gambit, Fritz Gambit, Romford Countergambit",
+      "san": [
+        "g4",
+        "d5",
+        "Bg2",
+        "Bxg4",
+        "c4",
+        "d4",
+        "Bxb7",
+        "Nd7",
+        "Bxa8",
+        "Qxa8"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "f1g2",
+        "c8g4",
+        "c2c4",
+        "d5d4",
+        "g2b7",
+        "b8d7",
+        "b7a8",
+        "d8a8"
+      ],
+      "epd": "q3kbnr/p1pnpppp/8/8/2Pp2b1/8/PP1PPP1P/RNBQK1NR w KQk -",
+      "plies": 10
+    },
+    {
+      "eco": "A00",
+      "name": "Grob Opening: Keene Defense, Main Line",
+      "variation": "Keene Defense, Main Line",
+      "san": [
+        "g4",
+        "d5",
+        "h3",
+        "e5",
+        "Bg2",
+        "c6",
+        "d4",
+        "e4",
+        "c4",
+        "Bd6",
+        "Nc3",
+        "Ne7"
+      ],
+      "uci": [
+        "g2g4",
+        "d7d5",
+        "h2h3",
+        "e7e5",
+        "f1g2",
+        "c7c6",
+        "d2d4",
+        "e5e4",
+        "c2c4",
+        "f8d6",
+        "b1c3",
+        "g8e7"
+      ],
+      "epd": "rnbqk2r/pp2nppp/2pb4/3p4/2PPp1P1/2N4P/PP2PPB1/R1BQK1NR w KQkq -",
+      "plies": 12
+    }
+  ]
+}

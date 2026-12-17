@@ -1,0 +1,44 @@
+{
+  "family": "English Orangutan",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A15",
+      "name": "English Orangutan",
+      "variation": "Main line",
+      "san": [
+        "c4",
+        "Nf6",
+        "b4"
+      ],
+      "uci": [
+        "c2c4",
+        "g8f6",
+        "b2b4"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/1PP5/8/P2PPPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A15",
+      "name": "English Orangutan",
+      "variation": "Main line",
+      "san": [
+        "c4",
+        "Nf6",
+        "Nf3",
+        "g6",
+        "b4"
+      ],
+      "uci": [
+        "c2c4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b2b4"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/1PP5/5N2/P2PPPPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    }
+  ]
+}

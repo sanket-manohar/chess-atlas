@@ -1,0 +1,97 @@
+{
+  "family": "Borg Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Borg Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "g5"
+      ],
+      "uci": [
+        "e2e4",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/8/6p1/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A40",
+      "name": "Borg Defense: Borg Gambit",
+      "variation": "Borg Gambit",
+      "san": [
+        "d4",
+        "g5"
+      ],
+      "uci": [
+        "d2d4",
+        "g7g5"
+      ],
+      "epd": "rnbqkbnr/pppppp1p/8/6p1/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B00",
+      "name": "Borg Defense: Borg Gambit",
+      "variation": "Borg Gambit",
+      "san": [
+        "e4",
+        "g5",
+        "d4",
+        "Bg7"
+      ],
+      "uci": [
+        "e2e4",
+        "g7g5",
+        "d2d4",
+        "f8g7"
+      ],
+      "epd": "rnbqk1nr/ppppppbp/8/6p1/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B00",
+      "name": "Borg Defense: Zilbermints Gambit",
+      "variation": "Zilbermints Gambit",
+      "san": [
+        "e4",
+        "g5",
+        "d4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "g7g5",
+        "d2d4",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp1p1p/8/4p1p1/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B00",
+      "name": "Borg Defense: Troon Gambit",
+      "variation": "Troon Gambit",
+      "san": [
+        "e4",
+        "g5",
+        "d4",
+        "h6",
+        "h4",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "g7g5",
+        "d2d4",
+        "h7h6",
+        "h2h4",
+        "g5g4"
+      ],
+      "epd": "rnbqkbnr/pppppp2/7p/8/3PP1pP/8/PPP2PP1/RNBQKBNR w KQkq -",
+      "plies": 6
+    }
+  ]
+}

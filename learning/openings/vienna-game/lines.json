@@ -1,0 +1,1139 @@
+{
+  "family": "Vienna Game",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C25",
+      "name": "Vienna Game",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Anderssen Defense",
+      "variation": "Anderssen Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Bc5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "f8c5"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/2b1p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Falkbeer Variation",
+      "variation": "Falkbeer Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Max Lange Defense",
+      "variation": "Max Lange Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Fyfe Gambit",
+      "variation": "Fyfe Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "d2d4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/3PP3/2N5/PPP2PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Giraffe Attack",
+      "variation": "Giraffe Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Bc5",
+        "Qg4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "f8c5",
+        "d1g4"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/2b1p3/4P1Q1/2N5/PPPP1PPP/R1B1KBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Hamppe-Meitner Variation",
+      "variation": "Hamppe-Meitner Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Bc5",
+        "Na4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "f8c5",
+        "c3a4"
+      ],
+      "epd": "rnbqk1nr/pppp1ppp/8/2b1p3/N3P3/8/PPPP1PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Mengarini Variation",
+      "variation": "Mengarini Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "a3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "a2a3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/P1N5/1PPP1PPP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Mieses Variation",
+      "variation": "Mieses Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "g3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N3P1/PPPP1P1P/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Omaha Gambit",
+      "variation": "Omaha Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "d6",
+        "f4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "d7d6",
+        "f2f4"
+      ],
+      "epd": "rnbqkbnr/ppp2ppp/3p4/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Paulsen Variation",
+      "variation": "Paulsen Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "g3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N3P1/PPPP1P1P/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Stanley Variation",
+      "variation": "Stanley Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit",
+      "variation": "Vienna Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/5n2/4p3/4PP2/2N5/PPPP2PP/R1BQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C27",
+      "name": "Vienna Game: Frankenstein-Dracula Variation",
+      "variation": "Frankenstein-Dracula Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4",
+        "Nxe4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4",
+        "f6e4"
+      ],
+      "epd": "rnbqkb1r/pppp1ppp/8/4p3/2B1n3/2N5/PPPP1PPP/R1BQK1NR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Philidor Countergambit",
+      "variation": "Philidor Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "d4",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "d2d4",
+        "f7f5"
+      ],
+      "epd": "r1bqkbnr/pppp2pp/2n5/4pp2/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Stanley Variation, Reversed Spanish",
+      "variation": "Stanley Variation, Reversed Spanish",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4",
+        "Bb4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4",
+        "f8b4"
+      ],
+      "epd": "rnbqk2r/pppp1ppp/5n2/4p3/1bB1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C28",
+      "name": "Vienna Game: Stanley Variation, Three Knights Variation",
+      "variation": "Stanley Variation, Three Knights Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "Bc4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f1c4",
+        "g8f6"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/2N5/PPPP1PPP/R1BQK1NR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Main Line",
+      "variation": "Vienna Gambit, Main Line",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/3pp3/4PP2/2N5/PPPP2PP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Zhuravlev Countergambit",
+      "variation": "Zhuravlev Countergambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Bb4",
+        "Qg4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "f8b4",
+        "d1g4",
+        "g8f6"
+      ],
+      "epd": "rnbqk2r/pppp1ppp/5n2/4p3/1b2P1Q1/2N5/PPPP1PPP/R1B1KBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Steinitz Variation",
+      "variation": "Vienna Gambit, Steinitz Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "d3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "d2d3"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/5n2/3pp3/4PP2/2NP4/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Mieses Variation, Erben Gambit",
+      "variation": "Mieses Variation, Erben Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "g3",
+        "d5",
+        "exd5",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "e4d5",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp3ppp/2p2n2/3Pp3/8/2N3P1/PPPP1P1P/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Stanley Variation, Eifel Gambit",
+      "variation": "Stanley Variation, Eifel Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4",
+        "Bc5",
+        "Nge2",
+        "b5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4",
+        "f8c5",
+        "g1e2",
+        "b7b5"
+      ],
+      "epd": "rnbqk2r/p1pp1ppp/5n2/1pb1p3/2B1P3/2N5/PPPPNPPP/R1BQK2R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C28",
+      "name": "Vienna Game: Stanley Variation, Bronstein Gambit",
+      "variation": "Stanley Variation, Bronstein Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "Bc4",
+        "Nf6",
+        "f4",
+        "Nxe4",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f1c4",
+        "g8f6",
+        "f2f4",
+        "f6e4",
+        "g1f3"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n5/4p3/2B1nP2/2N2N2/PPPP2PP/R1BQK2R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Stanley Variation, Meitner-Mieses Gambit",
+      "variation": "Stanley Variation, Meitner-Mieses Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "Bc4",
+        "Bc5",
+        "Qg4",
+        "Qf6",
+        "Nd5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f1c4",
+        "f8c5",
+        "d1g4",
+        "d8f6",
+        "c3d5"
+      ],
+      "epd": "r1b1k1nr/pppp1ppp/2n2q2/2bNp3/2B1P1Q1/8/PPPP1PPP/R1B1K1NR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Modern Variation",
+      "variation": "Vienna Gambit, Modern Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "d3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d2d3"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/8/3pP3/4n3/2NP4/PPP3PP/R1BQKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Paulsen Attack",
+      "variation": "Vienna Gambit, Paulsen Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "Qf3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/8/3pP3/4n3/2N2Q2/PPPP2PP/R1B1KBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Paulsen Variation",
+      "variation": "Paulsen Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "Bc5",
+        "Nge2",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "f8c5",
+        "g1e2",
+        "d7d5"
+      ],
+      "epd": "r1bqk2r/ppp2ppp/2n2n2/2bpp3/4P3/2N3P1/PPPPNPBP/R1BQK2R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Paulsen Variation, Mariotti Gambit",
+      "variation": "Paulsen Variation, Mariotti Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "g3",
+        "Bc5",
+        "Bg2",
+        "h5",
+        "Nf3",
+        "h4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3",
+        "f8c5",
+        "f1g2",
+        "h7h5",
+        "g1f3",
+        "h5h4"
+      ],
+      "epd": "r1bqk1nr/pppp1pp1/2n5/2b1p3/4P2p/2N2NP1/PPPP1PBP/R1BQK2R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C27",
+      "name": "Vienna Game: Stanley Variation, Monster Declined",
+      "variation": "Stanley Variation, Monster Declined",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4",
+        "Nxe4",
+        "Qh5",
+        "Nd6",
+        "Bb3",
+        "Be7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4",
+        "f6e4",
+        "d1h5",
+        "e4d6",
+        "c4b3",
+        "f8e7"
+      ],
+      "epd": "rnbqk2r/ppppbppp/3n4/4p2Q/8/1BN5/PPPP1PPP/R1B1K1NR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Bardeleben Variation",
+      "variation": "Vienna Gambit, Bardeleben Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "Qf3",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3",
+        "f7f5"
+      ],
+      "epd": "rnbqkb1r/ppp3pp/8/3pPp2/4n3/2N2Q2/PPPP2PP/R1B1KBNR w KQkq f6",
+      "plies": 10
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Breyer Variation",
+      "variation": "Vienna Gambit, Breyer Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "Nf3",
+        "Be7"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "g1f3",
+        "f8e7"
+      ],
+      "epd": "rnbqk2r/ppp1bppp/8/3pP3/4n3/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "C27",
+      "name": "Vienna Game: Adams' Gambit",
+      "variation": "Adams' Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4",
+        "Nxe4",
+        "Qh5",
+        "Nd6",
+        "Bb3",
+        "Nc6",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4",
+        "f6e4",
+        "d1h5",
+        "e4d6",
+        "c4b3",
+        "b8c6",
+        "d2d4"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2nn4/4p2Q/3P4/1BN5/PPP2PPP/R1B1K1NR b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Hamppe-Muzio Gambit",
+      "variation": "Hamppe-Muzio Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "Bc4",
+        "g4",
+        "O-O"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "g7g5",
+        "f1c4",
+        "g5g4",
+        "e1g1"
+      ],
+      "epd": "r1bqkbnr/pppp1p1p/2n5/8/2B1Ppp1/2N2N2/PPPP2PP/R1BQ1RK1 b kq -",
+      "plies": 11
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Heyde Variation",
+      "variation": "Heyde Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "Qf3",
+        "f5",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3",
+        "f7f5",
+        "d2d4"
+      ],
+      "epd": "rnbqkb1r/ppp3pp/8/3pPp2/3Pn3/2N2Q2/PPP3PP/R1B1KBNR b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C26",
+      "name": "Vienna Game: Paulsen Variation, Pollock Gambit",
+      "variation": "Paulsen Variation, Pollock Gambit",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "g3",
+        "Bc5",
+        "Bg2",
+        "Nc6",
+        "Nge2",
+        "d5",
+        "exd5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3",
+        "f8c5",
+        "f1g2",
+        "b8c6",
+        "g1e2",
+        "d7d5",
+        "e4d5"
+      ],
+      "epd": "r1bqk2r/ppp2ppp/2n2n2/2bPp3/8/2N3P1/PPPPNPBP/R1BQK2R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Kaufmann Variation",
+      "variation": "Vienna Gambit, Kaufmann Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "Nf3",
+        "Bg4",
+        "Qe2"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "g1f3",
+        "c8g4",
+        "d1e2"
+      ],
+      "epd": "rn1qkb1r/ppp2ppp/8/3pP3/4n1b1/2N2N2/PPPPQ1PP/R1B1KB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "C27",
+      "name": "Vienna Game: Stanley Variation, Alekhine Variation",
+      "variation": "Stanley Variation, Alekhine Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4",
+        "Nxe4",
+        "Qh5",
+        "Nd6",
+        "Bb3",
+        "Be7",
+        "Nf3",
+        "Nc6",
+        "Nxe5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4",
+        "f6e4",
+        "d1h5",
+        "e4d6",
+        "c4b3",
+        "f8e7",
+        "g1f3",
+        "b8c6",
+        "f3e5"
+      ],
+      "epd": "r1bqk2r/ppppbppp/2nn4/4N2Q/8/1BN5/PPPP1PPP/R1B1K2R b KQkq -",
+      "plies": 13
+    },
+    {
+      "eco": "C29",
+      "name": "Vienna Game: Vienna Gambit, Wurzburger Trap",
+      "variation": "Vienna Gambit, Wurzburger Trap",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5",
+        "fxe5",
+        "Nxe4",
+        "d3",
+        "Qh4+",
+        "g3",
+        "Nxg3",
+        "Nf3",
+        "Qh5",
+        "Nxd5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d2d3",
+        "d8h4",
+        "g2g3",
+        "e4g3",
+        "g1f3",
+        "h4h5",
+        "c3d5"
+      ],
+      "epd": "rnb1kb1r/ppp2ppp/8/3NP2q/8/3P1Nn1/PPP4P/R1BQKB1R b KQkq -",
+      "plies": 15
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Hamppe-Muzio, Dubois Variation",
+      "variation": "Hamppe-Muzio, Dubois Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "Bc4",
+        "g4",
+        "O-O",
+        "gxf3",
+        "Qxf3",
+        "Ne5",
+        "Qxf4",
+        "Qf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "g7g5",
+        "f1c4",
+        "g5g4",
+        "e1g1",
+        "g4f3",
+        "d1f3",
+        "c6e5",
+        "f3f4",
+        "d8f6"
+      ],
+      "epd": "r1b1kbnr/pppp1p1p/5q2/4n3/2B1PQ2/2N5/PPPP2PP/R1B2RK1 w kq -",
+      "plies": 16
+    },
+    {
+      "eco": "C25",
+      "name": "Vienna Game: Pierce Gambit, Rushmere Attack",
+      "variation": "Pierce Gambit, Rushmere Attack",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nc6",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5",
+        "d4",
+        "g4",
+        "Bc4",
+        "gxf3",
+        "O-O",
+        "d5",
+        "exd5",
+        "Bg4",
+        "dxc6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "g7g5",
+        "d2d4",
+        "g5g4",
+        "f1c4",
+        "g4f3",
+        "e1g1",
+        "d7d5",
+        "e4d5",
+        "c8g4",
+        "d5c6"
+      ],
+      "epd": "r2qkbnr/ppp2p1p/2P5/8/2BP1pb1/2N2p2/PPP3PP/R1BQ1RK1 b kq -",
+      "plies": 17
+    },
+    {
+      "eco": "C27",
+      "name": "Vienna Game: Stanley Variation, Frankenstein-Dracula Variation",
+      "variation": "Stanley Variation, Frankenstein-Dracula Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "Bc4",
+        "Nxe4",
+        "Qh5",
+        "Nd6",
+        "Bb3",
+        "Nc6",
+        "Nb5",
+        "g6",
+        "Qf3",
+        "f5",
+        "Qd5",
+        "Qe7",
+        "Nxc7+",
+        "Kd8",
+        "Nxa8",
+        "b6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f1c4",
+        "f6e4",
+        "d1h5",
+        "e4d6",
+        "c4b3",
+        "b8c6",
+        "c3b5",
+        "g7g6",
+        "h5f3",
+        "f7f5",
+        "f3d5",
+        "d8e7",
+        "b5c7",
+        "e8d8",
+        "c7a8",
+        "b7b6"
+      ],
+      "epd": "N1bk1b1r/p2pq2p/1pnn2p1/3Qpp2/8/1B6/PPPP1PPP/R1B1K1NR w KQ -",
+      "plies": 20
+    }
+  ]
+}

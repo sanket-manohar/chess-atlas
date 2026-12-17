@@ -1,0 +1,156 @@
+{
+  "family": "Benko Gambit Declined",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A57",
+      "name": "Benko Gambit Declined: Bishop Attack",
+      "variation": "Bishop Attack",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "Bg5"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "c1g5"
+      ],
+      "epd": "rnbqkb1r/p2ppppp/5n2/1ppP2B1/2P5/8/PP2PPPP/RN1QKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A57",
+      "name": "Benko Gambit Declined: Hjørring Countergambit",
+      "variation": "Hjørring Countergambit",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "e4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/p2ppppp/5n2/1ppP4/2P1P3/8/PP3PPP/RNBQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A57",
+      "name": "Benko Gambit Declined: Main Line",
+      "variation": "Main Line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "Nf3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "g1f3"
+      ],
+      "epd": "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/5N2/PP2PPPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A57",
+      "name": "Benko Gambit Declined: Pseudo-Sämisch",
+      "variation": "Pseudo-Sämisch",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "f3"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "f2f3"
+      ],
+      "epd": "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/5P2/PP2P1PP/RNBQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A57",
+      "name": "Benko Gambit Declined: Quiet Line",
+      "variation": "Quiet Line",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "Nd2"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "b1d2"
+      ],
+      "epd": "rnbqkb1r/p2ppppp/5n2/1ppP4/2P5/8/PP1NPPPP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "A57",
+      "name": "Benko Gambit Declined: Sosonko Variation",
+      "variation": "Sosonko Variation",
+      "san": [
+        "d4",
+        "Nf6",
+        "c4",
+        "c5",
+        "d5",
+        "b5",
+        "a4"
+      ],
+      "uci": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "c7c5",
+        "d4d5",
+        "b7b5",
+        "a2a4"
+      ],
+      "epd": "rnbqkb1r/p2ppppp/5n2/1ppP4/P1P5/8/1P2PPPP/RNBQKBNR b KQkq -",
+      "plies": 7
+    }
+  ]
+}

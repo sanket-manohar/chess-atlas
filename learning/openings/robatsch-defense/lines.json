@@ -1,0 +1,33 @@
+{
+  "family": "Robatsch Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A41",
+      "name": "Robatsch Defense: Rossolimo Variation",
+      "variation": "Rossolimo Variation",
+      "san": [
+        "d4",
+        "d6",
+        "Nf3",
+        "g6",
+        "c4",
+        "Bg7",
+        "e4",
+        "Bg4"
+      ],
+      "uci": [
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "g7g6",
+        "c2c4",
+        "f8g7",
+        "e2e4",
+        "c8g4"
+      ],
+      "epd": "rn1qk1nr/ppp1ppbp/3p2p1/8/2PPP1b1/5N2/PP3PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    }
+  ]
+}

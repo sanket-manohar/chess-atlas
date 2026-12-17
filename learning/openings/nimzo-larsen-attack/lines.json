@@ -1,0 +1,330 @@
+{
+  "family": "Nimzo-Larsen Attack",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack",
+      "variation": "Main line",
+      "san": [
+        "b3"
+      ],
+      "uci": [
+        "b2b3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/1P6/P1PPPPPP/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "b3",
+        "d5"
+      ],
+      "uci": [
+        "b2b3",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Dutch Variation",
+      "variation": "Dutch Variation",
+      "san": [
+        "b3",
+        "f5"
+      ],
+      "uci": [
+        "b2b3",
+        "f7f5"
+      ],
+      "epd": "rnbqkbnr/ppppp1pp/8/5p2/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: English Variation",
+      "variation": "English Variation",
+      "san": [
+        "b3",
+        "c5"
+      ],
+      "uci": [
+        "b2b3",
+        "c7c5"
+      ],
+      "epd": "rnbqkbnr/pp1ppppp/8/2p5/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Indian Variation",
+      "variation": "Indian Variation",
+      "san": [
+        "b3",
+        "Nf6"
+      ],
+      "uci": [
+        "b2b3",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/pppppppp/5n2/8/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Modern Variation",
+      "variation": "Modern Variation",
+      "san": [
+        "b3",
+        "e5"
+      ],
+      "uci": [
+        "b2b3",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Polish Variation",
+      "variation": "Polish Variation",
+      "san": [
+        "b3",
+        "b5"
+      ],
+      "uci": [
+        "b2b3",
+        "b7b5"
+      ],
+      "epd": "rnbqkbnr/p1pppppp/8/1p6/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Symmetrical Variation",
+      "variation": "Symmetrical Variation",
+      "san": [
+        "b3",
+        "b6"
+      ],
+      "uci": [
+        "b2b3",
+        "b7b6"
+      ],
+      "epd": "rnbqkbnr/p1pppppp/1p6/8/8/1P6/P1PPPPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A06",
+      "name": "Nimzo-Larsen Attack: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "Nf3",
+        "d5",
+        "b3"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "b2b3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/8/1P3N2/P1PPPPPP/RNBQKB1R b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Graz Attack",
+      "variation": "Graz Attack",
+      "san": [
+        "b3",
+        "d5",
+        "Ba3"
+      ],
+      "uci": [
+        "b2b3",
+        "d7d5",
+        "c1a3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/8/BP6/P1PPPPPP/RN1QKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Modern Variation",
+      "variation": "Modern Variation",
+      "san": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6"
+      ],
+      "uci": [
+        "b2b3",
+        "e7e5",
+        "c1b2",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/8/1P6/PBPPPPPP/RN1QKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Modern Variation",
+      "variation": "Modern Variation",
+      "san": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6",
+        "e3"
+      ],
+      "uci": [
+        "b2b3",
+        "e7e5",
+        "c1b2",
+        "b8c6",
+        "e2e3"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/8/1P2P3/PBPP1PPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A06",
+      "name": "Nimzo-Larsen Attack: Norfolk Gambit",
+      "variation": "Norfolk Gambit",
+      "san": [
+        "Nf3",
+        "d5",
+        "b3",
+        "c5",
+        "e4"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "b2b3",
+        "c7c5",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/8/2pp4/4P3/1P3N2/P1PP1PPP/RNBQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Pachman Gambit",
+      "variation": "Pachman Gambit",
+      "san": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6",
+        "f4"
+      ],
+      "uci": [
+        "b2b3",
+        "e7e5",
+        "c1b2",
+        "b8c6",
+        "f2f4"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/5P2/1P6/PBPPP1PP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Ringelbach Gambit",
+      "variation": "Ringelbach Gambit",
+      "san": [
+        "b3",
+        "f5",
+        "Bb2",
+        "e6",
+        "e4"
+      ],
+      "uci": [
+        "b2b3",
+        "f7f5",
+        "c1b2",
+        "e7e6",
+        "e2e4"
+      ],
+      "epd": "rnbqkbnr/pppp2pp/4p3/5p2/4P3/1P6/PBPP1PPP/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Spike Variation",
+      "variation": "Spike Variation",
+      "san": [
+        "b3",
+        "Nf6",
+        "Bb2",
+        "g6",
+        "g4"
+      ],
+      "uci": [
+        "b2b3",
+        "g8f6",
+        "c1b2",
+        "g7g6",
+        "g2g4"
+      ],
+      "epd": "rnbqkb1r/pppppp1p/5np1/8/6P1/1P6/PBPPPP1P/RN1QKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "A01",
+      "name": "Nimzo-Larsen Attack: Modern Variation",
+      "variation": "Modern Variation",
+      "san": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6",
+        "c4",
+        "Nf6"
+      ],
+      "uci": [
+        "b2b3",
+        "e7e5",
+        "c1b2",
+        "b8c6",
+        "c2c4",
+        "g8f6"
+      ],
+      "epd": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2P5/1P6/PB1PPPPP/RN1QKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A06",
+      "name": "Nimzo-Larsen Attack: Norfolk Gambit",
+      "variation": "Norfolk Gambit",
+      "san": [
+        "Nf3",
+        "d5",
+        "b3",
+        "Nf6",
+        "Bb2",
+        "c5",
+        "e4"
+      ],
+      "uci": [
+        "g1f3",
+        "d7d5",
+        "b2b3",
+        "g8f6",
+        "c1b2",
+        "c7c5",
+        "e2e4"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/5n2/2pp4/4P3/1P3N2/PBPP1PPP/RN1QKB1R b KQkq -",
+      "plies": 7
+    }
+  ]
+}

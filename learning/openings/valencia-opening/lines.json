@@ -1,0 +1,23 @@
+{
+  "family": "Valencia Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Valencia Opening",
+      "variation": "Main line",
+      "san": [
+        "d3",
+        "e5",
+        "Nd2"
+      ],
+      "uci": [
+        "d2d3",
+        "e7e5",
+        "b1d2"
+      ],
+      "epd": "rnbqkbnr/pppp1ppp/8/4p3/8/3P4/PPPNPPPP/R1BQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

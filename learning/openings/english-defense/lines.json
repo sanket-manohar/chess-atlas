@@ -1,0 +1,181 @@
+{
+  "family": "English Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A40",
+      "name": "English Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "b6"
+      ],
+      "uci": [
+        "d2d4",
+        "b7b6"
+      ],
+      "epd": "rnbqkbnr/p1pppppp/1p6/8/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "A40",
+      "name": "English Defense",
+      "variation": "Main line",
+      "san": [
+        "d4",
+        "e6",
+        "c4",
+        "b6"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e6",
+        "c2c4",
+        "b7b6"
+      ],
+      "epd": "rnbqkbnr/p1pp1ppp/1p2p3/8/2PP4/8/PP2PPPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "A40",
+      "name": "English Defense: Eastbourne Gambit",
+      "variation": "Eastbourne Gambit",
+      "san": [
+        "d4",
+        "b6",
+        "c4",
+        "Bb7",
+        "Nc3",
+        "e5"
+      ],
+      "uci": [
+        "d2d4",
+        "b7b6",
+        "c2c4",
+        "c8b7",
+        "b1c3",
+        "e7e5"
+      ],
+      "epd": "rn1qkbnr/pbpp1ppp/1p6/4p3/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "A40",
+      "name": "English Defense: Perrin Variation",
+      "variation": "Perrin Variation",
+      "san": [
+        "d4",
+        "e6",
+        "c4",
+        "b6",
+        "e4",
+        "Bb7",
+        "Bd3",
+        "Nc6"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e6",
+        "c2c4",
+        "b7b6",
+        "e2e4",
+        "c8b7",
+        "f1d3",
+        "b8c6"
+      ],
+      "epd": "r2qkbnr/pbpp1ppp/1pn1p3/8/2PPP3/3B4/PP3PPP/RNBQK1NR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "A40",
+      "name": "English Defense: Hartlaub Gambit Declined",
+      "variation": "Hartlaub Gambit Declined",
+      "san": [
+        "c4",
+        "e6",
+        "d4",
+        "b6",
+        "Nc3",
+        "Bb7",
+        "e4",
+        "f5",
+        "d5"
+      ],
+      "uci": [
+        "c2c4",
+        "e7e6",
+        "d2d4",
+        "b7b6",
+        "b1c3",
+        "c8b7",
+        "e2e4",
+        "f7f5",
+        "d4d5"
+      ],
+      "epd": "rn1qkbnr/pbpp2pp/1p2p3/3P1p2/2P1P3/2N5/PP3PPP/R1BQKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "A40",
+      "name": "English Defense: Hartlaub Gambit Accepted",
+      "variation": "Hartlaub Gambit Accepted",
+      "san": [
+        "c4",
+        "e6",
+        "d4",
+        "b6",
+        "Nc3",
+        "Bb7",
+        "e4",
+        "f5",
+        "exf5",
+        "Nf6"
+      ],
+      "uci": [
+        "c2c4",
+        "e7e6",
+        "d2d4",
+        "b7b6",
+        "b1c3",
+        "c8b7",
+        "e2e4",
+        "f7f5",
+        "e4f5",
+        "g8f6"
+      ],
+      "epd": "rn1qkb1r/pbpp2pp/1p2pn2/5P2/2PP4/2N5/PP3PPP/R1BQKBNR w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "A40",
+      "name": "English Defense: Poli Gambit",
+      "variation": "Poli Gambit",
+      "san": [
+        "d4",
+        "e6",
+        "c4",
+        "b6",
+        "e4",
+        "Bb7",
+        "f3",
+        "f5",
+        "exf5",
+        "Nh6"
+      ],
+      "uci": [
+        "d2d4",
+        "e7e6",
+        "c2c4",
+        "b7b6",
+        "e2e4",
+        "c8b7",
+        "f2f3",
+        "f7f5",
+        "e4f5",
+        "g8h6"
+      ],
+      "epd": "rn1qkb1r/pbpp2pp/1p2p2n/5P2/2PP4/5P2/PP4PP/RNBQKBNR w KQkq -",
+      "plies": 10
+    }
+  ]
+}

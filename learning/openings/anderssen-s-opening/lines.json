@@ -1,0 +1,36 @@
+{
+  "family": "Anderssen's Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "A00",
+      "name": "Anderssen's Opening",
+      "variation": "Main line",
+      "san": [
+        "a3"
+      ],
+      "uci": [
+        "a2a3"
+      ],
+      "epd": "rnbqkbnr/pppppppp/8/8/8/P7/1PPPPPPP/RNBQKBNR b KQkq -",
+      "plies": 1
+    },
+    {
+      "eco": "A00",
+      "name": "Anderssen's Opening: Polish Gambit",
+      "variation": "Polish Gambit",
+      "san": [
+        "a3",
+        "a5",
+        "b4"
+      ],
+      "uci": [
+        "a2a3",
+        "a7a5",
+        "b2b4"
+      ],
+      "epd": "rnbqkbnr/1ppppppp/8/p7/1P6/P7/2PPPPPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    }
+  ]
+}

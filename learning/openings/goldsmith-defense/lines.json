@@ -1,0 +1,40 @@
+{
+  "family": "Goldsmith Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B00",
+      "name": "Goldsmith Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "h5"
+      ],
+      "uci": [
+        "e2e4",
+        "h7h5"
+      ],
+      "epd": "rnbqkbnr/ppppppp1/8/7p/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B00",
+      "name": "Goldsmith Defense: Picklepuss Defense",
+      "variation": "Picklepuss Defense",
+      "san": [
+        "e4",
+        "h5",
+        "d4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "h7h5",
+        "d2d4",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppppppp1/5n2/7p/3PP3/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    }
+  ]
+}

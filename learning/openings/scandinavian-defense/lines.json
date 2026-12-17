@@ -1,0 +1,1187 @@
+{
+  "family": "Scandinavian Defense",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "d5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 2
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "d5",
+        "b3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "b2b3"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/4P3/1P6/P1PP1PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Zilbermints Gambit",
+      "variation": "Zilbermints Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "b4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "b2b4"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/3p4/1P2P3/8/P1PP1PPP/RNBQKBNR b KQkq -",
+      "plies": 3
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Blackburne-Kloosterboer Gambit",
+      "variation": "Blackburne-Kloosterboer Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "c7c6"
+      ],
+      "epd": "rnbqkbnr/pp2pppp/2p5/3P4/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Mieses-Kotrč Variation",
+      "variation": "Mieses-Kotrč Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5"
+      ],
+      "epd": "rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Modern Variation",
+      "variation": "Modern Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3P4/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 4
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Modern Variation",
+      "variation": "Modern Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Blackburne Gambit",
+      "variation": "Blackburne Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "c6",
+        "dxc6",
+        "Nxc6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "d5c6",
+        "b8c6"
+      ],
+      "epd": "r1bqkbnr/pp2pppp/2n5/8/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Boehnke Gambit",
+      "variation": "Boehnke Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "e5",
+        "dxe6",
+        "Bxe6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "e7e5",
+        "d5e6",
+        "c8e6"
+      ],
+      "epd": "rn1qkbnr/ppp2ppp/4b3/8/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Gubinsky-Melts Defense",
+      "variation": "Gubinsky-Melts Defense",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qd6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5d6"
+      ],
+      "epd": "rnb1kbnr/ppp1pppp/3q4/8/8/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Icelandic-Palme Gambit",
+      "variation": "Icelandic-Palme Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "c4",
+        "e6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "c2c4",
+        "e7e6"
+      ],
+      "epd": "rnbqkb1r/ppp2ppp/4pn2/3P4/2P5/8/PP1P1PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Kloosterboer Gambit",
+      "variation": "Kloosterboer Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "c6",
+        "dxc6",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "d5c6",
+        "e7e5"
+      ],
+      "epd": "rnbqkbnr/pp3ppp/2P5/4p3/8/8/PPPP1PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Main Line",
+      "variation": "Main Line",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5"
+      ],
+      "epd": "rnb1kbnr/ppp1pppp/8/q7/8/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Marshall Variation",
+      "variation": "Marshall Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Nxd5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "f6d5"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/8/3n4/3P4/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Panov Transfer",
+      "variation": "Panov Transfer",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "c4",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "c2c4",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/2p2n2/3P4/2P5/8/PP1P1PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit",
+      "variation": "Portuguese Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/3P4/3P2b1/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Richter Variation",
+      "variation": "Richter Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "g6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/5np1/3P4/3P4/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Valencian Variation",
+      "variation": "Valencian Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qd8"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5d8"
+      ],
+      "epd": "rnbqkbnr/ppp1pppp/8/8/8/2N5/PPPP1PPP/R1BQKBNR w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Main Line, Leonhardt Gambit",
+      "variation": "Main Line, Leonhardt Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "b4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "b2b4"
+      ],
+      "epd": "rnb1kbnr/ppp1pppp/8/q7/1P6/2N5/P1PP1PPP/R1BQKBNR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Classical Variation",
+      "variation": "Portuguese Gambit, Classical Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "g1f3"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/3P4/3P2b1/5N2/PPP2PPP/RNBQKB1R b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Wuss Variation",
+      "variation": "Portuguese Gambit, Wuss Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "Be2"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "f1e2"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/3P4/3P2b1/8/PPP1BPPP/RNBQK1NR b KQkq -",
+      "plies": 7
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Anderssen Counterattack",
+      "variation": "Anderssen Counterattack",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "e7e5"
+      ],
+      "epd": "rnb1kbnr/ppp2ppp/8/q3p3/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Kiel Variation",
+      "variation": "Kiel Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Nxd5",
+        "c4",
+        "Nb4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "f6d5",
+        "c2c4",
+        "d5b4"
+      ],
+      "epd": "rnbqkb1r/ppp1pppp/8/8/1nPP4/8/PP3PPP/RNBQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Kádas Gambit",
+      "variation": "Kádas Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "c6",
+        "dxc6",
+        "e5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c7c6",
+        "d5c6",
+        "e7e5"
+      ],
+      "epd": "rnbqkb1r/pp3ppp/2P2n2/4p3/3P4/8/PPP2PPP/RNBQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Main Line, Mieses Variation",
+      "variation": "Main Line, Mieses Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "g8f6"
+      ],
+      "epd": "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Modern Variation, Gipslis Variation",
+      "variation": "Modern Variation, Gipslis Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Nxd5",
+        "Nf3",
+        "Bg4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "f6d5",
+        "g1f3",
+        "c8g4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/8/3n4/3P2b1/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Modern Variation, Wing Gambit",
+      "variation": "Modern Variation, Wing Gambit",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "g6",
+        "c4",
+        "b5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "g7g6",
+        "c2c4",
+        "b7b5"
+      ],
+      "epd": "rnbqkb1r/p1p1pp1p/5np1/1p1P4/2PP4/8/PP3PPP/RNBQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Elbow Variation",
+      "variation": "Portuguese Gambit, Elbow Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "Bb5+",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "f1b5",
+        "c7c6"
+      ],
+      "epd": "rn1qkb1r/pp2pppp/2p2n2/1B1P4/3P2b1/8/PPP2PPP/RNBQK1NR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Richter Variation",
+      "variation": "Richter Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Nxd5",
+        "Nf3",
+        "g6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "f6d5",
+        "g1f3",
+        "g7g6"
+      ],
+      "epd": "rnbqkb1r/ppp1pp1p/6p1/3n4/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Schiller-Pytel Variation",
+      "variation": "Schiller-Pytel Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qd6",
+        "d4",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5d6",
+        "d2d4",
+        "c7c6"
+      ],
+      "epd": "rnb1kbnr/pp2pppp/2pq4/8/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Anderssen Counterattack, Goteborg System",
+      "variation": "Anderssen Counterattack, Goteborg System",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "e5",
+        "Nf3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "e7e5",
+        "g1f3"
+      ],
+      "epd": "rnb1kbnr/ppp2ppp/8/q3p3/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Banker Variation",
+      "variation": "Portuguese Gambit, Banker Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "f3",
+        "Bf5",
+        "c4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "f2f3",
+        "g4f5",
+        "c2c4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/3P1b2/2PP4/5P2/PP4PP/RNBQKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Correspondence Refutation",
+      "variation": "Portuguese Gambit, Correspondence Refutation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "f3",
+        "Bf5",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "f2f3",
+        "g4f5",
+        "g2g4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/3P1b2/3P2P1/5P2/PPP4P/RNBQKBNR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Lusophobe Variation",
+      "variation": "Portuguese Gambit, Lusophobe Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "Bb5+",
+        "Nbd7",
+        "Be2"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "f1b5",
+        "b8d7",
+        "b5e2"
+      ],
+      "epd": "r2qkb1r/pppnpppp/5n2/3P4/3P2b1/8/PPP1BPPP/RNBQK1NR b KQkq -",
+      "plies": 9
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Anderssen Counterattack, Collijn Variation",
+      "variation": "Anderssen Counterattack, Collijn Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "e5",
+        "Nf3",
+        "Bg4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "e7e5",
+        "g1f3",
+        "c8g4"
+      ],
+      "epd": "rn2kbnr/ppp2ppp/8/q3p3/3P2b1/2N2N2/PPP2PPP/R1BQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Bronstein Variation",
+      "variation": "Bronstein Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qd6",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "a6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5d6",
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "a7a6"
+      ],
+      "epd": "rnb1kb1r/1pp1pppp/p2q1n2/8/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Classical Variation",
+      "variation": "Classical Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "Bf5"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c8f5"
+      ],
+      "epd": "rn2kb1r/ppp1pppp/5n2/q4b2/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Valencian Variation, Ilundain Variation",
+      "variation": "Valencian Variation, Ilundain Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qd8",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "c6"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5d8",
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c7c6"
+      ],
+      "epd": "rnbqkb1r/pp2pppp/2p2n2/8/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Valencian Variation, Main Line",
+      "variation": "Valencian Variation, Main Line",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qd8",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "Bg4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5d8",
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c8g4"
+      ],
+      "epd": "rn1qkb1r/ppp1pppp/5n2/8/3P2b1/2N2N2/PPP2PPP/R1BQKB1R w KQkq -",
+      "plies": 10
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Lasker Variation",
+      "variation": "Lasker Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "Bg4",
+        "h3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c8g4",
+        "h2h3"
+      ],
+      "epd": "rn2kb1r/ppp1pppp/5n2/q7/3P2b1/2N2N1P/PPP2PP1/R1BQKB1R b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Jadoul Variation",
+      "variation": "Portuguese Gambit, Jadoul Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "f3",
+        "Bf5",
+        "Bb5+",
+        "Nbd7",
+        "c4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "f2f3",
+        "g4f5",
+        "f1b5",
+        "b8d7",
+        "c2c4"
+      ],
+      "epd": "r2qkb1r/pppnpppp/5n2/1B1P1b2/2PP4/5P2/PP4PP/RNBQK1NR b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Portuguese Gambit, Melbourne Shuffle Variation",
+      "variation": "Portuguese Gambit, Melbourne Shuffle Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Nf6",
+        "d4",
+        "Bg4",
+        "f3",
+        "Bf5",
+        "Bb5+",
+        "Nbd7",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "g8f6",
+        "d2d4",
+        "c8g4",
+        "f2f3",
+        "g4f5",
+        "f1b5",
+        "b8d7",
+        "b1c3"
+      ],
+      "epd": "r2qkb1r/pppnpppp/5n2/1B1P1b2/3P4/2N2P2/PPP3PP/R1BQK1NR b KQkq -",
+      "plies": 11
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Anderssen Counterattack, Orthodox Attack",
+      "variation": "Anderssen Counterattack, Orthodox Attack",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "Bb4",
+        "Bd2"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "e7e5",
+        "d4e5",
+        "b8c6",
+        "g1f3",
+        "f8b4",
+        "c1d2"
+      ],
+      "epd": "r1b1k1nr/ppp2ppp/2n5/q3P3/1b6/2N2N2/PPPB1PPP/R2QKB1R b KQkq -",
+      "plies": 13
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Grünfeld Variation",
+      "variation": "Grünfeld Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5",
+        "d4",
+        "Nf6",
+        "Nf3",
+        "Bf5",
+        "Ne5",
+        "c6",
+        "g4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "c8f5",
+        "f3e5",
+        "c7c6",
+        "g2g4"
+      ],
+      "epd": "rn2kb1r/pp2pppp/2p2n2/q3Nb2/3P2P1/2N5/PPP2P1P/R1BQKB1R b KQkq -",
+      "plies": 13
+    },
+    {
+      "eco": "B01",
+      "name": "Scandinavian Defense: Schiller-Pytel Variation, Modern Variation",
+      "variation": "Schiller-Pytel Variation, Modern Variation",
+      "san": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qd6",
+        "d4",
+        "Nf6",
+        "Bc4",
+        "c6",
+        "Nge2",
+        "Bf5",
+        "Bf4",
+        "Qb4"
+      ],
+      "uci": [
+        "e2e4",
+        "d7d5",
+        "e4d5",
+        "d8d5",
+        "b1c3",
+        "d5d6",
+        "d2d4",
+        "g8f6",
+        "f1c4",
+        "c7c6",
+        "g1e2",
+        "c8f5",
+        "c1f4",
+        "d6b4"
+      ],
+      "epd": "rn2kb1r/pp2pppp/2p2n2/5b2/1qBP1B2/2N5/PPP1NPPP/R2QK2R w KQkq -",
+      "plies": 14
+    }
+  ]
+}

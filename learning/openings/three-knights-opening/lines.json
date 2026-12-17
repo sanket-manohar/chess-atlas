@@ -1,0 +1,152 @@
+{
+  "family": "Three Knights Opening",
+  "source": "lichess-org/chess-openings (CC0)",
+  "lines": [
+    {
+      "eco": "C46",
+      "name": "Three Knights Opening",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "b1c3"
+      ],
+      "epd": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq -",
+      "plies": 5
+    },
+    {
+      "eco": "C46",
+      "name": "Three Knights Opening",
+      "variation": "Main line",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "Bb4"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "b1c3",
+        "f8b4"
+      ],
+      "epd": "r1bqk1nr/pppp1ppp/2n5/4p3/1b2P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C46",
+      "name": "Three Knights Opening: Steinitz Defense",
+      "variation": "Steinitz Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "g6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "b1c3",
+        "g7g6"
+      ],
+      "epd": "r1bqkbnr/pppp1p1p/2n3p1/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C46",
+      "name": "Three Knights Opening: Winawer Defense",
+      "variation": "Winawer Defense",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "f5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "b1c3",
+        "f7f5"
+      ],
+      "epd": "r1bqkbnr/pppp2pp/2n5/4pp2/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq -",
+      "plies": 6
+    },
+    {
+      "eco": "C46",
+      "name": "Three Knights Opening: Schlechter Variation",
+      "variation": "Schlechter Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "Bb4",
+        "Nd5",
+        "Nf6"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "b1c3",
+        "f8b4",
+        "c3d5",
+        "g8f6"
+      ],
+      "epd": "r1bqk2r/pppp1ppp/2n2n2/3Np3/1b2P3/5N2/PPPP1PPP/R1BQKB1R w KQkq -",
+      "plies": 8
+    },
+    {
+      "eco": "C46",
+      "name": "Three Knights Opening: Steinitz-Rosenthal Variation",
+      "variation": "Steinitz-Rosenthal Variation",
+      "san": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "g6",
+        "d4",
+        "exd4",
+        "Nd5"
+      ],
+      "uci": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "b1c3",
+        "g7g6",
+        "d2d4",
+        "e5d4",
+        "c3d5"
+      ],
+      "epd": "r1bqkbnr/pppp1p1p/2n3p1/3N4/3pP3/5N2/PPP2PPP/R1BQKB1R b KQkq -",
+      "plies": 9
+    }
+  ]
+}
