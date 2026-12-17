@@ -17,6 +17,9 @@ on:
         default: false
   schedule:
     - cron: "17 2 * * 1"   # every Monday 02:17 UTC: refresh ratings and add new games
+  push:
+    branches: [main]
+    paths: ["pipeline/**", ".github/workflows/ingest.yml"]
 
 permissions:
   contents: write
@@ -31,6 +34,8 @@ jobs:
   ingest:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    env:
+      HAS_KEY: ${{ secrets.CHESS_ATLAS_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -53,14 +58,20 @@ jobs:
         run: python pipeline/fetch_photos.py
 
       - name: Games (Lichess broadcast database, CC0) - encrypted
+        if: env.HAS_KEY == 'true'
         env:
           CHESS_ATLAS_KEY: ${{ secrets.CHESS_ATLAS_KEY }}
         run: python pipeline/fetch_games.py --months "${{ inputs.months || '3' }}"
 
       - name: Opening games for the learning library
+        if: env.HAS_KEY == 'true'
         env:
           CHESS_ATLAS_KEY: ${{ secrets.CHESS_ATLAS_KEY }}
         run: python pipeline/build_learning_games.py
+
+      - name: No key yet
+        if: env.HAS_KEY != 'true'
+        run: echo "::warning::Add the CHESS_ATLAS_KEY secret (Settings > Secrets and variables > Actions) to collect and encrypt games."
 
       - name: Puzzles (Lichess puzzle database, CC0)
         if: ${{ inputs.puzzles || hashFiles('learning/puzzles/puzzles.json') == '' }}
@@ -70,7 +81,7 @@ jobs:
         run: |
           git config user.name "chess-atlas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A database learning pipeline/state.json
+          git add -A database learning
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -q -m "Update database $(date -u +%Y-%m-%d)"
           git push

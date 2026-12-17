@@ -80,6 +80,13 @@ The deployment workflow decrypts the games while building the website, so the pu
 
 Each run adds the newest unprocessed months first, so the archive fills back toward 2020 week by week.
 
+## First-time setup (repository owner)
+
+1. **Settings → General → Danger Zone → Change visibility → Public.**
+2. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
+3. **Settings → Secrets and variables → Actions → New repository secret**: name `CHESS_ATLAS_KEY`, value: any long secret phrase (or 32 random bytes in base64). Keep a private copy: games encrypted with it can only be read with the same value.
+4. **Actions → Update database → Run workflow.** The first run collects players, photos, puzzles and 6 months of games, then publishes the site.
+
 ## Run it yourself
 
 ```bash

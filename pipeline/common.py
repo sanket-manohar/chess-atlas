@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATABASE = ROOT / "database"
 PLAYERS = DATABASE / "players"
 LEARNING = ROOT / "learning"
-STATE_FILE = ROOT / "pipeline" / "state.json"
+STATE_FILE = ROOT / "database" / "state.json"
 
 USER_AGENT = "ChessAtlas/1.0 (https://github.com/sanket-manohar/chess-atlas)"
 
@@ -37,10 +37,14 @@ def load_key() -> bytes:
     raw = os.environ.get("CHESS_ATLAS_KEY", "").strip()
     if not raw:
         sys.exit("CHESS_ATLAS_KEY is not set. Add it under Settings > Secrets and variables > Actions.")
-    key = base64.b64decode(raw)
-    if len(key) != 32:
-        sys.exit("CHESS_ATLAS_KEY must be 32 random bytes, base64 encoded.")
-    return key
+    try:
+        key = base64.b64decode(raw, validate=True)
+        if len(key) == 32:
+            return key
+    except ValueError:
+        pass
+    # Any other value is treated as a passphrase and stretched into a 256-bit key.
+    return hashlib.pbkdf2_hmac("sha256", raw.encode("utf-8"), b"chess-atlas-v1", 200_000)
 
 
 def encrypt_bytes(key: bytes, data: bytes) -> bytes:

@@ -34,10 +34,14 @@ jobs:
       - name: Build site
         env:
           CHESS_ATLAS_KEY: ${{ secrets.CHESS_ATLAS_KEY }}
-        run: python pipeline/build_site.py --out _site
+        run: |
+          if [ -z "$CHESS_ATLAS_KEY" ]; then
+            echo "::warning::CHESS_ATLAS_KEY secret is missing: publishing the site without games."
+            python pipeline/build_site.py --out _site --allow-no-key
+          else
+            python pipeline/build_site.py --out _site
+          fi
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
