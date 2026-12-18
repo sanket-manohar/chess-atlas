@@ -1,0 +1,31 @@
+{
+  "fide_id": "4100972",
+  "name": "Vyacheslav Ikonnikov",
+  "fide_name": "Ikonnikov, Vyacheslav",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2477,
+  "rank": 658,
+  "birth_year": 1966,
+  "fide_profile_url": "https://ratings.fide.com/profile/4100972",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q2867758",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Vyacheslav_Ikonnikov_2012.jpg/500px-Vyacheslav_Ikonnikov_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vyacheslav_Ikonnikov_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "De Pion",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

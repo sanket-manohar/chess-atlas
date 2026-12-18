@@ -1,0 +1,32 @@
+{
+  "fide_id": "4119150",
+  "name": "Mikhail Kobalia",
+  "fide_name": "Kobalia, Mikhail",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2534,
+  "rank": 339,
+  "birth_year": 1978,
+  "fide_profile_url": "https://ratings.fide.com/profile/4119150",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.06.14)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.06.14)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1321833",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mikhail_Kobalia",
+  "country": "Russia",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mikhail_Kobalia_Satka_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mikhail_Kobalia_Satka_2018.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Etery Kublashvili",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

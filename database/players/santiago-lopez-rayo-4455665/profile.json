@@ -1,0 +1,31 @@
+{
+  "fide_id": "4455665",
+  "name": "Santiago Lopez Rayo",
+  "fide_name": "Lopez Rayo, Santiago",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2445,
+  "rank": 899,
+  "birth_year": 2009,
+  "fide_profile_url": "https://ratings.fide.com/profile/4455665",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q108354203",
+  "country": "Colombia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Santiago_L%C3%B3pez_Rayo_%28born_2009%29_in_the_video_%27Santiago_L%C3%B3pez_Rayo%2C_joven_figura_del_ajedrez_colombiano%27.png/500px-Santiago_L%C3%B3pez_Rayo_%28born_2009%29_in_the_video_%27Santiago_L%C3%B3pez_Rayo%2C_joven_figura_del_ajedrez_colombiano%27.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Santiago_L%C3%B3pez_Rayo_(born_2009)_in_the_video_%27Santiago_L%C3%B3pez_Rayo,_joven_figura_del_ajedrez_colombiano%27.png",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Radio Voz Stereo",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

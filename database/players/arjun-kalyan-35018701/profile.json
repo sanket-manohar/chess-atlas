@@ -1,0 +1,32 @@
+{
+  "fide_id": "35018701",
+  "name": "Arjun Kalyan",
+  "fide_name": "Arjun Kalyan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2451,
+  "rank": 849,
+  "birth_year": 2002,
+  "fide_profile_url": "https://ratings.fide.com/profile/35018701",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.07.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.07.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q57416087",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Arjun_Kalyan",
+  "country": "India",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Arjun_Kalyan_2019_Karlsruhe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Arjun_Kalyan_2019_Karlsruhe.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

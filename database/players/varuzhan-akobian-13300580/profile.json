@@ -1,0 +1,32 @@
+{
+  "fide_id": "13300580",
+  "name": "Varuzhan Akobian",
+  "fide_name": "Akobian, Varuzhan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2531,
+  "rank": 356,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/13300580",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2025.12.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2025.12.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q585320",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Varuzhan_Akobian",
+  "country": "United States",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Varuzhan_Akobian.jpg/500px-Varuzhan_Akobian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Varuzhan_Akobian.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Luciana Morales from Texas, United States",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

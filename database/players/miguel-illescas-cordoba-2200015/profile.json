@@ -1,0 +1,32 @@
+{
+  "fide_id": "2200015",
+  "name": "Miguel Illescas Cordoba",
+  "fide_name": "Illescas Cordoba, Miguel",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2587,
+  "rank": 171,
+  "birth_year": 1965,
+  "fide_profile_url": "https://ratings.fide.com/profile/2200015",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.23)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.23)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q212554",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Miguel_Illescas",
+  "country": "Spain",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Miguel_Illescas_C%C3%B3rdoba_2013.jpg/500px-Miguel_Illescas_C%C3%B3rdoba_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Miguel_Illescas_C%C3%B3rdoba_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

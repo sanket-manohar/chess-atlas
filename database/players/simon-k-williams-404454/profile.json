@@ -1,0 +1,32 @@
+{
+  "fide_id": "404454",
+  "name": "Simon K Williams",
+  "fide_name": "Williams, Simon K",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2449,
+  "rank": 860,
+  "birth_year": 1979,
+  "fide_profile_url": "https://ratings.fide.com/profile/404454",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.11)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.11)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4470100",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Simon_Williams_(chess_player)",
+  "country": "England",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Simon_Williams_%28born_1979%29_-31063444013.jpg/500px-Simon_Williams_%28born_1979%29_-31063444013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Simon_Williams_(born_1979)_-31063444013.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Flickr user Wolfgang Jekel",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

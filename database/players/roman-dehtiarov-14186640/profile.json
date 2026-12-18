@@ -1,0 +1,32 @@
+{
+  "fide_id": "14186640",
+  "name": "Roman Dehtiarov",
+  "fide_name": "Dehtiarov, Roman",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2502,
+  "rank": 497,
+  "birth_year": 2008,
+  "fide_profile_url": "https://ratings.fide.com/profile/14186640",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q118149716",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Roman_Dehtiarov",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD_%D0%94%D0%B5%D0%B3%D1%82%D1%8F%D1%80%D1%8C%D0%BE%D0%B2%2C_%D0%A7%D0%A3_2025%2C_7_%D1%82%D1%83%D1%80.jpg/500px-%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD_%D0%94%D0%B5%D0%B3%D1%82%D1%8F%D1%80%D1%8C%D0%BE%D0%B2%2C_%D0%A7%D0%A3_2025%2C_7_%D1%82%D1%83%D1%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD_%D0%94%D0%B5%D0%B3%D1%82%D1%8F%D1%80%D1%8C%D0%BE%D0%B2,_%D0%A7%D0%A3_2025,_7_%D1%82%D1%83%D1%80.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Петрокрс",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

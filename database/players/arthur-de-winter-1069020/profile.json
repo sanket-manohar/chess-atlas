@@ -1,0 +1,31 @@
+{
+  "fide_id": "1069020",
+  "name": "Arthur De Winter",
+  "fide_name": "De Winter, Arthur",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2450,
+  "rank": 855,
+  "birth_year": 2008,
+  "fide_profile_url": "https://ratings.fide.com/profile/1069020",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q114345389",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/ArthurdeWinter2019.jpg/500px-ArthurdeWinter2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ArthurdeWinter2019.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

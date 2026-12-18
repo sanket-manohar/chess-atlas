@@ -1,0 +1,32 @@
+{
+  "fide_id": "10601457",
+  "name": "Bassem Amin",
+  "fide_name": "Amin, Bassem",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2606,
+  "rank": 139,
+  "birth_year": 1988,
+  "fide_profile_url": "https://ratings.fide.com/profile/10601457",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q93674",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bassem_Amin",
+  "country": "Egypt",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/TataSteelChess2018-24.jpg/500px-TataSteelChess2018-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TataSteelChess2018-24.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vysotsky",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "20000197",
+  "name": "Faustino Oro",
+  "fide_name": "Oro, Faustino",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2554,
+  "rank": 251,
+  "birth_year": 2013,
+  "fide_profile_url": "https://ratings.fide.com/profile/20000197",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q114346497",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Faustino_Oro",
+  "country": "Argentina",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/FaustinoOroTata2025_%28cropped%29.jpg/500px-FaustinoOroTata2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:FaustinoOroTata2025_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters from Roosendaal, The Netherlands",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

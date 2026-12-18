@@ -1,0 +1,32 @@
+{
+  "fide_id": "2103877",
+  "name": "Yago De Moura Santiago",
+  "fide_name": "Santiago, Yago De Moura",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2493,
+  "rank": 559,
+  "birth_year": 1992,
+  "fide_profile_url": "https://ratings.fide.com/profile/2103877",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.08.10)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.08.10)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q10394489",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yago_De_Moura_Santiago",
+  "country": "Brazil",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/MI_Yago_Santiago_MMA2012_003.jpg/500px-MI_Yago_Santiago_MMA2012_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MI_Yago_Santiago_MMA2012_003.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Roberto Cruz",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

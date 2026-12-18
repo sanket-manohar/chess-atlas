@@ -1,0 +1,32 @@
+{
+  "fide_id": "1107038",
+  "name": "Bartosz Socko",
+  "fide_name": "Socko, Bartosz",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2557,
+  "rank": 240,
+  "birth_year": 1978,
+  "fide_profile_url": "https://ratings.fide.com/profile/1107038",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q809574",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bartosz_So%C4%87ko",
+  "country": "Poland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2021-Bartosz-Socko.JPG/500px-2021-Bartosz-Socko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2021-Bartosz-Socko.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "14103320",
+  "name": "Ruslan Ponomariov",
+  "fide_name": "Ponomariov, Ruslan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2632,
+  "rank": 91,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/14103320",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q207723",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ruslan_Ponomariov",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ponomariov_2010_Dortmund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ponomariov_2010_Dortmund.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

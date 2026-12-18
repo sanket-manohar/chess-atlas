@@ -1,0 +1,32 @@
+{
+  "fide_id": "4101375",
+  "name": "Sergey Ivanov",
+  "fide_name": "Ivanov, Sergey",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2438,
+  "rank": 966,
+  "birth_year": 1961,
+  "fide_profile_url": "https://ratings.fide.com/profile/4101375",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.01.16)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.01.16)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q2272920",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergey_Ivanov_(chess_player)",
+  "country": "Soviet Union",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sergey_Ivanov_Rilton_Cup_2009.jpg/500px-Sergey_Ivanov_Rilton_Cup_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sergey_Ivanov_Rilton_Cup_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Paweł Grochowalski",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

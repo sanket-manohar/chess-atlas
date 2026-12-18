@@ -1,0 +1,32 @@
+{
+  "fide_id": "1108760",
+  "name": "Lukasz Cyborowski",
+  "fide_name": "Cyborowski, Lukasz",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2439,
+  "rank": 950,
+  "birth_year": 1980,
+  "fide_profile_url": "https://ratings.fide.com/profile/1108760",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q345543",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/%C5%81ukasz_Cyborowski",
+  "country": "Poland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%C5%81ukasz_Cyborowski_in_2021.jpg/500px-%C5%81ukasz_Cyborowski_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Cyborowski_in_2021.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

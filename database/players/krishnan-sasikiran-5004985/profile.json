@@ -1,0 +1,32 @@
+{
+  "fide_id": "5004985",
+  "name": "Krishnan Sasikiran",
+  "fide_name": "Sasikiran, Krishnan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2515,
+  "rank": 421,
+  "birth_year": 1981,
+  "fide_profile_url": "https://ratings.fide.com/profile/5004985",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q371180",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Krishnan_Sasikiran",
+  "country": "India",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/KrishnanSasikiran12.jpg/500px-KrishnanSasikiran12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KrishnanSasikiran12.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "1019554",
+  "name": "Arthur Pijpers",
+  "fide_name": "Pijpers, Arthur",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2466,
+  "rank": 740,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/1019554",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27529916",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Pijpers",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Arthur_Pijpers_Amsterdam_Chess_Open_2023.jpg/500px-Arthur_Pijpers_Amsterdam_Chess_Open_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Arthur_Pijpers_Amsterdam_Chess_Open_2023.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Martin Blom, Amsterdam Chess Open",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "13601520",
+  "name": "Baadur Jobava",
+  "fide_name": "Jobava, Baadur",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2576,
+  "rank": 190,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/13601520",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.25)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.25)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q709256",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Baadur_Jobava",
+  "country": "Georgia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jobava_Baadur_%2830304194976%29.jpg/500px-Jobava_Baadur_%2830304194976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jobava_Baadur_(30304194976).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

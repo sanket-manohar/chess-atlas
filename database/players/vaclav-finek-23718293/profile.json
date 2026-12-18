@@ -1,0 +1,32 @@
+{
+  "fide_id": "23718293",
+  "name": "Vaclav Finek",
+  "fide_name": "Finek, Vaclav",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2609,
+  "rank": 131,
+  "birth_year": 2010,
+  "fide_profile_url": "https://ratings.fide.com/profile/23718293",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q108321184",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/V%C3%A1clav_Fin%C4%9Bk",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/VaclavFinek24a.jpg/500px-VaclavFinek24a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:VaclavFinek24a.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

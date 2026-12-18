@@ -1,0 +1,32 @@
+{
+  "fide_id": "8601445",
+  "name": "Xiangzhi Bu",
+  "fide_name": "Bu, Xiangzhi",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2651,
+  "rank": 66,
+  "birth_year": 1985,
+  "fide_profile_url": "https://ratings.fide.com/profile/8601445",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q470788",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bu_Xiangzhi",
+  "country": "People's Republic of China",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bu_Xiangzhi_Mtel_Masters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bu_Xiangzhi_Mtel_Masters.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Frank Bettany",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

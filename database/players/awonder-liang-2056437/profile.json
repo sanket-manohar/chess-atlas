@@ -1,0 +1,32 @@
+{
+  "fide_id": "2056437",
+  "name": "Awonder Liang",
+  "fide_name": "Liang, Awonder",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2685,
+  "rank": 40,
+  "birth_year": 2003,
+  "fide_profile_url": "https://ratings.fide.com/profile/2056437",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4830120",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Awonder_Liang",
+  "country": "United States",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Awonder_Liang.jpg/500px-Awonder_Liang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Awonder_Liang.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Chessherocanada",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

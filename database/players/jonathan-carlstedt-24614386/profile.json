@@ -1,0 +1,31 @@
+{
+  "fide_id": "24614386",
+  "name": "Jonathan Carlstedt",
+  "fide_name": "Carlstedt, Jonathan",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2437,
+  "rank": 980,
+  "birth_year": 1990,
+  "fide_profile_url": "https://ratings.fide.com/profile/24614386",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27524054",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/JonathanCarlstedt13.jpg/500px-JonathanCarlstedt13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JonathanCarlstedt13.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "2107139",
+  "name": "Alexandr Fier",
+  "fide_name": "Fier, Alexandr",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2537,
+  "rank": 320,
+  "birth_year": 1988,
+  "fide_profile_url": "https://ratings.fide.com/profile/2107139",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1308965",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexandr_Fier",
+  "country": "Brazil",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Alexandr_Fier_4363.jpg/500px-Alexandr_Fier_4363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexandr_Fier_4363.jpg",
+    "license": "CC BY-SA 3.0 at",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "artist": "Ailura",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

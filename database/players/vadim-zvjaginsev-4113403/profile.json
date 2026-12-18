@@ -1,0 +1,32 @@
+{
+  "fide_id": "4113403",
+  "name": "Vadim Zvjaginsev",
+  "fide_name": "Zvjaginsev, Vadim",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2522,
+  "rank": 393,
+  "birth_year": 1976,
+  "fide_profile_url": "https://ratings.fide.com/profile/4113403",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q910231",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vadim_Zvjaginsev",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/VSvjaginzev10.jpg/500px-VSvjaginzev10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:VSvjaginzev10.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "1039792",
+  "name": "Lucas Van Foreest",
+  "fide_name": "Van Foreest, Lucas",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2558,
+  "rank": 236,
+  "birth_year": 2001,
+  "fide_profile_url": "https://ratings.fide.com/profile/1039792",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27533728",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lucas_van_Foreest",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2022-Lucas-Van-Foreest.JPG/500px-2022-Lucas-Van-Foreest.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2022-Lucas-Van-Foreest.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

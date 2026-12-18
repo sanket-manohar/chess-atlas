@@ -1,0 +1,32 @@
+{
+  "fide_id": "301264",
+  "name": "Vlastimil Babula",
+  "fide_name": "Babula, Vlastimil",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2487,
+  "rank": 588,
+  "birth_year": 1973,
+  "fide_profile_url": "https://ratings.fide.com/profile/301264",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1382022",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vlastimil_Babula",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Vlastimil_Babula_2011.JPG/500px-Vlastimil_Babula_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vlastimil_Babula_2011.JPG",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Wind87",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

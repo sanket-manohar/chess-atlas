@@ -1,0 +1,32 @@
+{
+  "fide_id": "13306677",
+  "name": "Aram Hakobyan",
+  "fide_name": "Hakobyan, Aram",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2644,
+  "rank": 74,
+  "birth_year": 2001,
+  "fide_profile_url": "https://ratings.fide.com/profile/13306677",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27525651",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aram_Hakobyan_(chess_player)",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/20260215_3rd_Al-Beruniy_Tashkent_2026_Hakobyan_Aram.jpg/500px-20260215_3rd_Al-Beruniy_Tashkent_2026_Hakobyan_Aram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:20260215_3rd_Al-Beruniy_Tashkent_2026_Hakobyan_Aram.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TheBoburshokh",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

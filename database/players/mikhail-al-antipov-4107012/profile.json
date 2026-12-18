@@ -1,0 +1,32 @@
+{
+  "fide_id": "4107012",
+  "name": "Mikhail Al. Antipov",
+  "fide_name": "Antipov, Mikhail Al.",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2626,
+  "rank": 101,
+  "birth_year": 1997,
+  "fide_profile_url": "https://ratings.fide.com/profile/4107012",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.07.10)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.07.10)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q16272457",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mikhail_Antipov",
+  "country": "FIDE",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mikhail_Antipov_2012.jpg/500px-Mikhail_Antipov_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mikhail_Antipov_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

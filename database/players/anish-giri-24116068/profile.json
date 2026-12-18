@@ -1,0 +1,32 @@
+{
+  "fide_id": "24116068",
+  "name": "Anish Giri",
+  "fide_name": "Giri, Anish",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2747,
+  "rank": 12,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/24116068",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q548946",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anish_Giri",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Anish_Giri_in_2025.jpg/500px-Anish_Giri_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Anish_Giri_in_2025.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

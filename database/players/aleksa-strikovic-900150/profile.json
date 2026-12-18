@@ -1,0 +1,32 @@
+{
+  "fide_id": "900150",
+  "name": "Aleksa Strikovic",
+  "fide_name": "Strikovic, Aleksa",
+  "federation": null,
+  "title": "-",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2469,
+  "rank": 718,
+  "birth_year": 1961,
+  "fide_profile_url": "https://ratings.fide.com/profile/900150",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest ????.??.??)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest ????.??.??)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4444009",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aleksa_Strikovi%C4%87",
+  "country": "Serbia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Aleksa_Strikovic.jpg/500px-Aleksa_Strikovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aleksa_Strikovic.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "13300857",
+  "name": "Manuel Petrosyan",
+  "fide_name": "Petrosyan, Manuel",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2569,
+  "rank": 210,
+  "birth_year": 1998,
+  "fide_profile_url": "https://ratings.fide.com/profile/13300857",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27529864",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Manuel_Petrosyan",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/ManuelPetrosyan23.jpg/500px-ManuelPetrosyan23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ManuelPetrosyan23.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

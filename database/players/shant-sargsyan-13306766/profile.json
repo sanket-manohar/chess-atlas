@@ -1,0 +1,32 @@
+{
+  "fide_id": "13306766",
+  "name": "Shant Sargsyan",
+  "fide_name": "Sargsyan, Shant",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2648,
+  "rank": 69,
+  "birth_year": 2002,
+  "fide_profile_url": "https://ratings.fide.com/profile/13306766",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27531213",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Shant_Sargsyan",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/ShantSargsyan23.jpg/500px-ShantSargsyan23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ShantSargsyan23.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

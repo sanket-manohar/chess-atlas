@@ -1,0 +1,32 @@
+{
+  "fide_id": "13306553",
+  "name": "Haik M. Martirosyan",
+  "fide_name": "Martirosyan, Haik M.",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2669,
+  "rank": 48,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/13306553",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27527783",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Haik_Martirosyan",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/HaikMartirosyan23.jpg/500px-HaikMartirosyan23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HaikMartirosyan23.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

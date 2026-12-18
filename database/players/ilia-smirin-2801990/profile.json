@@ -1,0 +1,32 @@
+{
+  "fide_id": "2801990",
+  "name": "Ilia Smirin",
+  "fide_name": "Smirin, Ilia",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2566,
+  "rank": 214,
+  "birth_year": 1968,
+  "fide_profile_url": "https://ratings.fide.com/profile/2801990",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q535460",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ilya_Smirin",
+  "country": "Israel",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Smirin_Ilia.jpg/500px-Smirin_Ilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Smirin_Ilia.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "karpidis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

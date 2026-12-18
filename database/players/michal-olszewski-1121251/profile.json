@@ -1,0 +1,32 @@
+{
+  "fide_id": "1121251",
+  "name": "Michal Olszewski",
+  "fide_name": "Olszewski, Michal",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2509,
+  "rank": 459,
+  "birth_year": 1989,
+  "fide_profile_url": "https://ratings.fide.com/profile/1121251",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.05)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.05)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4334486",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Micha%C5%82_Olszewski_(chess_player)",
+  "country": "Poland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2021-Michal-Olszewski.JPG/500px-2021-Michal-Olszewski.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2021-Michal-Olszewski.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

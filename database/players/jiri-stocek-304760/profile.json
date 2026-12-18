@@ -1,0 +1,32 @@
+{
+  "fide_id": "304760",
+  "name": "Jiri Stocek",
+  "fide_name": "Stocek, Jiri",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2465,
+  "rank": 747,
+  "birth_year": 1977,
+  "fide_profile_url": "https://ratings.fide.com/profile/304760",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q743690",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_%C5%A0to%C4%8Dek",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jiri_Stocek_2011.jpg/500px-Jiri_Stocek_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jiri_Stocek_2011.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

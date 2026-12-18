@@ -1,0 +1,32 @@
+{
+  "fide_id": "13601784",
+  "name": "Konstantine Shanava",
+  "fide_name": "Shanava, Konstantine",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2442,
+  "rank": 934,
+  "birth_year": 1985,
+  "fide_profile_url": "https://ratings.fide.com/profile/13601784",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.02.05)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.02.05)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1625928",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Konstantine_Shanava",
+  "country": "Georgia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Shanava%2CKonstantine_2012_Deizisau.jpg/500px-Shanava%2CKonstantine_2012_Deizisau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shanava,Konstantine_2012_Deizisau.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

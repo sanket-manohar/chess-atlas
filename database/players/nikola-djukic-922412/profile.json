@@ -1,0 +1,32 @@
+{
+  "fide_id": "922412",
+  "name": "Nikola Djukic",
+  "fide_name": "Djukic, Nikola",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2463,
+  "rank": 764,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/922412",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q2927210",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nikola_Djuki%C4%87",
+  "country": "Montenegro",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Djukic_nikola_20081120_olympiade_dresden.jpg/500px-Djukic_nikola_20081120_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Djukic_nikola_20081120_olympiade_dresden.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Frank Hoppe",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

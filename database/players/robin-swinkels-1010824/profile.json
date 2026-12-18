@@ -1,0 +1,32 @@
+{
+  "fide_id": "1010824",
+  "name": "Robin Swinkels",
+  "fide_name": "Swinkels, Robin",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2473,
+  "rank": 686,
+  "birth_year": 1989,
+  "fide_profile_url": "https://ratings.fide.com/profile/1010824",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q63343",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Robin_Swinkels",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/RobinSwinkels11.jpg/500px-RobinSwinkels11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RobinSwinkels11.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

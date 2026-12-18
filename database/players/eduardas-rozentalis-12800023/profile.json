@@ -1,0 +1,32 @@
+{
+  "fide_id": "12800023",
+  "name": "Eduardas Rozentalis",
+  "fide_name": "Rozentalis, Eduardas",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2447,
+  "rank": 886,
+  "birth_year": 1963,
+  "fide_profile_url": "https://ratings.fide.com/profile/12800023",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.08.22)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.08.22)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q964881",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Eduardas_Rozentalis",
+  "country": "Lithuania",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Rozentalis_Eduardas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rozentalis_Eduardas.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Paweł Suwarski, Poland",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "14928752",
+  "name": "Viktor Gazik",
+  "fide_name": "Gazik, Viktor",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2529,
+  "rank": 363,
+  "birth_year": 2001,
+  "fide_profile_url": "https://ratings.fide.com/profile/14928752",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.06.20)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.06.20)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27525231",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Viktor_Ga%C5%BE%C3%ADk",
+  "country": "Slovakia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Gazik%2CViktor_2019_Radenci.jpg/500px-Gazik%2CViktor_2019_Radenci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gazik,Viktor_2019_Radenci.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MBIHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

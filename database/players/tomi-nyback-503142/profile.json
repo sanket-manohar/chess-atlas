@@ -1,0 +1,32 @@
+{
+  "fide_id": "503142",
+  "name": "Tomi Nyback",
+  "fide_name": "Nyback, Tomi",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2593,
+  "rank": 163,
+  "birth_year": 1985,
+  "fide_profile_url": "https://ratings.fide.com/profile/503142",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q771709",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tomi_Nyb%C3%A4ck",
+  "country": "Finland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/TomiNyback12.jpg/500px-TomiNyback12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TomiNyback12.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

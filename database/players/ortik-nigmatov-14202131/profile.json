@@ -1,0 +1,32 @@
+{
+  "fide_id": "14202131",
+  "name": "Ortik Nigmatov",
+  "fide_name": "Nigmatov, Ortik",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2484,
+  "rank": 611,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/14202131",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27528859",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ortik_Nigmatov",
+  "country": "Uzbekistan",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ortik_Nigmatov_chess_player_%28cropped%29.jpg/500px-Ortik_Nigmatov_chess_player_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ortik_Nigmatov_chess_player_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Husniddin Ato",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

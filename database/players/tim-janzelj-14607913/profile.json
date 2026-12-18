@@ -1,0 +1,31 @@
+{
+  "fide_id": "14607913",
+  "name": "Tim Janzelj",
+  "fide_name": "Janzelj, Tim",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2438,
+  "rank": 963,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/14607913",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q108587822",
+  "country": "Slovenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Janzelj%2CTim_2019_Radenci.jpg/500px-Janzelj%2CTim_2019_Radenci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Janzelj,Tim_2019_Radenci.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MBIHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

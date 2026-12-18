@@ -1,0 +1,32 @@
+{
+  "fide_id": "13602250",
+  "name": "Giga Quparadze",
+  "fide_name": "Quparadze, Giga",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2484,
+  "rank": 612,
+  "birth_year": 1987,
+  "fide_profile_url": "https://ratings.fide.com/profile/13602250",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.04.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.04.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27530221",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Giga_Quparadze",
+  "country": "Georgia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/GM_Giga_Quparadze_%D4%B1%D4%B9_01.jpg/500px-GM_Giga_Quparadze_%D4%B1%D4%B9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GM_Giga_Quparadze_%D4%B1%D4%B9_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "23artashes",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

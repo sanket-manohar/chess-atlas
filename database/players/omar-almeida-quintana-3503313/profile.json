@@ -1,0 +1,32 @@
+{
+  "fide_id": "3503313",
+  "name": "Omar Almeida Quintana",
+  "fide_name": "Almeida Quintana, Omar",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2492,
+  "rank": 562,
+  "birth_year": 1981,
+  "fide_profile_url": "https://ratings.fide.com/profile/3503313",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.12)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.12)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q622100",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Omar_Almeida_Quintana",
+  "country": "Cuba",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Omar_Almeida_Quintana_2010.jpg/500px-Omar_Almeida_Quintana_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Omar_Almeida_Quintana_2010.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

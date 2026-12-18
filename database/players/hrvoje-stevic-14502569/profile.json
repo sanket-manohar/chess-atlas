@@ -1,0 +1,32 @@
+{
+  "fide_id": "14502569",
+  "name": "Hrvoje Stevic",
+  "fide_name": "Stevic, Hrvoje",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2509,
+  "rank": 454,
+  "birth_year": 1980,
+  "fide_profile_url": "https://ratings.fide.com/profile/14502569",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q741069",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hrvoje_Stevi%C4%87",
+  "country": "Croatia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hrvoje_Stevi%C4%87_2013%282%29.jpg/500px-Hrvoje_Stevi%C4%87_2013%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hrvoje_Stevi%C4%87_2013(2).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

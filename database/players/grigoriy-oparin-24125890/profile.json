@@ -1,0 +1,32 @@
+{
+  "fide_id": "24125890",
+  "name": "Grigoriy Oparin",
+  "fide_name": "Oparin, Grigoriy",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2638,
+  "rank": 82,
+  "birth_year": 1997,
+  "fide_profile_url": "https://ratings.fide.com/profile/24125890",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q15302250",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Grigoriy_Oparin",
+  "country": "Russia",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Grigoriy_Oparin_Satka_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Grigoriy_Oparin_Satka_2018.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Etery Kublashvili",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

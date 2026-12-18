@@ -1,0 +1,32 @@
+{
+  "fide_id": "4264312",
+  "name": "Stavroula Tsolakidou",
+  "fide_name": "Tsolakidou, Stavroula",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2452,
+  "rank": 839,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/4264312",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q22002929",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Stavroula_Tsolakidou",
+  "country": "Greece",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tsolakidou_Stavroula_%2829199205810%29_%28cropped%29.jpg/500px-Tsolakidou_Stavroula_%2829199205810%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tsolakidou_Stavroula_(29199205810)_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

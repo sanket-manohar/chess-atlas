@@ -1,0 +1,32 @@
+{
+  "fide_id": "1400185",
+  "name": "Henrik Danielsen",
+  "fide_name": "Danielsen, Henrik",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2472,
+  "rank": 697,
+  "birth_year": 1966,
+  "fide_profile_url": "https://ratings.fide.com/profile/1400185",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.12)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.12)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1606252",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Henrik_Danielsen",
+  "country": "Iceland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Henrik_Danielsen.jpg/500px-Henrik_Danielsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Henrik_Danielsen.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

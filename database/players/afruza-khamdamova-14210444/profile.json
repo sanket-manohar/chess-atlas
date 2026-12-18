@@ -1,0 +1,32 @@
+{
+  "fide_id": "14210444",
+  "name": "Afruza Khamdamova",
+  "fide_name": "Khamdamova, Afruza",
+  "federation": null,
+  "title": "WGM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2443,
+  "rank": 920,
+  "birth_year": 2009,
+  "fide_profile_url": "https://ratings.fide.com/profile/14210444",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q108567912",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Afruza_Khamdamova",
+  "country": "Uzbekistan",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Afruza_Hamdamova.jpg/500px-Afruza_Hamdamova.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Afruza_Hamdamova.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MiroJP",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

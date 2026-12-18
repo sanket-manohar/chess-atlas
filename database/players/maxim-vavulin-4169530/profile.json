@@ -1,0 +1,32 @@
+{
+  "fide_id": "4169530",
+  "name": "Maxim Vavulin",
+  "fide_name": "Vavulin, Maxim",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2520,
+  "rank": 399,
+  "birth_year": 1998,
+  "fide_profile_url": "https://ratings.fide.com/profile/4169530",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27533806",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maxim_Vavulin",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Maxim_Vavulin_at_2019_Andorra_open.jpg/500px-Maxim_Vavulin_at_2019_Andorra_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Maxim_Vavulin_at_2019_Andorra_open.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

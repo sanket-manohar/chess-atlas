@@ -1,0 +1,32 @@
+{
+  "fide_id": "1026356",
+  "name": "Hugo Ten Hertog",
+  "fide_name": "Ten Hertog, Hugo",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2497,
+  "rank": 535,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/1026356",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27533076",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_ten_Hertog",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/HugotenHertog2016.jpg/500px-HugotenHertog2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HugotenHertog2016.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "8603693",
+  "name": "Deshun Xiu",
+  "fide_name": "Xiu, Deshun",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2509,
+  "rank": 460,
+  "birth_year": 1989,
+  "fide_profile_url": "https://ratings.fide.com/profile/8603693",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q8044795",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Xiu_Deshun",
+  "country": "People's Republic of China",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Xiu_Deshun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Xiu_Deshun.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Kgolp76",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

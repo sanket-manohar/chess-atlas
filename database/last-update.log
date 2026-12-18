@@ -1,19 +1,29 @@
-Last update: 2026-12-18T01:42Z (run 50201233737)
+Last update: 2026-12-18T01:52Z (run 50203910230)
 149 opening families, 3865 variations
 ## Players (FIDE rating list)
 Downloading FIDE rating list: https://ratings.fide.com/download/standard_rating_list_xml.zip
-Traceback (most recent call last):
-  File "/home/runner/work/chess-atlas/chess-atlas/pipeline/fetch_players.py", line 104, in <module>
-    main()
-  File "/home/runner/work/chess-atlas/chess-atlas/pipeline/fetch_players.py", line 39, in main
-    blob = http_get(FIDE_URL, timeout=600).content
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/chess-atlas/chess-atlas/pipeline/common.py", line 158, in http_get
-    raise RuntimeError(f"giving up on {url}: {last}")
-RuntimeError: giving up on https://ratings.fide.com/download/standard_rating_list_xml.zip: HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /download/standard_rating_list_xml.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7f8c07186840>, 'Connection to ratings.fide.com timed out. (connect timeout=600)'))
+FIDE list unavailable (giving up on https://ratings.fide.com/download/standard_rating_list_xml.zip: HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /download/standard_rating_list_xml.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7f5488f8f470>, 'Connection to ratings.fide.com timed out. (connect timeout=90)'))).
+Building the player list from Lichess broadcasts: 2025-12 .. 2026-11
+  2025-12: 35892 games, 9022 players so far
+  2026-01: 25362 games, 15859 players so far
+  2026-02: 19752 games, 20567 players so far
+  2026-03: 27662 games, 26139 players so far
+  2026-04: 32165 games, 31685 players so far
+  2026-05: 37447 games, 37342 players so far
+  2026-06: 36996 games, 42171 players so far
+  2026-07: 40038 games, 47248 players so far
+  2026-08: 48940 games, 53781 players so far
+  2026-09: 28638 games, 56861 players so far
+  2026-10: 35430 games, 60432 players so far
+  2026-11: 36537 games, 63707 players so far
+Keeping top 1000 players
+Players written.
 ## Photos (Wikidata / Wikimedia Commons)
-Looking up photos for 0 players
-## Puzzles (Lichess puzzle database, CC0)
-Streaming https://database.lichess.org/lichess_db_puzzle.csv.zst
-Scanned 6217718 puzzles
-Wrote 3000 puzzles in 25 bands
+Looking up photos for 1000 players
+  150/1000
+  300/1000
+  450/1000
+  600/1000
+  750/1000
+  900/1000
+  1000/1000

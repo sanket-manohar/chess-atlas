@@ -1,0 +1,32 @@
+{
+  "fide_id": "2900394",
+  "name": "Aleksander Delchev",
+  "fide_name": "Delchev, Aleksander",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2441,
+  "rank": 937,
+  "birth_year": 1971,
+  "fide_profile_url": "https://ratings.fide.com/profile/2900394",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q718236",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aleksander_Delchev",
+  "country": "Serbia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Deltschew_alexander_20081120_olympiade_dresden.jpg/500px-Deltschew_alexander_20081120_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Deltschew_alexander_20081120_olympiade_dresden.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Frank Hoppe",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

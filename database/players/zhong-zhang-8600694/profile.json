@@ -1,0 +1,32 @@
+{
+  "fide_id": "8600694",
+  "name": "Zhong Zhang",
+  "fide_name": "Zhang, Zhong",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2535,
+  "rank": 333,
+  "birth_year": 1978,
+  "fide_profile_url": "https://ratings.fide.com/profile/8600694",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2025.12.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2025.12.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q197348",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Zhang_Zhong",
+  "country": "Singapore",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Zhang_Zhong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Zhang_Zhong.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Carla Amse",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

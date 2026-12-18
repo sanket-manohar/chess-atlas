@@ -1,0 +1,32 @@
+{
+  "fide_id": "44599790",
+  "name": "Yagiz Kaan Erdogmus",
+  "fide_name": "Erdogmus, Yagiz Kaan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2731,
+  "rank": 16,
+  "birth_year": 2011,
+  "fide_profile_url": "https://ratings.fide.com/profile/44599790",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q83732440",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ya%C4%9F%C4%B1z_Kaan_Erdo%C4%9Fmu%C5%9F",
+  "country": "Turkey",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/TataSteelChess2026-37_%28cropped%29.jpg/500px-TataSteelChess2026-37_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TataSteelChess2026-37_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vysotsky",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

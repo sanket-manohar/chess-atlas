@@ -1,0 +1,32 @@
+{
+  "fide_id": "200930",
+  "name": "Mikhail Gurevich",
+  "fide_name": "Gurevich, Mikhail",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2533,
+  "rank": 345,
+  "birth_year": 1959,
+  "fide_profile_url": "https://ratings.fide.com/profile/200930",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q506493",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mikhail_Gurevich_(chess_player)",
+  "country": "Belgium",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Michail_Gurevich.jpg/500px-Michail_Gurevich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Michail_Gurevich.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "No machine-readable author provided. Stefan64 assumed (based on copyright claims).",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

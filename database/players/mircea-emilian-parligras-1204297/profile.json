@@ -1,0 +1,32 @@
+{
+  "fide_id": "1204297",
+  "name": "Mircea-Emilian Parligras",
+  "fide_name": "Parligras, Mircea-Emilian",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2515,
+  "rank": 419,
+  "birth_year": 1980,
+  "fide_profile_url": "https://ratings.fide.com/profile/1204297",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1715662",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mircea_P%C3%A2rligras",
+  "country": "Romania",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/MirceaParligras23a.jpg/500px-MirceaParligras23a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MirceaParligras23a.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

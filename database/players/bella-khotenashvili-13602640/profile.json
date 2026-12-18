@@ -1,0 +1,32 @@
+{
+  "fide_id": "13602640",
+  "name": "Bella Khotenashvili",
+  "fide_name": "Khotenashvili, Bella",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2437,
+  "rank": 977,
+  "birth_year": 1988,
+  "fide_profile_url": "https://ratings.fide.com/profile/13602640",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.24)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.24)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q9168427",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bella_Khotenashvili",
+  "country": "Georgia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Fondation_Neva_Women%27s_Grand_Prix_Geneva_09-05-2013_-_Bela_Khotenashvili_1_%28cropped%29.jpg/500px-Fondation_Neva_Women%27s_Grand_Prix_Geneva_09-05-2013_-_Bela_Khotenashvili_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fondation_Neva_Women%27s_Grand_Prix_Geneva_09-05-2013_-_Bela_Khotenashvili_1_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Clément Bucco-Lechat",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

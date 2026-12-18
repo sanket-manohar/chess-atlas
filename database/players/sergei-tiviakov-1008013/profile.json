@@ -1,0 +1,32 @@
+{
+  "fide_id": "1008013",
+  "name": "Sergei Tiviakov",
+  "fide_name": "Tiviakov, Sergei",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2653,
+  "rank": 65,
+  "birth_year": 1973,
+  "fide_profile_url": "https://ratings.fide.com/profile/1008013",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.04)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.04)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q710938",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergei_Tiviakov",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tiviakov%2CSergei_2011_Bad_W%C3%B6rishofen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tiviakov,Sergei_2011_Bad_W%C3%B6rishofen.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

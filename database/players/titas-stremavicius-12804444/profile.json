@@ -1,0 +1,32 @@
+{
+  "fide_id": "12804444",
+  "name": "Titas Stremavicius",
+  "fide_name": "Stremavicius, Titas",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2554,
+  "rank": 252,
+  "birth_year": 1998,
+  "fide_profile_url": "https://ratings.fide.com/profile/12804444",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q20503481",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Titas_Stremavi%C4%8Dius",
+  "country": "Lithuania",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Titas_Stremavi%C4%8Dius_Palanga_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Titas_Stremavi%C4%8Dius_Palanga_2014.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kęstutis Andriejūnas",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

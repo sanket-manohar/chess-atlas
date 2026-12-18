@@ -1,0 +1,32 @@
+{
+  "fide_id": "3504727",
+  "name": "Lelys Stanley Martinez Duany",
+  "fide_name": "Martinez Duany, Lelys Stanley",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2440,
+  "rank": 945,
+  "birth_year": 1985,
+  "fide_profile_url": "https://ratings.fide.com/profile/3504727",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4282583",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lelys_Stanley_Martinez_Duany",
+  "country": "Cuba",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Martinez_Duany_Lelys_Stanley_Barcelona_2010.jpg/500px-Martinez_Duany_Lelys_Stanley_Barcelona_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Martinez_Duany_Lelys_Stanley_Barcelona_2010.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Paweł Grochowalski",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

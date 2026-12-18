@@ -1,0 +1,32 @@
+{
+  "fide_id": "400017",
+  "name": "John D M Nunn",
+  "fide_name": "Nunn, John D M",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2512,
+  "rank": 443,
+  "birth_year": 1955,
+  "fide_profile_url": "https://ratings.fide.com/profile/400017",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.04)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.04)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q450419",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/John_Nunn",
+  "country": "England",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/JohnNunn10_%28A%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JohnNunn10_(A).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "JohnNunn10.jpg: Stefan64\nderivative work: Brittle heaven (talk)",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

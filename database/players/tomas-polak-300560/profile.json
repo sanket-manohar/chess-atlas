@@ -1,0 +1,31 @@
+{
+  "fide_id": "300560",
+  "name": "Tomas Polak",
+  "fide_name": "Polak, Tomas",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2437,
+  "rank": 975,
+  "birth_year": 1974,
+  "fide_profile_url": "https://ratings.fide.com/profile/300560",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q366566",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tomas_Polak_2010.JPG/500px-Tomas_Polak_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tomas_Polak_2010.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Wind87",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

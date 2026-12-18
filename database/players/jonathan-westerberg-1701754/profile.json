@@ -1,0 +1,32 @@
+{
+  "fide_id": "1701754",
+  "name": "Jonathan Westerberg",
+  "fide_name": "Westerberg, Jonathan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2465,
+  "rank": 750,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/1701754",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.03.08)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.03.08)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q25935633",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jonathan_Westerberg",
+  "country": "Sweden",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jonathan_Westerberg-2016.jpg/500px-Jonathan_Westerberg-2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jonathan_Westerberg-2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kungsgambit",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

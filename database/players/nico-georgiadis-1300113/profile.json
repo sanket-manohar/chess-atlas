@@ -1,0 +1,32 @@
+{
+  "fide_id": "1300113",
+  "name": "Nico Georgiadis",
+  "fide_name": "Georgiadis, Nico",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2535,
+  "rank": 335,
+  "birth_year": 1996,
+  "fide_profile_url": "https://ratings.fide.com/profile/1300113",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q15713773",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nico_Georgiadis",
+  "country": "Switzerland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Georgiadis%2CNico_2017_Berlin.jpeg/500px-Georgiadis%2CNico_2017_Berlin.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Georgiadis,Nico_2017_Berlin.jpeg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "4623606",
+  "name": "Rustem Dautov",
+  "fide_name": "Dautov, Rustem",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2539,
+  "rank": 312,
+  "birth_year": 1965,
+  "fide_profile_url": "https://ratings.fide.com/profile/4623606",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.03.22)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.03.22)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q67746",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rustem_Dautov",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/RustemDautov13.jpg/500px-RustemDautov13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RustemDautov13.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

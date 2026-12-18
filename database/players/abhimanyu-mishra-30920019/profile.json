@@ -1,0 +1,32 @@
+{
+  "fide_id": "30920019",
+  "name": "Abhimanyu Mishra",
+  "fide_name": "Mishra, Abhimanyu",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2644,
+  "rank": 73,
+  "birth_year": 2009,
+  "fide_profile_url": "https://ratings.fide.com/profile/30920019",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q55108712",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Abhimanyu_Mishra",
+  "country": "United States",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/AbhimanyuMishra24a.jpg/500px-AbhimanyuMishra24a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AbhimanyuMishra24a.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

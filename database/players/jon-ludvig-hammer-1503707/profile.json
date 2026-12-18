@@ -1,0 +1,32 @@
+{
+  "fide_id": "1503707",
+  "name": "Jon Ludvig Hammer",
+  "fide_name": "Hammer, Jon Ludvig",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2573,
+  "rank": 198,
+  "birth_year": 1990,
+  "fide_profile_url": "https://ratings.fide.com/profile/1503707",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1152824",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jon_Ludvig_Hammer",
+  "country": "Norway",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/JonLudvigHammer11.jpg/500px-JonLudvigHammer11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JonLudvigHammer11.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

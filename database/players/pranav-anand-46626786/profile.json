@@ -1,0 +1,32 @@
+{
+  "fide_id": "46626786",
+  "name": "Pranav Anand",
+  "fide_name": "Pranav Anand",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2607,
+  "rank": 136,
+  "birth_year": 2006,
+  "fide_profile_url": "https://ratings.fide.com/profile/46626786",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q71319679",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pranav_Anand",
+  "country": "India",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pranav_Anand_2019_Karlsruhe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pranav_Anand_2019_Karlsruhe.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

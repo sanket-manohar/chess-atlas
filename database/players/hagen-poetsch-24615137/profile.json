@@ -1,0 +1,32 @@
+{
+  "fide_id": "24615137",
+  "name": "Hagen Poetsch",
+  "fide_name": "Poetsch, Hagen",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2437,
+  "rank": 976,
+  "birth_year": 1991,
+  "fide_profile_url": "https://ratings.fide.com/profile/24615137",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1568426",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hagen_Poetsch",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Poetsch%2CHagen_2011_Bonn.jpg/500px-Poetsch%2CHagen_2011_Bonn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Poetsch,Hagen_2011_Bonn.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

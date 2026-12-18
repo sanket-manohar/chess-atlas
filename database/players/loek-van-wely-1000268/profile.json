@@ -1,0 +1,32 @@
+{
+  "fide_id": "1000268",
+  "name": "Loek Van Wely",
+  "fide_name": "Van Wely, Loek",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2627,
+  "rank": 99,
+  "birth_year": 1972,
+  "fide_profile_url": "https://ratings.fide.com/profile/1000268",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.25)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.25)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q956390",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Loek_van_Wely",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Loek_van_Wely_2022_%2852157330498%29_%28cropped%29.jpg/500px-Loek_van_Wely_2022_%2852157330498%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Loek_van_Wely_2022_(52157330498)_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters from Roosendaal, The Netherlands",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

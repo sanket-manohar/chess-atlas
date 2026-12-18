@@ -1,0 +1,32 @@
+{
+  "fide_id": "723762",
+  "name": "Tamas Jr. Fodor",
+  "fide_name": "Fodor, Tamas Jr.",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2497,
+  "rank": 532,
+  "birth_year": 1991,
+  "fide_profile_url": "https://ratings.fide.com/profile/723762",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.04)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.04)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q16712241",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tamas_Fodor_Jr.",
+  "country": "Hungary",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/London_Chess_Classic_2016_Day7-2_%2831873099435%29_%28cropped%29.jpg/500px-London_Chess_Classic_2016_Day7-2_%2831873099435%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:London_Chess_Classic_2016_Day7-2_(31873099435)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Wolfgang Jekel",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

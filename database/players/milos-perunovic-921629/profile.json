@@ -1,0 +1,32 @@
+{
+  "fide_id": "921629",
+  "name": "Milos Perunovic",
+  "fide_name": "Perunovic, Milos",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2504,
+  "rank": 484,
+  "birth_year": 1984,
+  "fide_profile_url": "https://ratings.fide.com/profile/921629",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.28)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.28)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q2325682",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Milo%C5%A1_Perunovi%C4%87",
+  "country": "Serbia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Perunovic_milos_20081120_olympiade_dresden.jpg/500px-Perunovic_milos_20081120_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Perunovic_milos_20081120_olympiade_dresden.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Frank Hoppe",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

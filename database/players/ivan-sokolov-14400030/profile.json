@@ -1,0 +1,32 @@
+{
+  "fide_id": "14400030",
+  "name": "Ivan Sokolov",
+  "fide_name": "Sokolov, Ivan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2551,
+  "rank": 269,
+  "birth_year": 1968,
+  "fide_profile_url": "https://ratings.fide.com/profile/14400030",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.18)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.18)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q709548",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ivan_Sokolov_(chess_player)",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sokolov_ivan_20100521_berlin_3.jpg/500px-Sokolov_ivan_20100521_berlin_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sokolov_ivan_20100521_berlin_3.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Frank Hoppe",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

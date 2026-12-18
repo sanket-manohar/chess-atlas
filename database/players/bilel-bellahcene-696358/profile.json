@@ -1,0 +1,32 @@
+{
+  "fide_id": "696358",
+  "name": "Bilel Bellahcene",
+  "fide_name": "Bellahcene, Bilel",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2502,
+  "rank": 500,
+  "birth_year": 1998,
+  "fide_profile_url": "https://ratings.fide.com/profile/696358",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27523490",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bilel_Bellahcene",
+  "country": "Algeria",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bellahcene_1003802.jpg/500px-Bellahcene_1003802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bellahcene_1003802.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "G.Garitan",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

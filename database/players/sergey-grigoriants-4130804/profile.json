@@ -1,0 +1,32 @@
+{
+  "fide_id": "4130804",
+  "name": "Sergey Grigoriants",
+  "fide_name": "Grigoriants, Sergey",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2546,
+  "rank": 286,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/4130804",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.04)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.04)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q364328",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergey_Grigoriants",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/SergeiGrigoriants.jpg/500px-SergeiGrigoriants.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SergeiGrigoriants.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,31 @@
+{
+  "fide_id": "12908150",
+  "name": "Emil Schmidek",
+  "fide_name": "Schmidek, Emil",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2440,
+  "rank": 947,
+  "birth_year": 2001,
+  "fide_profile_url": "https://ratings.fide.com/profile/12908150",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.14)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.14)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q71318214",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Emil_Schmidek_at_the_Berlin_Chess_Championship_2023.jpg/500px-Emil_Schmidek_at_the_Berlin_Chess_Championship_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Emil_Schmidek_at_the_Berlin_Chess_Championship_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Paul Meyer-Dunker",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

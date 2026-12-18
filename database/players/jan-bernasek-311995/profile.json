@@ -1,0 +1,32 @@
+{
+  "fide_id": "311995",
+  "name": "Jan Bernasek",
+  "fide_name": "Bernasek, Jan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2501,
+  "rank": 505,
+  "birth_year": 1986,
+  "fide_profile_url": "https://ratings.fide.com/profile/311995",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q12022410",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan_Bern%C3%A1%C5%A1ek",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jan_Bernasek_2010.JPG/500px-Jan_Bernasek_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jan_Bernasek_2010.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Wind87",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

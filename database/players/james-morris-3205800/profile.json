@@ -1,0 +1,31 @@
+{
+  "fide_id": "3205800",
+  "name": "James Morris",
+  "fide_name": "Morris, James",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2447,
+  "rank": 885,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/3205800",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1680858",
+  "country": "Australia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/James_Morris.jpg/500px-James_Morris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:James_Morris.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Gary Bekker",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

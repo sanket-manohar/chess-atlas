@@ -1,0 +1,32 @@
+{
+  "fide_id": "13312022",
+  "name": "Emin Ohanyan",
+  "fide_name": "Ohanyan, Emin",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2520,
+  "rank": 397,
+  "birth_year": 2006,
+  "fide_profile_url": "https://ratings.fide.com/profile/13312022",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q108463568",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Emin_Ohanyan",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/GM_Emin_Ohanyan_2.jpg/500px-GM_Emin_Ohanyan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GM_Emin_Ohanyan_2.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "23artashes",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

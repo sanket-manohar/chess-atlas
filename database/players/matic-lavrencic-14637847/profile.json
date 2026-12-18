@@ -1,0 +1,32 @@
+{
+  "fide_id": "14637847",
+  "name": "Matic Lavrencic",
+  "fide_name": "Lavrencic, Matic",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2489,
+  "rank": 577,
+  "birth_year": 2008,
+  "fide_profile_url": "https://ratings.fide.com/profile/14637847",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q114346008",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Matic_Lavren%C4%8Di%C4%8D",
+  "country": "Slovenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Matic_Lavren%C4%8Di%C4%8D_2024_09_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_%28205_of_316%29.jpg/500px-Matic_Lavren%C4%8Di%C4%8D_2024_09_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_%28205_of_316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Matic_Lavren%C4%8Di%C4%8D_2024_09_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_(205_of_316).jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Luka Rifelj (https://www.facebook.com/luka567/?locale=sl_SI)",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

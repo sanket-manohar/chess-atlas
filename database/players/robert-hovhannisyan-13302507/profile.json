@@ -1,0 +1,32 @@
+{
+  "fide_id": "13302507",
+  "name": "Robert Hovhannisyan",
+  "fide_name": "Hovhannisyan, Robert",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2637,
+  "rank": 85,
+  "birth_year": 1991,
+  "fide_profile_url": "https://ratings.fide.com/profile/13302507",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q2616692",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Hovhannisyan",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/RobertHovhannisyan16.jpg/500px-RobertHovhannisyan16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RobertHovhannisyan16.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

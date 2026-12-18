@@ -1,0 +1,32 @@
+{
+  "fide_id": "35007394",
+  "name": "Raja Rithvik R",
+  "fide_name": "Raja Rithvik R",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2519,
+  "rank": 403,
+  "birth_year": 2004,
+  "fide_profile_url": "https://ratings.fide.com/profile/35007394",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q57418584",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Raja_Rithvik_R",
+  "country": "India",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Raja_rithvik_mugshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Raja_rithvik_mugshot.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Suneelkumarr",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

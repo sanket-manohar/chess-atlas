@@ -1,0 +1,32 @@
+{
+  "fide_id": "8604436",
+  "name": "Chao b Li",
+  "fide_name": "Li, Chao b",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2615,
+  "rank": 122,
+  "birth_year": 1989,
+  "fide_profile_url": "https://ratings.fide.com/profile/8604436",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1364609",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Li_Chao_(chess_player)",
+  "country": "People's Republic of China",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Li_Chao_2015_Deizisau.JPG/500px-Li_Chao_2015_Deizisau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Li_Chao_2015_Deizisau.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dravot",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

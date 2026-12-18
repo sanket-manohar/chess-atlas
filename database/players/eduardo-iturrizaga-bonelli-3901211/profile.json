@@ -1,0 +1,32 @@
+{
+  "fide_id": "3901211",
+  "name": "Eduardo Iturrizaga Bonelli",
+  "fide_name": "Iturrizaga Bonelli, Eduardo",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2580,
+  "rank": 183,
+  "birth_year": 1989,
+  "fide_profile_url": "https://ratings.fide.com/profile/3901211",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q5340641",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Eduardo_Iturrizaga",
+  "country": "Venezuela",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Iturrizaga_Bonelli%2CEduardo_Pat_2016_Dresden.jpeg/500px-Iturrizaga_Bonelli%2CEduardo_Pat_2016_Dresden.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Iturrizaga_Bonelli,Eduardo_Pat_2016_Dresden.jpeg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

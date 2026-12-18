@@ -1,0 +1,32 @@
+{
+  "fide_id": "1185934",
+  "name": "Pawel Teclaf",
+  "fide_name": "Teclaf, Pawel",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2571,
+  "rank": 204,
+  "birth_year": 2003,
+  "fide_profile_url": "https://ratings.fide.com/profile/1185934",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q15441556",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pawe%C5%82_Teclaf",
+  "country": "Poland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2021-Pawel-Teclaf.JPG/500px-2021-Pawel-Teclaf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2021-Pawel-Teclaf.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

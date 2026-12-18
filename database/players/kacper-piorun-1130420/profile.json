@@ -1,0 +1,32 @@
+{
+  "fide_id": "1130420",
+  "name": "Kacper Piorun",
+  "fide_name": "Piorun, Kacper",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2532,
+  "rank": 347,
+  "birth_year": 1991,
+  "fide_profile_url": "https://ratings.fide.com/profile/1130420",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.08)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4386158",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kacper_Piorun",
+  "country": "Poland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2021-Kacper-Piorun.JPG/500px-2021-Kacper-Piorun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2021-Kacper-Piorun.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

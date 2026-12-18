@@ -1,0 +1,32 @@
+{
+  "fide_id": "884189",
+  "name": "Lorenzo Lodici",
+  "fide_name": "Lodici, Lorenzo",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2565,
+  "rank": 219,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/884189",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27527363",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lorenzo_Lodici",
+  "country": "Italy",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Lodici%2CLorenzo_2019_Karlsruhe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lodici,Lorenzo_2019_Karlsruhe.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "13601270",
+  "name": "David Shengelia",
+  "fide_name": "Shengelia, David",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2503,
+  "rank": 493,
+  "birth_year": 1980,
+  "fide_profile_url": "https://ratings.fide.com/profile/13601270",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q439610",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/David_Shengelia",
+  "country": "Austria",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shengelia_David.jpg/500px-Shengelia_David.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shengelia_David.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Paweł Grochowalski",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

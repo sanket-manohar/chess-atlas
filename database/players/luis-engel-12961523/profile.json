@@ -1,0 +1,32 @@
+{
+  "fide_id": "12961523",
+  "name": "Luis Engel",
+  "fide_name": "Engel, Luis",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2591,
+  "rank": 164,
+  "birth_year": 2002,
+  "fide_profile_url": "https://ratings.fide.com/profile/12961523",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27524829",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Luis_Engel",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Engel%2CLuis_2018_Karlsruhe.jpg/500px-Engel%2CLuis_2018_Karlsruhe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Engel,Luis_2018_Karlsruhe.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

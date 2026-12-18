@@ -1,0 +1,32 @@
+{
+  "fide_id": "14112620",
+  "name": "Li Min Peng",
+  "fide_name": "Peng, Li Min",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2566,
+  "rank": 218,
+  "birth_year": 1997,
+  "fide_profile_url": "https://ratings.fide.com/profile/14112620",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q59140195",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Li_Min_Peng",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Peng_Li_Min_2022.jpg/500px-Peng_Li_Min_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Peng_Li_Min_2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Цифров",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

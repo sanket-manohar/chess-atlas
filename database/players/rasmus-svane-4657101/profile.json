@@ -1,0 +1,32 @@
+{
+  "fide_id": "4657101",
+  "name": "Rasmus Svane",
+  "fide_name": "Svane, Rasmus",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2622,
+  "rank": 106,
+  "birth_year": 1997,
+  "fide_profile_url": "https://ratings.fide.com/profile/4657101",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q20179966",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rasmus_Svane",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Rasmus_Svane_Dortmunder_Schachtage.jpg/500px-Rasmus_Svane_Dortmunder_Schachtage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rasmus_Svane_Dortmunder_Schachtage.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Paul Meyer-Dunker",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "8605114",
+  "name": "Tingjie Lei",
+  "fide_name": "Lei, Tingjie",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2552,
+  "rank": 265,
+  "birth_year": 1997,
+  "fide_profile_url": "https://ratings.fide.com/profile/8605114",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q16845654",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lei_Tingjie",
+  "country": "People's Republic of China",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tan_Zhongyi_interview_with_Lei_Tingjie_as_translator_%28cropped%29.jpg/500px-Tan_Zhongyi_interview_with_Lei_Tingjie_as_translator_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tan_Zhongyi_interview_with_Lei_Tingjie_as_translator_(cropped).jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GibChess",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

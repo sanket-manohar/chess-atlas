@@ -1,0 +1,31 @@
+{
+  "fide_id": "15000605",
+  "name": "Trajko Nedev",
+  "fide_name": "Nedev, Trajko",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2469,
+  "rank": 722,
+  "birth_year": 1973,
+  "fide_profile_url": "https://ratings.fide.com/profile/15000605",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.04.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.04.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1371501",
+  "country": "Yugoslavia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/GM_Trejko_Nedev.jpg/500px-GM_Trejko_Nedev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GM_Trejko_Nedev.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

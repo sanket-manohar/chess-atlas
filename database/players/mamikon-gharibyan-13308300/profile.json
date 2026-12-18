@@ -1,0 +1,32 @@
+{
+  "fide_id": "13308300",
+  "name": "Mamikon Gharibyan",
+  "fide_name": "Gharibyan, Mamikon",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2493,
+  "rank": 553,
+  "birth_year": 2004,
+  "fide_profile_url": "https://ratings.fide.com/profile/13308300",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.07)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.07)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q47543935",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mamikon_Gharibyan",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/GM_Mamikon_Gharibyan_003.jpg/500px-GM_Mamikon_Gharibyan_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GM_Mamikon_Gharibyan_003.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "23artashes",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

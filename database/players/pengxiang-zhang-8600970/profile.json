@@ -1,0 +1,32 @@
+{
+  "fide_id": "8600970",
+  "name": "Pengxiang Zhang",
+  "fide_name": "Zhang, Pengxiang",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2504,
+  "rank": 485,
+  "birth_year": 1980,
+  "fide_profile_url": "https://ratings.fide.com/profile/8600970",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2025.12.13)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2025.12.13)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q197265",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Zhang_Pengxiang",
+  "country": "People's Republic of China",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Zhang_Pengxiang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Zhang_Pengxiang.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "James steinberg",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

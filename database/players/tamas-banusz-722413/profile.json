@@ -1,0 +1,32 @@
+{
+  "fide_id": "722413",
+  "name": "Tamas Banusz",
+  "fide_name": "Banusz, Tamas",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2572,
+  "rank": 201,
+  "birth_year": 1989,
+  "fide_profile_url": "https://ratings.fide.com/profile/722413",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1169976",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tam%C3%A1s_B%C3%A1nusz",
+  "country": "Hungary",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Banusz%2CTamas_2011_Deizisau.JPG/500px-Banusz%2CTamas_2011_Deizisau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Banusz,Tamas_2011_Deizisau.JPG",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

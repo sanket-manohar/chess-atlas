@@ -1,0 +1,31 @@
+{
+  "fide_id": "2806070",
+  "name": "Eyal Grinberg",
+  "fide_name": "Grinberg, Eyal",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2453,
+  "rank": 831,
+  "birth_year": 1998,
+  "fide_profile_url": "https://ratings.fide.com/profile/2806070",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.06.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.06.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27525517",
+  "country": "Israel",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Grinberg%2CEyal_2018_Karlsruhe.jpg/500px-Grinberg%2CEyal_2018_Karlsruhe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Grinberg,Eyal_2018_Karlsruhe.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

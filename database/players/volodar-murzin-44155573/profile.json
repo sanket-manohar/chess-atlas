@@ -1,0 +1,32 @@
+{
+  "fide_id": "44155573",
+  "name": "Volodar Murzin",
+  "fide_name": "Murzin, Volodar",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2663,
+  "rank": 51,
+  "birth_year": 2006,
+  "fide_profile_url": "https://ratings.fide.com/profile/44155573",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q47543943",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Volodar_Murzin",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Volodar_Murzin_in_2026_%282%29.jpg/500px-Volodar_Murzin_in_2026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Volodar_Murzin_in_2026_(2).jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TheBoburshokh",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

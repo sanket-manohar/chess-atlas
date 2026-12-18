@@ -1,0 +1,32 @@
+{
+  "fide_id": "409561",
+  "name": "Gawain C B Maroroa Jones",
+  "fide_name": "Maroroa Jones, Gawain C B",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2630,
+  "rank": 95,
+  "birth_year": 1987,
+  "fide_profile_url": "https://ratings.fide.com/profile/409561",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q541729",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gawain_Maroroa_Jones",
+  "country": "England",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/London_Chess_Classic_2010_Jones_03.jpg/500px-London_Chess_Classic_2010_Jones_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:London_Chess_Classic_2010_Jones_03.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Paweł Grochowalski",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

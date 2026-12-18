@@ -1,0 +1,31 @@
+{
+  "fide_id": "4156021",
+  "name": "Artem Iljin",
+  "fide_name": "Iljin, Artem",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2497,
+  "rank": 541,
+  "birth_year": 1987,
+  "fide_profile_url": "https://ratings.fide.com/profile/4156021",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.05.09)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.05.09)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4199540",
+  "country": "Montenegro",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD.jpg/500px-%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Артем Ильин",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

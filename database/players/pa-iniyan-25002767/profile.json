@@ -1,0 +1,32 @@
+{
+  "fide_id": "25002767",
+  "name": "Pa Iniyan",
+  "fide_name": "Iniyan, Pa",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2581,
+  "rank": 180,
+  "birth_year": 2002,
+  "fide_profile_url": "https://ratings.fide.com/profile/25002767",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27525954",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/P._Iniyan",
+  "country": "India",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/P_Iniyan_at_2017_Andorra_open.jpg/500px-P_Iniyan_at_2017_Andorra_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:P_Iniyan_at_2017_Andorra_open.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

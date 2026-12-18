@@ -1,0 +1,32 @@
+{
+  "fide_id": "315303",
+  "name": "Stepan Zilka",
+  "fide_name": "Zilka, Stepan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2528,
+  "rank": 367,
+  "birth_year": 1988,
+  "fide_profile_url": "https://ratings.fide.com/profile/315303",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q18274585",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/%C5%A0t%C4%9Bp%C3%A1n_%C5%BDilka",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2021-Stepan-Zilka.JPG/500px-2021-Stepan-Zilka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2021-Stepan-Zilka.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

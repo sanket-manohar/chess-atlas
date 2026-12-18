@@ -1,0 +1,32 @@
+{
+  "fide_id": "349658",
+  "name": "Jan Vykouk",
+  "fide_name": "Vykouk, Jan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2531,
+  "rank": 355,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/349658",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27534051",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan_Vykouk",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Vykouk%2CJan_2019_Radenci.jpg/500px-Vykouk%2CJan_2019_Radenci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vykouk,Jan_2019_Radenci.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MBIHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

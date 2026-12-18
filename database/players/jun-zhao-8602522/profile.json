@@ -1,0 +1,32 @@
+{
+  "fide_id": "8602522",
+  "name": "Jun Zhao",
+  "fide_name": "Zhao, Jun",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2538,
+  "rank": 315,
+  "birth_year": 1986,
+  "fide_profile_url": "https://ratings.fide.com/profile/8602522",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q3357852",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Zhao_Jun_(chess_player)",
+  "country": "People's Republic of China",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Zhao_Jun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Zhao_Jun.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Leigh Atkins",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

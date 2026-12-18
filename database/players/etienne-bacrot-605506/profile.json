@@ -1,0 +1,32 @@
+{
+  "fide_id": "605506",
+  "name": "Etienne Bacrot",
+  "fide_name": "Bacrot, Etienne",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2616,
+  "rank": 118,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/605506",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.30)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q289349",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/%C3%89tienne_Bacrot",
+  "country": "France",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/EtienneBacrot13.jpg/500px-EtienneBacrot13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:EtienneBacrot13.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

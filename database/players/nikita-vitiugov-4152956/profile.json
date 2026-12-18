@@ -1,0 +1,32 @@
+{
+  "fide_id": "4152956",
+  "name": "Nikita Vitiugov",
+  "fide_name": "Vitiugov, Nikita",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2666,
+  "rank": 49,
+  "birth_year": 1987,
+  "fide_profile_url": "https://ratings.fide.com/profile/4152956",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q555598",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nikita_Vitiugov",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nikita_Vitiugov_2013.JPG/500px-Nikita_Vitiugov_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nikita_Vitiugov_2013.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Soboky",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

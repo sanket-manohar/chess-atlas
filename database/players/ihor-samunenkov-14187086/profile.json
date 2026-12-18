@@ -1,0 +1,32 @@
+{
+  "fide_id": "14187086",
+  "name": "Ihor Samunenkov",
+  "fide_name": "Samunenkov, Ihor",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2610,
+  "rank": 129,
+  "birth_year": 2009,
+  "fide_profile_url": "https://ratings.fide.com/profile/14187086",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q108396478",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ihor_Samunenkov",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/IhorSamunenkov23.jpg/500px-IhorSamunenkov23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:IhorSamunenkov23.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

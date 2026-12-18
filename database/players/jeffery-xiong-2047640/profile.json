@@ -1,0 +1,32 @@
+{
+  "fide_id": "2047640",
+  "name": "Jeffery Xiong",
+  "fide_name": "Xiong, Jeffery",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2656,
+  "rank": 60,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/2047640",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q20973724",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jeffery_Xiong",
+  "country": "United States",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/JefferyXiong23a.jpg/500px-JefferyXiong23a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JefferyXiong23a.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

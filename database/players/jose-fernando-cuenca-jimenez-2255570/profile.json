@@ -1,0 +1,32 @@
+{
+  "fide_id": "2255570",
+  "name": "Jose Fernando Cuenca Jimenez",
+  "fide_name": "Cuenca Jimenez, Jose Fernando",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2467,
+  "rank": 733,
+  "birth_year": 1987,
+  "fide_profile_url": "https://ratings.fide.com/profile/2255570",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q5939119",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pepe_Cuenca",
+  "country": "Spain",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/JoseCuenca.jpg/500px-JoseCuenca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JoseCuenca.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "No machine-readable author provided. Gmbs~commonswiki assumed (based on copyright claims).",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

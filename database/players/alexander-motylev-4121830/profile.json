@@ -1,0 +1,32 @@
+{
+  "fide_id": "4121830",
+  "name": "Alexander Motylev",
+  "fide_name": "Motylev, Alexander",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2550,
+  "rank": 270,
+  "birth_year": 1979,
+  "fide_profile_url": "https://ratings.fide.com/profile/4121830",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.28)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.28)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q938831",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Motylev",
+  "country": "Romania",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/AlexanderMotylev14.jpg/500px-AlexanderMotylev14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AlexanderMotylev14.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

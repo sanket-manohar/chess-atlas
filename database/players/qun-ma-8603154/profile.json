@@ -1,0 +1,32 @@
+{
+  "fide_id": "8603154",
+  "name": "Qun Ma",
+  "fide_name": "Ma, Qun",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2596,
+  "rank": 159,
+  "birth_year": 1991,
+  "fide_profile_url": "https://ratings.fide.com/profile/8603154",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.27)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q16225574",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ma_Qun",
+  "country": "People's Republic of China",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ma_Qun_at_the_New_Zealand_Chess_Congress_2016_%28cropped%29.jpg/500px-Ma_Qun_at_the_New_Zealand_Chess_Congress_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ma_Qun_at_the_New_Zealand_Chess_Congress_2016_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Simon Lyall",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

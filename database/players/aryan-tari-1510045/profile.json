@@ -1,0 +1,32 @@
+{
+  "fide_id": "1510045",
+  "name": "Aryan Tari",
+  "fide_name": "Tari, Aryan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2642,
+  "rank": 76,
+  "birth_year": 1999,
+  "fide_profile_url": "https://ratings.fide.com/profile/1510045",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.03.31)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.03.31)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q20808228",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aryan_Tari",
+  "country": "Norway",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/AryanTari23.jpg/500px-AryanTari23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AryanTari23.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

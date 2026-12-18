@@ -1,0 +1,32 @@
+{
+  "fide_id": "13100050",
+  "name": "Fy Antenaina Rakotomaharo",
+  "fide_name": "Rakotomaharo, Fy Antenaina",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2450,
+  "rank": 858,
+  "birth_year": 1999,
+  "fide_profile_url": "https://ratings.fide.com/profile/13100050",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27530277",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fy_Antenaina_Rakotomaharo",
+  "country": "Madagascar",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rakotomaharo_fy_antenaina_1519899_reims.jpg/500px-Rakotomaharo_fy_antenaina_1519899_reims.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rakotomaharo_fy_antenaina_1519899_reims.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "G.Garitan",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

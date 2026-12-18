@@ -1,0 +1,32 @@
+{
+  "fide_id": "14200244",
+  "name": "Rustam Kasimdzhanov",
+  "fide_name": "Kasimdzhanov, Rustam",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2655,
+  "rank": 61,
+  "birth_year": 1979,
+  "fide_profile_url": "https://ratings.fide.com/profile/14200244",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q489015",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rustam_Kasimdzhanov",
+  "country": "Uzbekistan",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rustam_Kasimdzhanov_08_19_2007.jpg/500px-Rustam_Kasimdzhanov_08_19_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rustam_Kasimdzhanov_08_19_2007.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Ygrek",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

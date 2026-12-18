@@ -1,0 +1,32 @@
+{
+  "fide_id": "14100010",
+  "name": "Vasyl Ivanchuk",
+  "fide_name": "Ivanchuk, Vasyl",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2635,
+  "rank": 87,
+  "birth_year": 1969,
+  "fide_profile_url": "https://ratings.fide.com/profile/14100010",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q208229",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vasyl_Ivanchuk",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Vasyl_Ivanchuk%2C_January_2018.jpg/500px-Vasyl_Ivanchuk%2C_January_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vasyl_Ivanchuk,_January_2018.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GibChess",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

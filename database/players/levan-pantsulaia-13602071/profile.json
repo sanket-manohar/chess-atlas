@@ -1,0 +1,32 @@
+{
+  "fide_id": "13602071",
+  "name": "Levan Pantsulaia",
+  "fide_name": "Pantsulaia, Levan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2498,
+  "rank": 524,
+  "birth_year": 1986,
+  "fide_profile_url": "https://ratings.fide.com/profile/13602071",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.07)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.07)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q359802",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Levan_Pantsulaia",
+  "country": "Georgia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Levan_Pantsulaia.jpg/500px-Levan_Pantsulaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Levan_Pantsulaia.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Georgios Souleidis",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

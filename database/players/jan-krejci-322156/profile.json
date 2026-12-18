@@ -1,0 +1,32 @@
+{
+  "fide_id": "322156",
+  "name": "Jan Krejci",
+  "fide_name": "Krejci, Jan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2504,
+  "rank": 486,
+  "birth_year": 1992,
+  "fide_profile_url": "https://ratings.fide.com/profile/322156",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.22)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1630579",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan_Krej%C4%8D%C3%AD_(chess_player)",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jan_Krejci_2010.JPG/500px-Jan_Krejci_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jan_Krejci_2010.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Wind87",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

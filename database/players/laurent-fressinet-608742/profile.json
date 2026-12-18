@@ -1,0 +1,32 @@
+{
+  "fide_id": "608742",
+  "name": "Laurent Fressinet",
+  "fide_name": "Fressinet, Laurent",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2610,
+  "rank": 127,
+  "birth_year": 1981,
+  "fide_profile_url": "https://ratings.fide.com/profile/608742",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.15)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1383467",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Laurent_Fressinet",
+  "country": "France",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Laurent_Fressinet_2013.JPG/500px-Laurent_Fressinet_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Laurent_Fressinet_2013.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Soboky",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

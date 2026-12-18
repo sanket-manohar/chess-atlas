@@ -1,0 +1,32 @@
+{
+  "fide_id": "3503631",
+  "name": "Neuris Delgado Ramirez",
+  "fide_name": "Delgado Ramirez, Neuris",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2505,
+  "rank": 479,
+  "birth_year": 1981,
+  "fide_profile_url": "https://ratings.fide.com/profile/3503631",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.04.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.04.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q630437",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Neuris_Delgado_Ram%C3%ADrez",
+  "country": "Paraguay",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Neuris_Delgado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Neuris_Delgado.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Luciana Morales from Texas, United States",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

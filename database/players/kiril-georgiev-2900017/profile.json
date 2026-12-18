@@ -1,0 +1,32 @@
+{
+  "fide_id": "2900017",
+  "name": "Kiril Georgiev",
+  "fide_name": "Georgiev, Kiril",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2512,
+  "rank": 444,
+  "birth_year": 1965,
+  "fide_profile_url": "https://ratings.fide.com/profile/2900017",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.14)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.14)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q725606",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kiril_Georgiev",
+  "country": "Bulgaria",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/KirilGeorgiev.jpg/500px-KirilGeorgiev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KirilGeorgiev.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "karpidis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "24107581",
+  "name": "Alexandr Predke",
+  "fide_name": "Predke, Alexandr",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2615,
+  "rank": 120,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/24107581",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q19915607",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexandr_Predke",
+  "country": "Serbia",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Alexandr_Predke_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexandr_Predke_(2019).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Этери Кублашвили, ruchess.ru",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

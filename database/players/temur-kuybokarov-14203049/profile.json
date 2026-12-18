@@ -1,0 +1,32 @@
+{
+  "fide_id": "14203049",
+  "name": "Temur Kuybokarov",
+  "fide_name": "Kuybokarov, Temur",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2529,
+  "rank": 365,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/14203049",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q65029812",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Temur_Kuybokarov",
+  "country": "Australia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Temur_Kuybokarov_May_2019.png/500px-Temur_Kuybokarov_May_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Temur_Kuybokarov_May_2019.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Temur Kuybokarov",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

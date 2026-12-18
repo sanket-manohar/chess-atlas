@@ -1,0 +1,32 @@
+{
+  "fide_id": "1170546",
+  "name": "Jan-Krzysztof Duda",
+  "fide_name": "Duda, Jan-Krzysztof",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2741,
+  "rank": 14,
+  "birth_year": 1998,
+  "fide_profile_url": "https://ratings.fide.com/profile/1170546",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q10860652",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan-Krzysztof_Duda",
+  "country": "Poland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jan-Krzysztof_Duda_2021_%28cropped%29.jpg/500px-Jan-Krzysztof_Duda_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jan-Krzysztof_Duda_2021_(cropped).jpg",
+    "license": "CC BY 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "artist": "Danuta Matloch / Ministerstwo Kultury, Dziedzictwa Narodowego i Sportu",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

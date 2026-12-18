@@ -1,0 +1,32 @@
+{
+  "fide_id": "627143",
+  "name": "Samy Shoker",
+  "fide_name": "Shoker, Samy",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2442,
+  "rank": 933,
+  "birth_year": 1987,
+  "fide_profile_url": "https://ratings.fide.com/profile/627143",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.05.25)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.05.25)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1675469",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Samy_Shoker",
+  "country": "Egypt",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Samy_Shoker_%28cropped%29.jpg/500px-Samy_Shoker_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Samy_Shoker_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "GMBartek",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

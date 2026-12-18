@@ -1,0 +1,32 @@
+{
+  "fide_id": "2811634",
+  "name": "Ariel Erenberg",
+  "fide_name": "Erenberg, Ariel",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2482,
+  "rank": 628,
+  "birth_year": 2001,
+  "fide_profile_url": "https://ratings.fide.com/profile/2811634",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.23)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27524845",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ariel_Erenberg",
+  "country": "Israel",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D7%90%D7%A8%D7%99%D7%90%D7%9C_%D7%90%D7%A8%D7%A0%D7%91%D7%A8%D7%92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A8%D7%99%D7%90%D7%9C_%D7%90%D7%A8%D7%A0%D7%91%D7%A8%D7%92.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "עידו ארנברג",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

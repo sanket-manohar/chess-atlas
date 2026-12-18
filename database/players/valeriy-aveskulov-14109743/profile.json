@@ -1,0 +1,32 @@
+{
+  "fide_id": "14109743",
+  "name": "Valeriy Aveskulov",
+  "fide_name": "Aveskulov, Valeriy",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2447,
+  "rank": 882,
+  "birth_year": 1986,
+  "fide_profile_url": "https://ratings.fide.com/profile/14109743",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.16)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.16)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q2566087",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Valeriy_Aveskulov",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aveskulov.JPG/500px-Aveskulov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aveskulov.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Chessfootball",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

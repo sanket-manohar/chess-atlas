@@ -1,0 +1,32 @@
+{
+  "fide_id": "35093487",
+  "name": "Raunak Sadhwani",
+  "fide_name": "Sadhwani, Raunak",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2645,
+  "rank": 72,
+  "birth_year": 2005,
+  "fide_profile_url": "https://ratings.fide.com/profile/35093487",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.10)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.10)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q72088964",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Raunak_Sadhwani",
+  "country": "India",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Raunak_Saadwani%2C_Chess_Grand-master.jpg/500px-Raunak_Saadwani%2C_Chess_Grand-master.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Raunak_Saadwani,_Chess_Grand-master.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Druhin Mukherjee",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

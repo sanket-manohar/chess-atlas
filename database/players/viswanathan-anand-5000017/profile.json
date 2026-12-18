@@ -1,0 +1,32 @@
+{
+  "fide_id": "5000017",
+  "name": "Viswanathan Anand",
+  "fide_name": "Anand, Viswanathan",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2721,
+  "rank": 18,
+  "birth_year": 1969,
+  "fide_profile_url": "https://ratings.fide.com/profile/5000017",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.05)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.05)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q45747",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+  "country": "India",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Viswanathan_Anand_%282016%29.jpeg/500px-Viswanathan_Anand_%282016%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Viswanathan_Anand_(2016).jpeg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Wolfgang Jekel",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

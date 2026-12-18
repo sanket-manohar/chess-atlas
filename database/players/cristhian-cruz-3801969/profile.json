@@ -1,0 +1,32 @@
+{
+  "fide_id": "3801969",
+  "name": "Cristhian Cruz",
+  "fide_name": "Cruz, Cristhian",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2445,
+  "rank": 905,
+  "birth_year": 1992,
+  "fide_profile_url": "https://ratings.fide.com/profile/3801969",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.08.02)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.08.02)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q11691651",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cristhian_Cruz_S%C3%A1nchez",
+  "country": "Peru",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Cristhian_Cruz_2010.jpg/500px-Cristhian_Cruz_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cristhian_Cruz_2010.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

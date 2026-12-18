@@ -1,0 +1,32 @@
+{
+  "fide_id": "4000013",
+  "name": "Alberto David",
+  "fide_name": "David, Alberto",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2454,
+  "rank": 823,
+  "birth_year": 1970,
+  "fide_profile_url": "https://ratings.fide.com/profile/4000013",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.04)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.04)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q964846",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alberto_David",
+  "country": "Italy",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/David_rd6_4thEUIO.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:David_rd6_4thEUIO.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Brittle heaven",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

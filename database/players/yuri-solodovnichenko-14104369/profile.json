@@ -1,0 +1,32 @@
+{
+  "fide_id": "14104369",
+  "name": "Yuri Solodovnichenko",
+  "fide_name": "Solodovnichenko, Yuri",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2500,
+  "rank": 514,
+  "birth_year": 1978,
+  "fide_profile_url": "https://ratings.fide.com/profile/14104369",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4428181",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yuri_Solodovnichenko",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Youri_Solodovnitchenko_8.jpg/500px-Youri_Solodovnitchenko_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Youri_Solodovnitchenko_8.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ChalonsEchecs 2026",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

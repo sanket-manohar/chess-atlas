@@ -1,0 +1,32 @@
+{
+  "fide_id": "1113100",
+  "name": "Michal Krasenkow",
+  "fide_name": "Krasenkow, Michal",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2503,
+  "rank": 495,
+  "birth_year": 1963,
+  "fide_profile_url": "https://ratings.fide.com/profile/1113100",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.29)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.29)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q961090",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Micha%C5%82_Krasenkow",
+  "country": "Poland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2021-Michal-Krasenkow.JPG/500px-2021-Michal-Krasenkow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2021-Michal-Krasenkow.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

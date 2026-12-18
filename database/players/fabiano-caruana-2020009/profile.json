@@ -1,0 +1,32 @@
+{
+  "fide_id": "2020009",
+  "name": "Fabiano Caruana",
+  "fide_name": "Caruana, Fabiano",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2783,
+  "rank": 3,
+  "birth_year": 1992,
+  "fide_profile_url": "https://ratings.fide.com/profile/2020009",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q367277",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fabiano_Caruana",
+  "country": "United States",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Fabiano_Caruana_in_2025.jpg/500px-Fabiano_Caruana_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fabiano_Caruana_in_2025.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "3503240",
+  "name": "Leinier Dominguez Perez",
+  "fide_name": "Dominguez Perez, Leinier",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2657,
+  "rank": 59,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/3503240",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.13)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.13)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q506421",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Leinier_Dom%C3%ADnguez",
+  "country": "Cuba",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/LeinierDominguez12.jpg/500px-LeinierDominguez12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:LeinierDominguez12.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

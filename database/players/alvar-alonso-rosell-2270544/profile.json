@@ -1,0 +1,32 @@
+{
+  "fide_id": "2270544",
+  "name": "Alvar Alonso Rosell",
+  "fide_name": "Alonso Rosell, Alvar",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2564,
+  "rank": 223,
+  "birth_year": 1992,
+  "fide_profile_url": "https://ratings.fide.com/profile/2270544",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q5692687",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alvar_Alonso_Rosell",
+  "country": "Spain",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Alvar_Alonso_Rosell_2012.jpg/500px-Alvar_Alonso_Rosell_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alvar_Alonso_Rosell_2012.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra from Andorra",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

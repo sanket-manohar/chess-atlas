@@ -1,0 +1,32 @@
+{
+  "fide_id": "5029465",
+  "name": "Santosh Gujrathi Vidit",
+  "fide_name": "Vidit, Santosh Gujrathi",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2697,
+  "rank": 35,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/5029465",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.09.24)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.09.24)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q15614436",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vidit_Gujrathi",
+  "country": "India",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Vidit_Gujrathi_in_2024_%28cropped%29.jpg/500px-Vidit_Gujrathi_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vidit_Gujrathi_in_2024_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

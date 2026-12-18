@@ -1,0 +1,32 @@
+{
+  "fide_id": "14204223",
+  "name": "Shamsiddin Vokhidov",
+  "fide_name": "Vokhidov, Shamsiddin",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2627,
+  "rank": 98,
+  "birth_year": 2002,
+  "fide_profile_url": "https://ratings.fide.com/profile/14204223",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.03)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.03)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27533974",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Shamsiddin_Vokhidov",
+  "country": "Uzbekistan",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ShamsiddinVokhidov23.jpg/500px-ShamsiddinVokhidov23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ShamsiddinVokhidov23.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

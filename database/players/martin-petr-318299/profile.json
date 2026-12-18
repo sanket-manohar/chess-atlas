@@ -1,0 +1,32 @@
+{
+  "fide_id": "318299",
+  "name": "Martin Petr",
+  "fide_name": "Petr, Martin",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2470,
+  "rank": 705,
+  "birth_year": 1988,
+  "fide_profile_url": "https://ratings.fide.com/profile/318299",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.01)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q11770701",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Petr",
+  "country": "Czech Republic",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Martin_Petr_2010.JPG/500px-Martin_Petr_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Martin_Petr_2010.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Wind87",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

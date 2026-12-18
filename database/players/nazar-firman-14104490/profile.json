@@ -1,0 +1,32 @@
+{
+  "fide_id": "14104490",
+  "name": "Nazar Firman",
+  "fide_name": "Firman, Nazar",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2458,
+  "rank": 794,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/14104490",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.04.06)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.04.06)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1965564",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nazar_Firman",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Nazar_Firman.jpg/500px-Nazar_Firman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nazar_Firman.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

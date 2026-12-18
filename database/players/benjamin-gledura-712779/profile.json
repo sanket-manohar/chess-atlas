@@ -1,0 +1,32 @@
+{
+  "fide_id": "712779",
+  "name": "Benjamin Gledura",
+  "fide_name": "Gledura, Benjamin",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2622,
+  "rank": 107,
+  "birth_year": 1999,
+  "fide_profile_url": "https://ratings.fide.com/profile/712779",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q22570141",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Benj%C3%A1min_Gledura",
+  "country": "Hungary",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Gledura%2CBenjamin_2016_Karlsruhe.jpeg/500px-Gledura%2CBenjamin_2016_Karlsruhe.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gledura,Benjamin_2016_Karlsruhe.jpeg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

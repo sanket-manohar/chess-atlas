@@ -1,0 +1,32 @@
+{
+  "fide_id": "4135229",
+  "name": "Pavel Anisimov",
+  "fide_name": "Anisimov, Pavel",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2506,
+  "rank": 477,
+  "birth_year": 1986,
+  "fide_profile_url": "https://ratings.fide.com/profile/4135229",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.05.09)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.05.09)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27523064",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pavel_Anisimov_(chess_player)",
+  "country": "Montenegro",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/PaulfromSPb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:PaulfromSPb.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Arina.Anis",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

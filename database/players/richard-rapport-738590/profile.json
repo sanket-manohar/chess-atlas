@@ -1,0 +1,32 @@
+{
+  "fide_id": "738590",
+  "name": "Richard Rapport",
+  "fide_name": "Rapport, Richard",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2718,
+  "rank": 23,
+  "birth_year": 1996,
+  "fide_profile_url": "https://ratings.fide.com/profile/738590",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.19)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q945565",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rich%C3%A1rd_Rapport",
+  "country": "Romania",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Richard_Rapport.jpg/500px-Richard_Rapport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Richard_Rapport.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Frans Peeters",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

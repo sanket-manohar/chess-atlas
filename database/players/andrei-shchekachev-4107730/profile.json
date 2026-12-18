@@ -1,0 +1,32 @@
+{
+  "fide_id": "4107730",
+  "name": "Andrei Shchekachev",
+  "fide_name": "Shchekachev, Andrei",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2472,
+  "rank": 696,
+  "birth_year": 1972,
+  "fide_profile_url": "https://ratings.fide.com/profile/4107730",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.06.14)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.06.14)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4528568",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Andrei_Shchekachev",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Andrei_Shchekachev_World_Rapid_Chess_Championship.jpg_02.JPG/500px-Andrei_Shchekachev_World_Rapid_Chess_Championship.jpg_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Andrei_Shchekachev_World_Rapid_Chess_Championship.jpg_02.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Regani",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

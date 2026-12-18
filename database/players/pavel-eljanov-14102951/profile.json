@@ -1,0 +1,32 @@
+{
+  "fide_id": "14102951",
+  "name": "Pavel Eljanov",
+  "fide_name": "Eljanov, Pavel",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2665,
+  "rank": 50,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/14102951",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q361454",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pavel_Eljanov",
+  "country": "Ukraine",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Pavel_Eljanov_2017_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pavel_Eljanov_2017_(crop).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Etery Kublashvili",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

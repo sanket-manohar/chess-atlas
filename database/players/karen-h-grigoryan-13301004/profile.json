@@ -1,0 +1,32 @@
+{
+  "fide_id": "13301004",
+  "name": "Karen H. Grigoryan",
+  "fide_name": "Grigoryan, Karen H.",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2475,
+  "rank": 665,
+  "birth_year": 1995,
+  "fide_profile_url": "https://ratings.fide.com/profile/13301004",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.01.21)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.01.21)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q14920221",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Karen_H._Grigoryan",
+  "country": "Armenia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Karen_Grigoryan_2012.jpg/500px-Karen_Grigoryan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Karen_Grigoryan_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

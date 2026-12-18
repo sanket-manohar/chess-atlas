@@ -1,0 +1,32 @@
+{
+  "fide_id": "642274",
+  "name": "Adrien Demuth",
+  "fide_name": "Demuth, Adrien",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2513,
+  "rank": 436,
+  "birth_year": 1991,
+  "fide_profile_url": "https://ratings.fide.com/profile/642274",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.11)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.11)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q19614700",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Adrien_Demuth",
+  "country": "Switzerland",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Adrien_Demuth_2014.jpg/500px-Adrien_Demuth_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Adrien_Demuth_2014.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra from Andorra",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

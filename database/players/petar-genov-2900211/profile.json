@@ -1,0 +1,32 @@
+{
+  "fide_id": "2900211",
+  "name": "Petar Genov",
+  "fide_name": "Genov, Petar",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2445,
+  "rank": 908,
+  "birth_year": 1970,
+  "fide_profile_url": "https://ratings.fide.com/profile/2900211",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.07.05)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.07.05)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q2607838",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Petar_Genov",
+  "country": "Bulgaria",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/PetarGenovenOpenGwengamp2013.jpg/500px-PetarGenovenOpenGwengamp2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:PetarGenovenOpenGwengamp2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Kadbzh",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

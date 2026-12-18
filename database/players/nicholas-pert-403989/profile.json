@@ -1,0 +1,32 @@
+{
+  "fide_id": "403989",
+  "name": "Nicholas Pert",
+  "fide_name": "Pert, Nicholas",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2504,
+  "rank": 488,
+  "birth_year": 1981,
+  "fide_profile_url": "https://ratings.fide.com/profile/403989",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.05.04)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.05.04)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4359259",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nicholas_Pert",
+  "country": "England",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Nickpert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nickpert.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Goldmanuk at English Wikipedia",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

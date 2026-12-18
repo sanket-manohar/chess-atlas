@@ -1,0 +1,32 @@
+{
+  "fide_id": "14100037",
+  "name": "Igor Novikov",
+  "fide_name": "Novikov, Igor",
+  "federation": null,
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2477,
+  "rank": 661,
+  "birth_year": 1962,
+  "fide_profile_url": "https://ratings.fide.com/profile/14100037",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.04.28)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.04.28)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1950207",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Igor_Novikov_(chess_player)",
+  "country": "Soviet Union",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Igor_Novikov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Igor_Novikov.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Jaapvanderkooij at Dutch Wikipedia",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

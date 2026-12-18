@@ -1,0 +1,31 @@
+{
+  "fide_id": "1502778",
+  "name": "Geir Sune Tallaksen Ostmoe",
+  "fide_name": "Ostmoe, Geir Sune Tallaksen",
+  "federation": null,
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2488,
+  "rank": 583,
+  "birth_year": 1985,
+  "fide_profile_url": "https://ratings.fide.com/profile/1502778",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+  "sources": [
+    "FIDE rating recorded in broadcast games (latest 2026.10.31)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q11971728",
+  "country": "Norway",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Geir_Sune_Tallaksen_%C3%98stmoe_2009.jpg/500px-Geir_Sune_Tallaksen_%C3%98stmoe_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Geir_Sune_Tallaksen_%C3%98stmoe_2009.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Egil Arne",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}
