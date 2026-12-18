@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q630491",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Yuri_Gonz%C3%A1lez_Vidal",
-  "country": "Cuba",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Yuri_Gonzalez_%28CUB%29_%28cropped%29.jpg/500px-Yuri_Gonzalez_%28CUB%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Yuri_Gonzalez_(CUB)_(cropped).jpg",
@@ -28,5 +25,8 @@
     "artist": "Federació d'Escacs Valls d'Andorra",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q630491",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yuri_Gonz%C3%A1lez_Vidal",
+  "photo_checked": "2026-12-18",
+  "country": "Cuba"
 }

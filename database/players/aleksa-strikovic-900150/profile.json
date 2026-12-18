@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4444009",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Aleksa_Strikovi%C4%87",
-  "country": "Serbia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Aleksa_Strikovic.jpg/500px-Aleksa_Strikovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Aleksa_Strikovic.jpg",
@@ -28,5 +25,8 @@
     "artist": "Federació d'Escacs Valls d'Andorra",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4444009",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aleksa_Strikovi%C4%87",
+  "photo_checked": "2026-12-18",
+  "country": "Serbia"
 }

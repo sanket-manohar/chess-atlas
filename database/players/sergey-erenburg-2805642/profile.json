@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2512515",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergey_Erenburg",
-  "country": "Israel",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sergey_Erenburg_2009_%28cropped%29.jpg/500px-Sergey_Erenburg_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Sergey_Erenburg_2009_(cropped).jpg",
@@ -28,5 +25,8 @@
     "artist": "Luciana Morales from Texas, United States",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q2512515",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergey_Erenburg",
+  "photo_checked": "2026-12-18",
+  "country": "United States"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q710938",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergei_Tiviakov",
-  "country": "Netherlands",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tiviakov%2CSergei_2011_Bad_W%C3%B6rishofen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Tiviakov,Sergei_2011_Bad_W%C3%B6rishofen.jpg",
@@ -28,5 +25,7 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q710938",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergei_Tiviakov",
   "photo_checked": "2026-12-18"
 }

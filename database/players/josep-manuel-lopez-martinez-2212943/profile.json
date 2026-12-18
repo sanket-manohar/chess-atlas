@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q3824526",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Josep_Manuel_L%C3%B3pez_Mart%C3%ADnez",
-  "country": "Spain",
   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Josep_Manuel_Lopez_Martinez_2019_Karlsruhe.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Josep_Manuel_Lopez_Martinez_2019_Karlsruhe.jpeg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "GFHund",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Josep_Manuel_Lopez_Martinez.jpg/500px-Josep_Manuel_Lopez_Martinez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Josep_Manuel_Lopez_Martinez.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q3824526",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Josep_Manuel_L%C3%B3pez_Mart%C3%ADnez",
+  "photo_checked": "2026-12-18",
+  "country": "Spain"
 }

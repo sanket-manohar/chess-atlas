@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q255044",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
-  "country": "India",
   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Koneru_Humpy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Koneru_Humpy.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/HumpyKoneru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HumpyKoneru.jpg",
     "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "Frederic Friedel at English Wikipedia",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Seshudak",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q255044",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
+  "photo_checked": "2026-12-18",
+  "country": "India"
 }

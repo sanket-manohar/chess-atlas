@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27597944",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Polina_Shuvalova",
-  "country": "Russia",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Polina_Shuvalova_Satka_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Polina_Shuvalova_Satka_2018.jpg",
@@ -28,5 +25,8 @@
     "artist": "Etery Kublashvili",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27597944",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Polina_Shuvalova",
+  "photo_checked": "2026-12-18",
+  "country": "Russia"
 }

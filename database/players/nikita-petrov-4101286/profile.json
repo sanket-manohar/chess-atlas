@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27529873",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Nikita_Petrov_(chess_player)",
-  "country": "Montenegro",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/NikitaPetrov16.jpg/500px-NikitaPetrov16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:NikitaPetrov16.jpg",
@@ -28,5 +25,8 @@
     "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27529873",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nikita_Petrov_(chess_player)",
+  "photo_checked": "2026-12-18",
+  "country": "Montenegro"
 }

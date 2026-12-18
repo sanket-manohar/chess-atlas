@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1347365",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Timur_Gareyev",
-  "country": "Uzbekistan",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Timur_Gareev_2009.jpg/500px-Timur_Gareev_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Timur_Gareev_2009.jpg",
@@ -28,5 +25,7 @@
     "artist": "Luciana Morales from Texas, United States",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q1347365",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Timur_Gareyev",
   "photo_checked": "2026-12-18"
 }

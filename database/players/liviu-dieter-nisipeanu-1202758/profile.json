@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q550688",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Liviu-Dieter_Nisipeanu",
-  "country": "Romania",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Nisipeanu%2CLiviu-Dieter_2016_Dortmund.jpeg/500px-Nisipeanu%2CLiviu-Dieter_2016_Dortmund.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Nisipeanu,Liviu-Dieter_2016_Dortmund.jpeg",
@@ -28,5 +25,8 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q550688",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Liviu-Dieter_Nisipeanu",
+  "photo_checked": "2026-12-18",
+  "country": "Romania"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q47543935",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Mamikon_Gharibyan",
-  "country": "Armenia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/GM_Mamikon_Gharibyan_003.jpg/500px-GM_Mamikon_Gharibyan_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:GM_Mamikon_Gharibyan_003.jpg",
@@ -28,5 +25,8 @@
     "artist": "23artashes",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q47543935",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mamikon_Gharibyan",
+  "photo_checked": "2026-12-18",
+  "country": "Armenia"
 }

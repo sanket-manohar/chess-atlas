@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q65465198",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Nico_Zwirs",
-  "country": "Netherlands",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/NicoZwirs2018.jpg/500px-NicoZwirs2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:NicoZwirs2018.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frans Peeters",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q65465198",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nico_Zwirs",
+  "photo_checked": "2026-12-18",
+  "country": "Netherlands"
 }

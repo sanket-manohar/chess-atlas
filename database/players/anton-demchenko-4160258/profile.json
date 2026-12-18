@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4157722",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Anton_Demchenko",
-  "country": "Slovenia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Anton_Demchenko_2024_09_20_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_%2897_of_155%29.jpg/500px-Anton_Demchenko_2024_09_20_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_%2897_of_155%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Anton_Demchenko_2024_09_20_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_(97_of_155).jpg",
@@ -28,5 +25,8 @@
     "artist": "Luka Rifelj (https://www.facebook.com/luka567/?locale=sl_SI)",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4157722",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anton_Demchenko",
+  "photo_checked": "2026-12-18",
+  "country": "Slovenia"
 }

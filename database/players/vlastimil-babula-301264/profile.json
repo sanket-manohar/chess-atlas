@@ -17,16 +17,15 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1382022",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Vlastimil_Babula",
-  "country": "Czech Republic",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Vlastimil_Babula_2011.JPG/500px-Vlastimil_Babula_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Vlastimil_Babula_2011.JPG",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Wind87",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Vlastimil_Babula.jpg/500px-Vlastimil_Babula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vlastimil_Babula.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q1382022",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vlastimil_Babula",
   "photo_checked": "2026-12-18"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27533831",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Velten",
-  "country": "France",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Velten_1003779.jpg/500px-Velten_1003779.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Velten_1003779.jpg",
@@ -28,5 +25,8 @@
     "artist": "G.Garitan",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27533831",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Velten",
+  "photo_checked": "2026-12-18",
+  "country": "France"
 }

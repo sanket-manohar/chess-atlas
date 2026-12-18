@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q88468358",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Tanitoluwa_Adewumi",
-  "country": "United States",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Tanitoluwa_%E2%80%9CTani%E2%80%9D_Adewumi_receiving_Tribeca_Disruptive_Innovation_award.jpg/500px-Tanitoluwa_%E2%80%9CTani%E2%80%9D_Adewumi_receiving_Tribeca_Disruptive_Innovation_award.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Tanitoluwa_%E2%80%9CTani%E2%80%9D_Adewumi_receiving_Tribeca_Disruptive_Innovation_award.jpg",
@@ -28,5 +25,8 @@
     "artist": "Tribeca Disruptive Innovation",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q88468358",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tanitoluwa_Adewumi",
+  "photo_checked": "2026-12-18",
+  "country": "United States"
 }

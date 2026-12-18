@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q16272457",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Mikhail_Antipov",
-  "country": "FIDE",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mikhail_Antipov_2012.jpg/500px-Mikhail_Antipov_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Mikhail_Antipov_2012.jpg",
@@ -28,5 +25,7 @@
     "artist": "Andreas Kontokanis from Piraeus, Greece",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q16272457",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mikhail_Antipov",
   "photo_checked": "2026-12-18"
 }

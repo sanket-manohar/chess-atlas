@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q337223",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Hikaru_Nakamura",
-  "country": "United States",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hikaru_Nakamura_%282016%29_crop.jpg/500px-Hikaru_Nakamura_%282016%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Hikaru_Nakamura_(2016)_crop.jpg",
@@ -28,5 +25,8 @@
     "artist": "Andreas Kontokanis from Piraeus, Greece - photo\nDS28 - crop.",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q337223",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hikaru_Nakamura",
+  "photo_checked": "2026-12-18",
+  "country": "United States"
 }

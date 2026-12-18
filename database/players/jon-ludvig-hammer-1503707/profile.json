@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1152824",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jon_Ludvig_Hammer",
-  "country": "Norway",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/JonLudvigHammer11.jpg/500px-JonLudvigHammer11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:JonLudvigHammer11.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/JLHammer11.jpg/500px-JLHammer11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JLHammer11.jpg",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1152824",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jon_Ludvig_Hammer",
+  "photo_checked": "2026-12-18",
+  "country": "Norway"
 }

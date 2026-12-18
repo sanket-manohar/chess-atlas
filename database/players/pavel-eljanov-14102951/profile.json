@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q361454",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Pavel_Eljanov",
-  "country": "Ukraine",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Pavel_Eljanov_2017_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Pavel_Eljanov_2017_(crop).jpg",
@@ -28,5 +25,8 @@
     "artist": "Etery Kublashvili",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q361454",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pavel_Eljanov",
+  "photo_checked": "2026-12-18",
+  "country": "Ukraine"
 }

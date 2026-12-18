@@ -1,8 +1,8 @@
-Last update: 2026-12-18T01:52Z (run 50203910230)
+Last update: 2026-12-18T02:05Z (run 50205291781)
 149 opening families, 3865 variations
 ## Players (FIDE rating list)
 Downloading FIDE rating list: https://ratings.fide.com/download/standard_rating_list_xml.zip
-FIDE list unavailable (giving up on https://ratings.fide.com/download/standard_rating_list_xml.zip: HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /download/standard_rating_list_xml.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7f5488f8f470>, 'Connection to ratings.fide.com timed out. (connect timeout=90)'))).
+FIDE list unavailable (giving up on https://ratings.fide.com/download/standard_rating_list_xml.zip: HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /download/standard_rating_list_xml.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7f3d979038f0>, 'Connection to ratings.fide.com timed out. (connect timeout=90)'))).
 Building the player list from Lichess broadcasts: 2025-12 .. 2026-11
   2025-12: 35892 games, 9022 players so far
   2026-01: 25362 games, 15859 players so far

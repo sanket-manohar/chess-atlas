@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q312267",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Shakhriyar_Mamedyarov",
-  "country": "Azerbaijan",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%C5%9E%C9%99hriyar_M%C9%99mm%C9%99dyarov_2018_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:%C5%9E%C9%99hriyar_M%C9%99mm%C9%99dyarov_2018_(crop).jpg",
@@ -28,5 +25,8 @@
     "artist": "Etery Kublashvili",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q312267",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Shakhriyar_Mamedyarov",
+  "photo_checked": "2026-12-18",
+  "country": "Azerbaijan"
 }

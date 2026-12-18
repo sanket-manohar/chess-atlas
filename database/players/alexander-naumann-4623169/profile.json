@@ -17,8 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q91571",
-  "country": "Germany",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/AlexanderNaumann11.jpg/500px-AlexanderNaumann11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:AlexanderNaumann11.jpg",
@@ -27,5 +25,7 @@
     "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q91571",
+  "photo_checked": "2026-12-18",
+  "country": "Germany"
 }

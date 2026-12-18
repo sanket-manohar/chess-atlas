@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q388220",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Nijat_Abasov",
-  "country": "Azerbaijan",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nijat_Abasov_at_the_46th_FIDE_Chess_Olympiad.jpg/500px-Nijat_Abasov_at_the_46th_FIDE_Chess_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Nijat_Abasov_at_the_46th_FIDE_Chess_Olympiad.jpg",
@@ -28,5 +25,8 @@
     "artist": "TheBoburshokh",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q388220",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nijat_Abasov",
+  "photo_checked": "2026-12-18",
+  "country": "Azerbaijan"
 }

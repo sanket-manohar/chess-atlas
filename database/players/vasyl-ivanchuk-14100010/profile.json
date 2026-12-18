@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q208229",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Vasyl_Ivanchuk",
-  "country": "Ukraine",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Vasyl_Ivanchuk%2C_January_2018.jpg/500px-Vasyl_Ivanchuk%2C_January_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Vasyl_Ivanchuk,_January_2018.jpg",
@@ -28,5 +25,7 @@
     "artist": "GibChess",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q208229",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vasyl_Ivanchuk",
   "photo_checked": "2026-12-18"
 }

@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4428181",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Yuri_Solodovnichenko",
-  "country": "Ukraine",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Youri_Solodovnitchenko_8.jpg/500px-Youri_Solodovnitchenko_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Youri_Solodovnitchenko_8.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "ChalonsEchecs 2026",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Yuri_Solodovnichenko_2006.jpg/500px-Yuri_Solodovnichenko_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yuri_Solodovnichenko_2006.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Tomasz Tokarski, Poland",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4428181",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yuri_Solodovnichenko",
+  "photo_checked": "2026-12-18",
+  "country": "Ukraine"
 }

@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1347335",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Michele_Godena",
-  "country": "Italy",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/MGodena.jpg/500px-MGodena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:MGodena.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "karpidis from Piraeus, Greece",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Godena_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Godena_2006.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Gab.prGiuseppe Gabelli",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1347335",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Michele_Godena",
+  "photo_checked": "2026-12-18",
+  "country": "Italy"
 }

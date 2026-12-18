@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q506493",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Mikhail_Gurevich_(chess_player)",
-  "country": "Belgium",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Michail_Gurevich.jpg/500px-Michail_Gurevich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Michail_Gurevich.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gurewitsch_michail_20081120_olympiade_dresden.jpg/500px-Gurewitsch_michail_20081120_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gurewitsch_michail_20081120_olympiade_dresden.jpg",
     "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "No machine-readable author provided. Stefan64 assumed (based on copyright claims).",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Frank Hoppe",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q506493",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mikhail_Gurevich_(chess_player)",
+  "photo_checked": "2026-12-18",
+  "country": "Belgium"
 }

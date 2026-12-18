@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4397154",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Evgeny_Romanov_(chess_player)",
-  "country": "North Macedonia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Romanov%2CEvgeny_2016_Baden-Baden.jpeg/500px-Romanov%2CEvgeny_2016_Baden-Baden.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Romanov,Evgeny_2016_Baden-Baden.jpeg",
@@ -28,5 +25,8 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4397154",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Evgeny_Romanov_(chess_player)",
+  "photo_checked": "2026-12-18",
+  "country": "North Macedonia"
 }

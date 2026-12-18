@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27526807",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/%C3%81d%C3%A1m_Koz%C3%A1k",
-  "country": "Hungary",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kozak%2CAdam_2019_Radenci.jpg/500px-Kozak%2CAdam_2019_Radenci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Kozak,Adam_2019_Radenci.jpg",
@@ -28,5 +25,8 @@
     "artist": "MBIHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27526807",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/%C3%81d%C3%A1m_Koz%C3%A1k",
+  "photo_checked": "2026-12-18",
+  "country": "Hungary"
 }

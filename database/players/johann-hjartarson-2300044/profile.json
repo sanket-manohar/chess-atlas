@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q923807",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/J%C3%B3hann_Hjartarson",
-  "country": "Iceland",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hjartarson_johan_20100521_berlin_4.jpg/500px-Hjartarson_johan_20100521_berlin_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Hjartarson_johan_20100521_berlin_4.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frank Hoppe",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q923807",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/J%C3%B3hann_Hjartarson",
+  "photo_checked": "2026-12-18",
+  "country": "Iceland"
 }

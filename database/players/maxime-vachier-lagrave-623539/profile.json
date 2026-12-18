@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q256923",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Maxime_Vachier-Lagrave",
-  "country": "France",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Maxime_Vachier-Lagrave_au_tournoi_des_candidats_%28cropped%29.jpg/500px-Maxime_Vachier-Lagrave_au_tournoi_des_candidats_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Maxime_Vachier-Lagrave_au_tournoi_des_candidats_(cropped).jpg",
@@ -28,5 +25,8 @@
     "artist": "Lennart Ootes",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q256923",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maxime_Vachier-Lagrave",
+  "photo_checked": "2026-12-18",
+  "country": "France"
 }

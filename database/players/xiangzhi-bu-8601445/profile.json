@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q470788",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Bu_Xiangzhi",
-  "country": "People's Republic of China",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bu_Xiangzhi_Mtel_Masters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Bu_Xiangzhi_Mtel_Masters.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frank Bettany",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q470788",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bu_Xiangzhi",
+  "photo_checked": "2026-12-18",
+  "country": "China"
 }

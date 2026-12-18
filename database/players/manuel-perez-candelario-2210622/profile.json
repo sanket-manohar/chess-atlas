@@ -17,8 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q9028061",
-  "country": "Spain",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Manuel_Perez_Candelario_2009.jpg/500px-Manuel_Perez_Candelario_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Manuel_Perez_Candelario_2009.jpg",
@@ -27,5 +25,7 @@
     "artist": "CLUB DE AJEDREZ LINEX-MAGIC from MÉRIDA, ESPAÑA",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q9028061",
+  "photo_checked": "2026-12-18",
+  "country": "Spain"
 }

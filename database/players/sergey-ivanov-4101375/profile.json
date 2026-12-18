@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2272920",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergey_Ivanov_(chess_player)",
-  "country": "Soviet Union",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sergey_Ivanov_Rilton_Cup_2009.jpg/500px-Sergey_Ivanov_Rilton_Cup_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Sergey_Ivanov_Rilton_Cup_2009.jpg",
@@ -28,5 +25,7 @@
     "artist": "Paweł Grochowalski",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q2272920",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergey_Ivanov_(chess_player)",
   "photo_checked": "2026-12-18"
 }

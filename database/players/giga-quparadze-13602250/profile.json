@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27530221",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Giga_Quparadze",
-  "country": "Georgia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/GM_Giga_Quparadze_%D4%B1%D4%B9_01.jpg/500px-GM_Giga_Quparadze_%D4%B1%D4%B9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:GM_Giga_Quparadze_%D4%B1%D4%B9_01.jpg",
@@ -28,5 +25,8 @@
     "artist": "23artashes",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27530221",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Giga_Quparadze",
+  "photo_checked": "2026-12-18",
+  "country": "Georgia"
 }

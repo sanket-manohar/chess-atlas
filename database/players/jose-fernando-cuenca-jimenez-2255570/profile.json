@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q5939119",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Pepe_Cuenca",
-  "country": "Spain",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/JoseCuenca.jpg/500px-JoseCuenca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:JoseCuenca.jpg",
@@ -28,5 +25,8 @@
     "artist": "No machine-readable author provided. Gmbs~commonswiki assumed (based on copyright claims).",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q5939119",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pepe_Cuenca",
+  "photo_checked": "2026-12-18",
+  "country": "Spain"
 }

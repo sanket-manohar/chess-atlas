@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1625928",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Konstantine_Shanava",
-  "country": "Georgia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Shanava%2CKonstantine_2012_Deizisau.jpg/500px-Shanava%2CKonstantine_2012_Deizisau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Shanava,Konstantine_2012_Deizisau.jpg",
@@ -28,5 +25,8 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1625928",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Konstantine_Shanava",
+  "photo_checked": "2026-12-18",
+  "country": "Georgia"
 }

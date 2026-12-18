@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2111035",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_Tr%C6%B0%E1%BB%9Dng_S%C6%A1n",
-  "country": "Vietnam",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Nguyen_Ngoc_Truong_Son_in_HDBank_2016.jpg/500px-Nguyen_Ngoc_Truong_Son_in_HDBank_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Nguyen_Ngoc_Truong_Son_in_HDBank_2016.jpg",
@@ -28,5 +25,8 @@
     "artist": "Phùng Đức Anh",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q2111035",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_Tr%C6%B0%E1%BB%9Dng_S%C6%A1n",
+  "photo_checked": "2026-12-18",
+  "country": "Vietnam"
 }

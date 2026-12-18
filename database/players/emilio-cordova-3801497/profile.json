@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q357092",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Emilio_C%C3%B3rdova",
-  "country": "Peru",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Emilio_Cordova_a_l%27Obert_de_Figueres_de_2016.jpg/500px-Emilio_Cordova_a_l%27Obert_de_Figueres_de_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Emilio_Cordova_a_l%27Obert_de_Figueres_de_2016.jpg",
@@ -28,5 +25,8 @@
     "artist": "Picapedres",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q357092",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Emilio_C%C3%B3rdova",
+  "photo_checked": "2026-12-18",
+  "country": "Peru"
 }

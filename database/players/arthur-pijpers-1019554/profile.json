@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27529916",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Pijpers",
-  "country": "Netherlands",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Arthur_Pijpers_Amsterdam_Chess_Open_2023.jpg/500px-Arthur_Pijpers_Amsterdam_Chess_Open_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Arthur_Pijpers_Amsterdam_Chess_Open_2023.jpg",
@@ -28,5 +25,8 @@
     "artist": "Martin Blom, Amsterdam Chess Open",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27529916",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Arthur_Pijpers",
+  "photo_checked": "2026-12-18",
+  "country": "Netherlands"
 }

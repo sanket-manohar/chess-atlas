@@ -17,8 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4336614",
-  "country": "Russia",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Orlov%2CAndrey_2012_Dortmund_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Orlov,Andrey_2012_Dortmund_(cropped).jpg",
@@ -27,5 +25,7 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4336614",
+  "photo_checked": "2026-12-18",
+  "country": "Russia"
 }

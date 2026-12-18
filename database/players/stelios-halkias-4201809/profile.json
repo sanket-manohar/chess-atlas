@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q3657764",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Stelios_Halkias",
-  "country": "Greece",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/GM_Stelios_Halkias.jpg/500px-GM_Stelios_Halkias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:GM_Stelios_Halkias.jpg",
@@ -28,5 +25,8 @@
     "artist": "Andreas Kontokanis from Piraeus, Greece",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q3657764",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Stelios_Halkias",
+  "photo_checked": "2026-12-18",
+  "country": "Greece"
 }

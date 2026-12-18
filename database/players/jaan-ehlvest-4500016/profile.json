@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q499615",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jaan_Ehlvest",
-  "country": "United States",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Jaan_Ehlvest_by_Ahsoous_20110107.jpg/500px-Jaan_Ehlvest_by_Ahsoous_20110107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jaan_Ehlvest_by_Ahsoous_20110107.jpg",
@@ -28,5 +25,7 @@
     "artist": "Ahsoous",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q499615",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jaan_Ehlvest",
   "photo_checked": "2026-12-18"
 }

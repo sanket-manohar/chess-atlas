@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q72088964",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Raunak_Sadhwani",
-  "country": "India",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Raunak_Saadwani%2C_Chess_Grand-master.jpg/500px-Raunak_Saadwani%2C_Chess_Grand-master.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Raunak_Saadwani,_Chess_Grand-master.jpg",
@@ -28,5 +25,8 @@
     "artist": "Druhin Mukherjee",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q72088964",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Raunak_Sadhwani",
+  "photo_checked": "2026-12-18",
+  "country": "India"
 }

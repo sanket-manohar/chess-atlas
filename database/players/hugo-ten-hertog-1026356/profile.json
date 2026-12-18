@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27533076",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_ten_Hertog",
-  "country": "Netherlands",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/HugotenHertog2016.jpg/500px-HugotenHertog2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:HugotenHertog2016.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frans Peeters",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27533076",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_ten_Hertog",
+  "photo_checked": "2026-12-18",
+  "country": "Netherlands"
 }

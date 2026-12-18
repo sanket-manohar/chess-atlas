@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q735208",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Maxim_Dlugy",
-  "country": "United States",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Dlugy%2C_Maxim.JPG/500px-Dlugy%2C_Maxim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Dlugy,_Maxim.JPG",
@@ -28,5 +25,8 @@
     "artist": "Rodrigo Fernández",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q735208",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maxim_Dlugy",
+  "photo_checked": "2026-12-18",
+  "country": "United States"
 }

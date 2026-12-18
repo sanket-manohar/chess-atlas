@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2605559",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Boris_Chatalbashev",
-  "country": "FIDE",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/BorisChatalbashev.jpg/500px-BorisChatalbashev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:BorisChatalbashev.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "Stefan64",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Boris_Chatalbashev_4383.jpg/500px-Boris_Chatalbashev_4383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Boris_Chatalbashev_4383.jpg",
+    "license": "CC BY-SA 3.0 at",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "artist": "Ailura",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q2605559",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Boris_Chatalbashev",
+  "photo_checked": "2026-12-18",
+  "country": "Denmark"
 }

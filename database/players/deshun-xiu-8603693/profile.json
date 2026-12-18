@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q8044795",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Xiu_Deshun",
-  "country": "People's Republic of China",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Xiu_Deshun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Xiu_Deshun.jpg",
@@ -28,5 +25,8 @@
     "artist": "Kgolp76",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q8044795",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Xiu_Deshun",
+  "photo_checked": "2026-12-18",
+  "country": "China"
 }

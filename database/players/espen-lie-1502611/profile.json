@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4572019",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Espen_Lie",
-  "country": "Norway",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Espen_Lie_NM_Hamar_2007_nr_2.jpg/500px-Espen_Lie_NM_Hamar_2007_nr_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Espen_Lie_NM_Hamar_2007_nr_2.jpg",
@@ -28,5 +25,8 @@
     "artist": "Egil Arne",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4572019",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Espen_Lie",
+  "photo_checked": "2026-12-18",
+  "country": "Norway"
 }

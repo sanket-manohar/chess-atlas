@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q724807",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Sune_Berg_Hansen",
-  "country": "Denmark",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Hansen_sune_berg2_20081025_berlin_bundesliga.jpg/500px-Hansen_sune_berg2_20081025_berlin_bundesliga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Hansen_sune_berg2_20081025_berlin_bundesliga.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frank Hoppe",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q724807",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sune_Berg_Hansen",
+  "photo_checked": "2026-12-18",
+  "country": "Denmark"
 }

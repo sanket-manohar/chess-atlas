@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q12022410",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan_Bern%C3%A1%C5%A1ek",
-  "country": "Czech Republic",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jan_Bernasek_2010.JPG/500px-Jan_Bernasek_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jan_Bernasek_2010.JPG",
@@ -28,5 +25,8 @@
     "artist": "Wind87",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q12022410",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan_Bern%C3%A1%C5%A1ek",
+  "photo_checked": "2026-12-18",
+  "country": "Czech Republic"
 }

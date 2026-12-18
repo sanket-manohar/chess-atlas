@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q730058",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jorge_Cori",
-  "country": "Peru",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jorge-Cori-Olot-2016.jpg/500px-Jorge-Cori-Olot-2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jorge-Cori-Olot-2016.jpg",
@@ -28,5 +25,8 @@
     "artist": "Picapedres",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q730058",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jorge_Cori",
+  "photo_checked": "2026-12-18",
+  "country": "Peru"
 }

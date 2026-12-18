@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1300969",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Ehsan_Ghaem_Maghami",
-  "country": "Iran",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/EhsanGhaemMaghami13.jpg/500px-EhsanGhaemMaghami13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:EhsanGhaemMaghami13.jpg",
@@ -28,5 +25,8 @@
     "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1300969",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ehsan_Ghaem_Maghami",
+  "photo_checked": "2026-12-18",
+  "country": "Iran"
 }

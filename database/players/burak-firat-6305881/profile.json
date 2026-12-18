@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q22826024",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Burak_F%C4%B1rat",
-  "country": "Turkey",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Firat%2CBurak_2018_Karlsruhe.jpg/500px-Firat%2CBurak_2018_Karlsruhe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Firat,Burak_2018_Karlsruhe.jpg",
@@ -28,5 +25,8 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q22826024",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Burak_F%C4%B1rat",
+  "photo_checked": "2026-12-18",
+  "country": "Turkey"
 }

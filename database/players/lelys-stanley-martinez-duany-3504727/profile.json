@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4282583",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Lelys_Stanley_Martinez_Duany",
-  "country": "Cuba",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Martinez_Duany_Lelys_Stanley_Barcelona_2010.jpg/500px-Martinez_Duany_Lelys_Stanley_Barcelona_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Martinez_Duany_Lelys_Stanley_Barcelona_2010.jpg",
@@ -28,5 +25,8 @@
     "artist": "Paweł Grochowalski",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4282583",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lelys_Stanley_Martinez_Duany",
+  "photo_checked": "2026-12-18",
+  "country": "Cuba"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q10860652",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan-Krzysztof_Duda",
-  "country": "Poland",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jan-Krzysztof_Duda_2021_%28cropped%29.jpg/500px-Jan-Krzysztof_Duda_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jan-Krzysztof_Duda_2021_(cropped).jpg",
@@ -28,5 +25,8 @@
     "artist": "Danuta Matloch / Ministerstwo Kultury, Dziedzictwa Narodowego i Sportu",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q10860652",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan-Krzysztof_Duda",
+  "photo_checked": "2026-12-18",
+  "country": "Poland"
 }

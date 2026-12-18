@@ -17,8 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q4199540",
-  "country": "Montenegro",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD.jpg/500px-%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%98%D0%BB%D1%8C%D0%B8%D0%BD.jpg",
@@ -27,5 +25,7 @@
     "artist": "Артем Ильин",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q4199540",
+  "photo_checked": "2026-12-18",
+  "country": "Montenegro"
 }

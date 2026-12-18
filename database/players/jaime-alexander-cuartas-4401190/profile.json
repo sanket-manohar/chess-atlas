@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q11716203",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jaime_Alexander_Cuartas",
-  "country": "Colombia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Cuartas_Jaime_Alexander_Barcelona_2010.jpg/500px-Cuartas_Jaime_Alexander_Barcelona_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Cuartas_Jaime_Alexander_Barcelona_2010.jpg",
@@ -28,5 +25,8 @@
     "artist": "Paweł Grochowalski",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q11716203",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jaime_Alexander_Cuartas",
+  "photo_checked": "2026-12-18",
+  "country": "Colombia"
 }

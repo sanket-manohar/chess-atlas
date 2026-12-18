@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27530277",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Fy_Antenaina_Rakotomaharo",
-  "country": "Madagascar",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rakotomaharo_fy_antenaina_1519899_reims.jpg/500px-Rakotomaharo_fy_antenaina_1519899_reims.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Rakotomaharo_fy_antenaina_1519899_reims.jpg",
@@ -28,5 +25,8 @@
     "artist": "G.Garitan",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27530277",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fy_Antenaina_Rakotomaharo",
+  "photo_checked": "2026-12-18",
+  "country": "Madagascar"
 }

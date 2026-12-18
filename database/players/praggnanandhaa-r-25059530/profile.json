@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q26703041",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/R_Praggnanandhaa",
-  "country": "India",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Praggnanandhaa_in_2025.jpg/500px-Praggnanandhaa_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Praggnanandhaa_in_2025.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frans Peeters",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q26703041",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/R_Praggnanandhaa",
+  "photo_checked": "2026-12-18",
+  "country": "India"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q437865",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Fabien_Libiszewski",
-  "country": "France",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/London_Chess_Classic_2016_Day5-19_%2831872281495%29.jpg/500px-London_Chess_Classic_2016_Day5-19_%2831872281495%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:London_Chess_Classic_2016_Day5-19_(31872281495).jpg",
@@ -28,5 +25,8 @@
     "artist": "Wolfgang Jekel",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q437865",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fabien_Libiszewski",
+  "photo_checked": "2026-12-18",
+  "country": "France"
 }

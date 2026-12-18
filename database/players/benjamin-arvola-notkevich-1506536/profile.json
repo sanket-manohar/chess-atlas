@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q59912429",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Benjamin_Arvola_Notkevich",
-  "country": "Norway",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Notkevich%2C_Benjamin_Arvola_%2824105309571%29.jpg/500px-Notkevich%2C_Benjamin_Arvola_%2824105309571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Notkevich,_Benjamin_Arvola_(24105309571).jpg",
@@ -28,5 +25,8 @@
     "artist": "Marius Fiskum",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q59912429",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Benjamin_Arvola_Notkevich",
+  "photo_checked": "2026-12-18",
+  "country": "Norway"
 }

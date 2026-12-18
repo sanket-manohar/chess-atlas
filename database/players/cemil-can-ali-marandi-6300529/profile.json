@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q21077652",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Cemil_Can_Ali_Marandi",
-  "country": "Turkey",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ali_Marandi%2CCemil_Can_2016_Karlsruhe.jpeg/500px-Ali_Marandi%2CCemil_Can_2016_Karlsruhe.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Ali_Marandi,Cemil_Can_2016_Karlsruhe.jpeg",
@@ -28,5 +25,8 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q21077652",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cemil_Can_Ali_Marandi",
+  "photo_checked": "2026-12-18",
+  "country": "Turkey"
 }

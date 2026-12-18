@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q64220",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Graf",
-  "country": "Germany",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Graf_alexander2_20081024_berlin_lichtenrader_herbst.jpg/500px-Graf_alexander2_20081024_berlin_lichtenrader_herbst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Graf_alexander2_20081024_berlin_lichtenrader_herbst.jpg",
@@ -28,5 +25,7 @@
     "artist": "Frank Hoppe",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q64220",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Graf",
   "photo_checked": "2026-12-18"
 }

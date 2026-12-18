@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q6937282",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Karthikeyan_Murali",
-  "country": "India",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/London_Chess_Classic_2016_Day2-3_%2831563272325%29.jpg/500px-London_Chess_Classic_2016_Day2-3_%2831563272325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:London_Chess_Classic_2016_Day2-3_(31563272325).jpg",
@@ -28,5 +25,8 @@
     "artist": "Wolfgang Jekel",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q6937282",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Karthikeyan_Murali",
+  "photo_checked": "2026-12-18",
+  "country": "India"
 }

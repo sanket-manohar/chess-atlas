@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q743690",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_%C5%A0to%C4%8Dek",
-  "country": "Czech Republic",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jiri_Stocek_2011.jpg/500px-Jiri_Stocek_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jiri_Stocek_2011.jpg",
@@ -28,5 +25,7 @@
     "artist": "Andreas Kontokanis from Piraeus, Greece",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q743690",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_%C5%A0to%C4%8Dek",
   "photo_checked": "2026-12-18"
 }

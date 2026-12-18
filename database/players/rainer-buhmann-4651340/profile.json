@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q96768",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Rainer_Buhmann",
-  "country": "Germany",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Buhmann_rainer_20081119_olympiade_dresden2.jpg/500px-Buhmann_rainer_20081119_olympiade_dresden2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Buhmann_rainer_20081119_olympiade_dresden2.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frank Hoppe",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q96768",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rainer_Buhmann",
+  "photo_checked": "2026-12-18",
+  "country": "Germany"
 }

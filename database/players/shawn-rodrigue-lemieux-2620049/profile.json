@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q71319409",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Shawn_Rodrigue-Lemieux",
-  "country": "Canada",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rodrigue-Lemieux_vs_Nakamura.jpg/500px-Rodrigue-Lemieux_vs_Nakamura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Rodrigue-Lemieux_vs_Nakamura.jpg",
@@ -28,5 +25,8 @@
     "artist": "NyMetsForever",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q71319409",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Shawn_Rodrigue-Lemieux",
+  "photo_checked": "2026-12-18",
+  "country": "Canada"
 }

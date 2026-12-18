@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2355694",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Juan_Carlos_Gonz%C3%A1lez_Zamora",
-  "country": "Cuba",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/GonzalesZamora_JuanCarlos.jpg/500px-GonzalesZamora_JuanCarlos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:GonzalesZamora_JuanCarlos.jpg",
@@ -28,5 +25,8 @@
     "artist": "GMBartek",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q2355694",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Juan_Carlos_Gonz%C3%A1lez_Zamora",
+  "photo_checked": "2026-12-18",
+  "country": "Mexico"
 }

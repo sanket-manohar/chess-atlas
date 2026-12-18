@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q502570",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Andrei_Sokolov_(Russian_chess_player)",
-  "country": "France",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/AndreiSokolov09.jpg/500px-AndreiSokolov09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:AndreiSokolov09.jpg",
@@ -28,5 +25,7 @@
     "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q502570",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Andrei_Sokolov_(Russian_chess_player)",
   "photo_checked": "2026-12-18"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q314531",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Grischuk",
-  "country": "Russia",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Alexander_Grischuk_3%2C_Candidates_Tournament_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Alexander_Grischuk_3,_Candidates_Tournament_2018.jpg",
@@ -28,5 +25,8 @@
     "artist": "Vladimir Barskij",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q314531",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Grischuk",
+  "photo_checked": "2026-12-18",
+  "country": "Russia"
 }

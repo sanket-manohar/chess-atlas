@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27533137",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jesper_S%C3%B8ndergaard_Thybo",
-  "country": "Denmark",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Jesper_Sondergaard_Thybo_at_2019_Andorra_open_02.jpg/500px-Jesper_Sondergaard_Thybo_at_2019_Andorra_open_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jesper_Sondergaard_Thybo_at_2019_Andorra_open_02.jpg",
@@ -28,5 +25,8 @@
     "artist": "Federació d'Escacs Valls d'Andorra",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27533137",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jesper_S%C3%B8ndergaard_Thybo",
+  "photo_checked": "2026-12-18",
+  "country": "Denmark"
 }

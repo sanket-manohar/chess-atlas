@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27523064",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Pavel_Anisimov_(chess_player)",
-  "country": "Montenegro",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/PaulfromSPb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:PaulfromSPb.jpg",
@@ -28,5 +25,8 @@
     "artist": "Arina.Anis",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27523064",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pavel_Anisimov_(chess_player)",
+  "photo_checked": "2026-12-18",
+  "country": "Montenegro"
 }

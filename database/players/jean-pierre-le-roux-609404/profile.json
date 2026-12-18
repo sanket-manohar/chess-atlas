@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q11723676",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jean-Pierre_Le_Roux_(chess_player)",
-  "country": "France",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Jean-Pierre_Le_Roux_2012.jpg/500px-Jean-Pierre_Le_Roux_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Le_Roux_2012.jpg",
@@ -28,5 +25,8 @@
     "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q11723676",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jean-Pierre_Le_Roux_(chess_player)",
+  "photo_checked": "2026-12-18",
+  "country": "France"
 }

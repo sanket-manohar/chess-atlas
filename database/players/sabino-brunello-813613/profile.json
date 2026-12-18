@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q786173",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Sabino_Brunello",
-  "country": "Italy",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Brunello_sabino_20081120_olympiade_dresden.jpg/500px-Brunello_sabino_20081120_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Brunello_sabino_20081120_olympiade_dresden.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frank Hoppe",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q786173",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sabino_Brunello",
+  "photo_checked": "2026-12-18",
+  "country": "Italy"
 }

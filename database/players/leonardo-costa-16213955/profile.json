@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q109381864",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Leonardo_Costa_(chess_player)",
-  "country": "Germany",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Leonardo_Costa_%28M%C3%BCnchener_SC_1836%29.jpg/500px-Leonardo_Costa_%28M%C3%BCnchener_SC_1836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Leonardo_Costa_(M%C3%BCnchener_SC_1836).jpg",
@@ -28,5 +25,8 @@
     "artist": "Peter Eberl, Präsident Bayerischer Schachbund e.V.",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q109381864",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Leonardo_Costa_(chess_player)",
+  "photo_checked": "2026-12-18",
+  "country": "Germany"
 }

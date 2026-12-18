@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q514044",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Alojzije_Jankovi%C4%87",
-  "country": "Croatia",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Alojzije_Jankovi%C4%87_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Alojzije_Jankovi%C4%87_2012.jpg",
@@ -28,5 +25,8 @@
     "artist": "SK Baden/Martin Herndlbauer upload by Steindy (talk) 20:13, 18 January 2013 (UTC)",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q514044",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alojzije_Jankovi%C4%87",
+  "photo_checked": "2026-12-18",
+  "country": "Croatia"
 }

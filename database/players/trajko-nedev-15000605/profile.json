@@ -17,8 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1371501",
-  "country": "Yugoslavia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/GM_Trejko_Nedev.jpg/500px-GM_Trejko_Nedev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:GM_Trejko_Nedev.jpg",
@@ -27,5 +25,6 @@
     "artist": "Andreas Kontokanis from Piraeus, Greece",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q1371501",
   "photo_checked": "2026-12-18"
 }

@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2524265",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Viktor_Erd%C5%91s",
-  "country": "Hungary",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Viktor_Erdos.jpg/500px-Viktor_Erdos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Viktor_Erdos.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Viktor_Erd%C5%91s_2013.jpg/500px-Viktor_Erd%C5%91s_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Viktor_Erd%C5%91s_2013.jpg",
     "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "Stefan64",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q2524265",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Viktor_Erd%C5%91s",
+  "photo_checked": "2026-12-18",
+  "country": "Hungary"
 }

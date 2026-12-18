@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q535460",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Ilya_Smirin",
-  "country": "Israel",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Smirin_Ilia.jpg/500px-Smirin_Ilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Smirin_Ilia.jpg",
@@ -28,5 +25,7 @@
     "artist": "karpidis from Piraeus, Greece",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q535460",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ilya_Smirin",
   "photo_checked": "2026-12-18"
 }

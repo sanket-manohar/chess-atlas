@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q71319435",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan_%C5%A0ubelj",
-  "country": "Slovenia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Jan_%C5%A0ubelj_2024_09_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_%28203_of_316%29.jpg/500px-Jan_%C5%A0ubelj_2024_09_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_%28203_of_316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Jan_%C5%A0ubelj_2024_09_45_Chess_Olympiad_Budapest_photo_by_Luka_Rifelj_(203_of_316).jpg",
@@ -28,5 +25,8 @@
     "artist": "Luka Rifelj (https://www.facebook.com/luka567/?locale=sl_SI)",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q71319435",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jan_%C5%A0ubelj",
+  "photo_checked": "2026-12-18",
+  "country": "Slovenia"
 }

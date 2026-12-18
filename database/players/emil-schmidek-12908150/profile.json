@@ -17,8 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q71318214",
-  "country": "Germany",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Emil_Schmidek_at_the_Berlin_Chess_Championship_2023.jpg/500px-Emil_Schmidek_at_the_Berlin_Chess_Championship_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Emil_Schmidek_at_the_Berlin_Chess_Championship_2023.jpg",
@@ -27,5 +25,7 @@
     "artist": "Paul Meyer-Dunker",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q71318214",
+  "photo_checked": "2026-12-18",
+  "country": "Germany"
 }

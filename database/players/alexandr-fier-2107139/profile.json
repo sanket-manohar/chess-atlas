@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1308965",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexandr_Fier",
-  "country": "Brazil",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Alexandr_Fier_4363.jpg/500px-Alexandr_Fier_4363.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Alexandr_Fier_4363.jpg",
@@ -28,5 +25,8 @@
     "artist": "Ailura",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1308965",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexandr_Fier",
+  "photo_checked": "2026-12-18",
+  "country": "Brazil"
 }

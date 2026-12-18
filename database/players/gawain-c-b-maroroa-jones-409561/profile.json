@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q541729",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Gawain_Maroroa_Jones",
-  "country": "England",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/London_Chess_Classic_2010_Jones_03.jpg/500px-London_Chess_Classic_2010_Jones_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:London_Chess_Classic_2010_Jones_03.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/GawainJones11.jpg/500px-GawainJones11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GawainJones11.jpg",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "Paweł Grochowalski",
+    "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q541729",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gawain_Maroroa_Jones",
+  "photo_checked": "2026-12-18",
+  "country": "England"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1950207",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Igor_Novikov_(chess_player)",
-  "country": "Soviet Union",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Igor_Novikov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Igor_Novikov.jpg",
@@ -28,5 +25,7 @@
     "artist": "Jaapvanderkooij at Dutch Wikipedia",
     "credit_source": "Wikimedia Commons"
   },
+  "wikidata_id": "Q1950207",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Igor_Novikov_(chess_player)",
   "photo_checked": "2026-12-18"
 }

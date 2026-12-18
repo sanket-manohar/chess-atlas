@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1334037",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Eltaj_Safarli",
-  "country": "Azerbaijan",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Eltaj_Safarli_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Eltaj_Safarli_2018.jpg",
@@ -28,5 +25,8 @@
     "artist": "Vladimir Barskij and Etery Kublashvili",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1334037",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Eltaj_Safarli",
+  "photo_checked": "2026-12-18",
+  "country": "Azerbaijan"
 }

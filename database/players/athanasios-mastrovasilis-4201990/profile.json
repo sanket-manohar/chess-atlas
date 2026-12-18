@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q3656900",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Athanasios_Mastrovasilis",
-  "country": "Greece",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AthanasiosMastrovasilis.jpg/500px-AthanasiosMastrovasilis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:AthanasiosMastrovasilis.jpg",
@@ -28,5 +25,8 @@
     "artist": "karpidis from Piraeus, Greece",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q3656900",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Athanasios_Mastrovasilis",
+  "photo_checked": "2026-12-18",
+  "country": "Greece"
 }

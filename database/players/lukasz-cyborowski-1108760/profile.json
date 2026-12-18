@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q345543",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/%C5%81ukasz_Cyborowski",
-  "country": "Poland",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%C5%81ukasz_Cyborowski_in_2021.jpg/500px-%C5%81ukasz_Cyborowski_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Cyborowski_in_2021.jpg",
@@ -28,5 +25,8 @@
     "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q345543",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/%C5%81ukasz_Cyborowski",
+  "photo_checked": "2026-12-18",
+  "country": "Poland"
 }

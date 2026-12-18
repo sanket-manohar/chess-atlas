@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q14469060",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Grzegorz_Nasuta",
-  "country": "Poland",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2021-Grzegorz-Nasuta.JPG/500px-2021-Grzegorz-Nasuta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:2021-Grzegorz-Nasuta.JPG",
@@ -28,5 +25,8 @@
     "artist": "This photo was taken by Krzysztof SzelągAutorem zdjęcia jest Krzysztof SzelągWykorzystując zdjęcie proszę podać jako autora:Krzysztof Szeląg / Wikimedia Commons",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q14469060",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Grzegorz_Nasuta",
+  "photo_checked": "2026-12-18",
+  "country": "Poland"
 }

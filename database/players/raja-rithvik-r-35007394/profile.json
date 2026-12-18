@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q57418584",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Raja_Rithvik_R",
-  "country": "India",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Raja_rithvik_mugshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Raja_rithvik_mugshot.jpg",
@@ -28,5 +25,8 @@
     "artist": "Suneelkumarr",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q57418584",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Raja_Rithvik_R",
+  "photo_checked": "2026-12-18",
+  "country": "India"
 }

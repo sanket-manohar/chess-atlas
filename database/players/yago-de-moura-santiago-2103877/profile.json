@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q10394489",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Yago_De_Moura_Santiago",
-  "country": "Brazil",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/MI_Yago_Santiago_MMA2012_003.jpg/500px-MI_Yago_Santiago_MMA2012_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:MI_Yago_Santiago_MMA2012_003.jpg",
@@ -28,5 +25,8 @@
     "artist": "Roberto Cruz",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q10394489",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yago_De_Moura_Santiago",
+  "photo_checked": "2026-12-18",
+  "country": "Brazil"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q108463265",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Alua_Nurman",
-  "country": "Kazakhstan",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/FIDE_Youth_Olympiad_2023_Board_4_Medallists_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:FIDE_Youth_Olympiad_2023_Board_4_Medallists_(cropped)_2.jpg",
@@ -28,5 +25,8 @@
     "artist": "Frans Peeters",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q108463265",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alua_Nurman",
+  "photo_checked": "2026-12-18",
+  "country": "Kazakhstan"
 }

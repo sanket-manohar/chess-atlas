@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q585320",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Varuzhan_Akobian",
-  "country": "United States",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Varuzhan_Akobian.jpg/500px-Varuzhan_Akobian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Varuzhan_Akobian.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Luciana Morales from Texas, United States",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/VAkobian10.jpg/500px-VAkobian10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:VAkobian10.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q585320",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Varuzhan_Akobian",
+  "photo_checked": "2026-12-18",
+  "country": "United States"
 }

@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2301328",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Twan_Burg",
-  "country": "Netherlands",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Burg%2CTwan_2011_Deizisau.JPG/500px-Burg%2CTwan_2011_Deizisau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Burg,Twan_2011_Deizisau.JPG",
@@ -28,5 +25,8 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q2301328",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Twan_Burg",
+  "photo_checked": "2026-12-18",
+  "country": "Netherlands"
 }

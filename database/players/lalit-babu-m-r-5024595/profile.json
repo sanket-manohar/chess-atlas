@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q2167879",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/M._R._Lalith_Babu",
-  "country": "India",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lalith_Babu_%282017%29.jpg/500px-Lalith_Babu_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Lalith_Babu_(2017).jpg",
@@ -28,5 +25,8 @@
     "artist": "GibChess",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q2167879",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/M._R._Lalith_Babu",
+  "photo_checked": "2026-12-18",
+  "country": "India"
 }

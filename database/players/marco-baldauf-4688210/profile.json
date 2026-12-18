@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q27523326",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Marco_Baldauf",
-  "country": "Germany",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Baldauf%2CMarco_2019_Karlsruhe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "file_page": "https://commons.wikimedia.org/wiki/File:Baldauf,Marco_2019_Karlsruhe.jpg",
@@ -28,5 +25,8 @@
     "artist": "GFHund",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q27523326",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Marco_Baldauf",
+  "photo_checked": "2026-12-18",
+  "country": "Germany"
 }

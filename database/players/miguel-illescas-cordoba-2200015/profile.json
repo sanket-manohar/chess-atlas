@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q212554",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Miguel_Illescas",
-  "country": "Spain",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Miguel_Illescas_C%C3%B3rdoba_2013.jpg/500px-Miguel_Illescas_C%C3%B3rdoba_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Miguel_Illescas_C%C3%B3rdoba_2013.jpg",
@@ -28,5 +25,8 @@
     "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q212554",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Miguel_Illescas",
+  "photo_checked": "2026-12-18",
+  "country": "Spain"
 }

@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1822029",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Levan_Aroshidze",
-  "country": "Georgia",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Levan_Aroshide_2015.jpg/500px-Levan_Aroshide_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Levan_Aroshide_2015.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Picapedres",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aroshidze_Levan_Barcelona_2010.jpg/500px-Aroshidze_Levan_Barcelona_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aroshidze_Levan_Barcelona_2010.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Paweł Grochowalski",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1822029",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Levan_Aroshidze",
+  "photo_checked": "2026-12-18",
+  "country": "Spain"
 }

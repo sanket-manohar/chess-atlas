@@ -17,16 +17,16 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q1335244",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Maxim_Rodshtein",
-  "country": "Israel",
   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Rodshtein_Maxim_Barcelona_2010.jpg/500px-Rodshtein_Maxim_Barcelona_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Rodshtein_Maxim_Barcelona_2010.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/MaximRodshtein13.jpg/500px-MaximRodshtein13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MaximRodshtein13.jpg",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "Paweł Grochowalski",
+    "artist": "Stefan64",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q1335244",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maxim_Rodshtein",
+  "photo_checked": "2026-12-18",
+  "country": "Israel"
 }

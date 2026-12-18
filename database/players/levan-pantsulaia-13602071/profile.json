@@ -17,9 +17,6 @@
     "Wikidata (CC0)",
     "Photo: Wikimedia Commons (see photo.license)"
   ],
-  "wikidata_id": "Q359802",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Levan_Pantsulaia",
-  "country": "Georgia",
   "photo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Levan_Pantsulaia.jpg/500px-Levan_Pantsulaia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "file_page": "https://commons.wikimedia.org/wiki/File:Levan_Pantsulaia.jpg",
@@ -28,5 +25,8 @@
     "artist": "Georgios Souleidis",
     "credit_source": "Wikimedia Commons"
   },
-  "photo_checked": "2026-12-18"
+  "wikidata_id": "Q359802",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Levan_Pantsulaia",
+  "photo_checked": "2026-12-18",
+  "country": "Georgia"
 }
