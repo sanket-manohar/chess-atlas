@@ -1,0 +1,32 @@
+{
+  "fide_id": "3518736",
+  "name": "Carlos Daniel Albornoz Cabrera",
+  "fide_name": "Albornoz Cabrera, Carlos Daniel",
+  "federation": "CUB",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2604,
+  "rank": 145,
+  "birth_year": 2000,
+  "fide_profile_url": "https://ratings.fide.com/profile/3518736",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27522919",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Carlos_Daniel_Albornoz_Cabrera",
+  "country": "Cuba",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Carlos_Daniel_Albornoz_Cabrera.jpg/500px-Carlos_Daniel_Albornoz_Cabrera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Carlos_Daniel_Albornoz_Cabrera.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Julio07033 hlg",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

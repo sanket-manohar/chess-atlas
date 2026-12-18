@@ -1,0 +1,32 @@
+{
+  "fide_id": "2107660",
+  "name": "Krikor Sevag Mekhitarian",
+  "fide_name": "Mekhitarian, Krikor Sevag",
+  "federation": "BRA",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2543,
+  "rank": 337,
+  "birth_year": 1986,
+  "fide_profile_url": "https://ratings.fide.com/profile/2107660",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1190860",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Krikor_Mekhitarian",
+  "country": "Brazil",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Krikor_Sevag_Mekhitarian_2008.jpg/500px-Krikor_Sevag_Mekhitarian_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Krikor_Sevag_Mekhitarian_2008.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Mariano García Díez from Madrid, España",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

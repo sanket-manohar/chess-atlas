@@ -1,0 +1,32 @@
+{
+  "fide_id": "8602956",
+  "name": "Yang Wen",
+  "fide_name": "Wen, Yang",
+  "federation": "CHN",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2575,
+  "rank": 213,
+  "birth_year": 1988,
+  "fide_profile_url": "https://ratings.fide.com/profile/8602956",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q7982247",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Wen_Yang_(chess_player)",
+  "country": "China",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Wen_Yang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wen_Yang.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Leigh Atkins",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

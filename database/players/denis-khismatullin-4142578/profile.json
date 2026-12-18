@@ -1,0 +1,32 @@
+{
+  "fide_id": "4142578",
+  "name": "Denis Khismatullin",
+  "fide_name": "Khismatullin, Denis",
+  "federation": "RUS",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2493,
+  "rank": 619,
+  "birth_year": 1984,
+  "fide_profile_url": "https://ratings.fide.com/profile/4142578",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q504960",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Denis_Khismatullin",
+  "country": "Russia",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Denis_Khismatullin_Satka_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Denis_Khismatullin_Satka_2018.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Etery Kublashvili",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

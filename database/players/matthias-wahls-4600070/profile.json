@@ -1,0 +1,32 @@
+{
+  "fide_id": "4600070",
+  "name": "Matthias Wahls",
+  "fide_name": "Wahls, Matthias",
+  "federation": "GER",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2521,
+  "rank": 444,
+  "birth_year": 1968,
+  "fide_profile_url": "https://ratings.fide.com/profile/4600070",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q86709",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Matthias_Wahls",
+  "country": "Germany",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Matthias_Wahls_1992_Manila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Matthias_Wahls_1992_Manila.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

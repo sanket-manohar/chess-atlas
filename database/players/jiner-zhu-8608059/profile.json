@@ -1,0 +1,32 @@
+{
+  "fide_id": "8608059",
+  "name": "Jiner Zhu",
+  "fide_name": "Zhu, Jiner",
+  "federation": "CHN",
+  "title": "GM",
+  "women_title": "WGM",
+  "other_titles": null,
+  "standard_rating": 2559,
+  "rank": 259,
+  "birth_year": 2002,
+  "fide_profile_url": "https://ratings.fide.com/profile/8608059",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q57235640",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Zhu_Jiner",
+  "country": "China",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Zhu_Jiner_vs._Artemiev_05_%28cropped%29_%28cropped%29.png/500px-Zhu_Jiner_vs._Artemiev_05_%28cropped%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Zhu_Jiner_vs._Artemiev_05_(cropped)_(cropped).png",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Ekaterina Vasilchenko",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

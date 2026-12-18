@@ -1,0 +1,31 @@
+{
+  "fide_id": "4100107",
+  "name": "Aleksey Dreev",
+  "fide_name": "Dreev, Aleksey",
+  "federation": "RUS",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": "FST",
+  "standard_rating": 2577,
+  "rank": 206,
+  "birth_year": 1969,
+  "fide_profile_url": "https://ratings.fide.com/profile/4100107",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q543241",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexey_Dreev",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Alexey_Dreev_2012.jpg/500px-Alexey_Dreev_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexey_Dreev_2012.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

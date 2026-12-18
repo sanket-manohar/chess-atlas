@@ -1,0 +1,32 @@
+{
+  "fide_id": "2034255",
+  "name": "Steven Zierk",
+  "fide_name": "Zierk, Steven",
+  "federation": "USA",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2492,
+  "rank": 636,
+  "birth_year": 1993,
+  "fide_profile_url": "https://ratings.fide.com/profile/2034255",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q9345816",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Steven_Zierk",
+  "country": "United States",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Steven_Zierk_2010.jpg/500px-Steven_Zierk_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Steven_Zierk_2010.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Andreas Kontokanis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

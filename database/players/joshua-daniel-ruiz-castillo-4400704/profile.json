@@ -1,0 +1,32 @@
+{
+  "fide_id": "4400704",
+  "name": "Joshua Daniel Ruiz Castillo",
+  "fide_name": "Ruiz Castillo, Joshua Daniel",
+  "federation": "COL",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2467,
+  "rank": 843,
+  "birth_year": 1997,
+  "fide_profile_url": "https://ratings.fide.com/profile/4400704",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27530930",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Joshua_Ruiz",
+  "country": "Colombia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Joshua_Ruiz_at_2019_Andorra_open.jpg/500px-Joshua_Ruiz_at_2019_Andorra_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Joshua_Ruiz_at_2019_Andorra_open.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Federació d'Escacs Valls d'Andorra",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

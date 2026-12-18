@@ -1,0 +1,32 @@
+{
+  "fide_id": "4116992",
+  "name": "Alexander Morozevich",
+  "fide_name": "Morozevich, Alexander",
+  "federation": "RUS",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2654,
+  "rank": 64,
+  "birth_year": 1977,
+  "fide_profile_url": "https://ratings.fide.com/profile/4116992",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q312918",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Morozevich",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Alexander_Morozevich_2013.jpg/500px-Alexander_Morozevich_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexander_Morozevich_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "1011014",
+  "name": "Daan Brandenburg",
+  "fide_name": "Brandenburg, Daan",
+  "federation": "NED",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2454,
+  "rank": 958,
+  "birth_year": 1987,
+  "fide_profile_url": "https://ratings.fide.com/profile/1011014",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q434047",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Daan_Brandenburg",
+  "country": "Netherlands",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/DaanBrandenburg.jpg/500px-DaanBrandenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:DaanBrandenburg.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,31 @@
+{
+  "fide_id": "916811",
+  "name": "Dragan Solak",
+  "fide_name": "Solak, Dragan",
+  "federation": "TUR",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2590,
+  "rank": 175,
+  "birth_year": 1980,
+  "fide_profile_url": "https://ratings.fide.com/profile/916811",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q4525983",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Dragan_%C5%A0olak_(chess_player)",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dragan_%C5%A0olak_2013.jpg/500px-Dragan_%C5%A0olak_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dragan_%C5%A0olak_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

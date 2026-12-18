@@ -1,0 +1,32 @@
+{
+  "fide_id": "107069",
+  "name": "Ruben Felgaer",
+  "fide_name": "Felgaer, Ruben",
+  "federation": "ARG",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2557,
+  "rank": 267,
+  "birth_year": 1981,
+  "fide_profile_url": "https://ratings.fide.com/profile/107069",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q981325",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Felgaer",
+  "country": "Argentina",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Felgaer_Ruben.jpg/500px-Felgaer_Ruben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Felgaer_Ruben.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GMBartek",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

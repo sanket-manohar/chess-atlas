@@ -2,7 +2,7 @@
   "fide_id": "22291482",
   "name": "Miguel Santos Ruiz",
   "fide_name": "Santos Ruiz, Miguel",
-  "federation": null,
+  "federation": "ESP",
   "title": "GM",
   "women_title": null,
   "other_titles": null,
@@ -11,9 +11,9 @@
   "birth_year": 1999,
   "fide_profile_url": "https://ratings.fide.com/profile/22291482",
   "rating_list_checked": "2026-12-18",
-  "rating_source": "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
   "sources": [
-    "FIDE rating recorded in broadcast games (latest 2026.11.26)",
+    "FIDE standard rating list (ratings.fide.com)",
     "Wikidata (CC0)"
   ],
   "wikidata_id": "Q27531182",

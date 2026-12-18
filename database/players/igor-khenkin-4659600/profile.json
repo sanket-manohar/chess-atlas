@@ -1,0 +1,31 @@
+{
+  "fide_id": "4659600",
+  "name": "Igor Khenkin",
+  "fide_name": "Khenkin, Igor",
+  "federation": "GER",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2474,
+  "rank": 771,
+  "birth_year": 1968,
+  "fide_profile_url": "https://ratings.fide.com/profile/4659600",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q70779",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Igor_Khenkin",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Igor_Khenkin.jpg/500px-Igor_Khenkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Igor_Khenkin.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

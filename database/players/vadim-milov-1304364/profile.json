@@ -1,0 +1,31 @@
+{
+  "fide_id": "1304364",
+  "name": "Vadim Milov",
+  "fide_name": "Milov, Vadim",
+  "federation": "SUI",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2584,
+  "rank": 190,
+  "birth_year": 1972,
+  "fide_profile_url": "https://ratings.fide.com/profile/1304364",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q667067",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vadim_Milov",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Vadim_Milov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vadim_Milov.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "karpidis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

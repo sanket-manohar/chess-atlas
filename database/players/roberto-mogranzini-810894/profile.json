@@ -1,0 +1,31 @@
+{
+  "fide_id": "810894",
+  "name": "Roberto Mogranzini",
+  "fide_name": "Mogranzini, Roberto",
+  "federation": "ITA",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2460,
+  "rank": 906,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/810894",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q3938985",
+  "country": "Italy",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Roberto_Mogranzini.png/500px-Roberto_Mogranzini.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Roberto_Mogranzini.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "UniChess",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

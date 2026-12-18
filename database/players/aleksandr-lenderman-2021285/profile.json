@@ -1,0 +1,32 @@
+{
+  "fide_id": "2021285",
+  "name": "Aleksandr Lenderman",
+  "fide_name": "Lenderman, Aleksandr",
+  "federation": "USA",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": "FT",
+  "standard_rating": 2459,
+  "rank": 917,
+  "birth_year": 1989,
+  "fide_profile_url": "https://ratings.fide.com/profile/2021285",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q444473",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aleksandr_Lenderman",
+  "country": "United States",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Lenderman_Aleksandr.jpg/500px-Lenderman_Aleksandr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lenderman_Aleksandr.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GMBartek",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

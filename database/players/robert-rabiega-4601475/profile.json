@@ -1,0 +1,32 @@
+{
+  "fide_id": "4601475",
+  "name": "Robert Rabiega",
+  "fide_name": "Rabiega, Robert",
+  "federation": "GER",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2461,
+  "rank": 900,
+  "birth_year": 1971,
+  "fide_profile_url": "https://ratings.fide.com/profile/4601475",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q91145",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Rabiega",
+  "country": "Germany",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/RRabiega10.jpg/500px-RRabiega10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RRabiega10.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+  "fide_id": "410608",
+  "name": "David W L Howell",
+  "fide_name": "Howell, David W L",
+  "federation": "ENG",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2665,
+  "rank": 48,
+  "birth_year": 1990,
+  "fide_profile_url": "https://ratings.fide.com/profile/410608",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1119406",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/David_Howell_(chess_player)",
+  "country": "England",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/David_Howell_2013.jpg/500px-David_Howell_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:David_Howell_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

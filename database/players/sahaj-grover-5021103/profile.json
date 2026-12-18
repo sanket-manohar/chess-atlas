@@ -1,0 +1,32 @@
+{
+  "fide_id": "5021103",
+  "name": "Sahaj Grover",
+  "fide_name": "Grover, Sahaj",
+  "federation": "IND",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2473,
+  "rank": 780,
+  "birth_year": 1995,
+  "fide_profile_url": "https://ratings.fide.com/profile/5021103",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q7399424",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sahaj_Grover",
+  "country": "India",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/SGrover12.jpg/500px-SGrover12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SGrover12.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stefan64",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

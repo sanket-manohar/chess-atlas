@@ -1,0 +1,32 @@
+{
+  "fide_id": "4170350",
+  "name": "Ivan Popov",
+  "fide_name": "Popov, Ivan",
+  "federation": "RUS",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2587,
+  "rank": 183,
+  "birth_year": 1990,
+  "fide_profile_url": "https://ratings.fide.com/profile/4170350",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q3429656",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ivan_Popov_(chess_player)",
+  "country": "Russia",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ivan_Popov.jpg/500px-Ivan_Popov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ivan_Popov.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "karpidis from Piraeus, Greece",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

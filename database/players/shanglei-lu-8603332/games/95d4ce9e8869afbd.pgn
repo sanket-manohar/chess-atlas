@@ -1,0 +1,25 @@
+[Event "2026å¹´å¨å½å½éè±¡æ£é¦æ èµï¼å¢ä½ï¼"]
+[Site "https://lichess.org/broadcast/2026-chinese-team-chess-championship--men/round-3/IFawllBv/UMV69rMM"]
+[Date "2026.04.21"]
+[Round "3.13"]
+[White "Li, Guohao"]
+[Black "Lu, Shanglei"]
+[Result "0-1"]
+[WhiteElo "2340"]
+[WhiteTeam "Jiangxi"]
+[WhiteFideId "8619999"]
+[BlackElo "2642"]
+[BlackTitle "GM"]
+[BlackTeam "Zhejiang"]
+[BlackFideId "8603332"]
+[TimeControl "90+30"]
+[Variant "Standard"]
+[ECO "B40"]
+[Opening "Sicilian Defense: French Variation"]
+[UTCDate "2026.04.21"]
+[UTCTime "06:46:00"]
+[BroadcastName "2026 Chinese Team Chess Championship | Men"]
+[BroadcastURL "https://lichess.org/broadcast/2026-chinese-team-chess-championship--men/round-3/IFawllBv"]
+[GameURL "https://lichess.org/broadcast/2026-chinese-team-chess-championship--men/round-3/IFawllBv/UMV69rMM"]
+
+1. e4 1... c5 2. Nf3 2... e6 3. g3 3... Nc6 4. Bg2 4... Nf6 5. Qe2 5... Be7 6. O-O 6... d5 7. exd5 7... exd5 8. d4 8... O-O 9. dxc5 9... Bxc5 10. Nc3 10... h6 11. Qb5 11... Bb4 12. Rd1 12... Bxc3 13. bxc3 13... a6 14. Qd3 14... Bg4 15. Re1 15... Rc8 16. Rb1 16... b5 17. a4 17... bxa4 18. Ba3 18... Re8 19. Qxa6? { Mistake. Rxe8+ was best. } 19... Ne4 20. Nd4 20... Nxd4 21. cxd4 21... Nc3 22. Ra1 22... Ne2+ 23. Kh1 23... Nxd4 24. Qxa4 24... Nxc2 25. Rxe8+ 25... Qxe8 26. Qxg4 26... Nxa1 27. Bxd5 27... Nc2 28. Be7?? { Blunder. Bc1 was best. } 28... Rc7 29. Bf6?! { Inaccuracy. Kg2 was best. } 29... Qe1+ 30. Kg2 30... Ne3+ 31. fxe3 31... Rc2+ 32. Kf3 32... Qf2+ 33. Ke4 33... Qxf6 34. h4 34... Rd2 35. Qd7 35... Rf2 36. Qc8+ 36... Kh7 37. Qg4?! { Inaccuracy. Kd3 was best. } 37... Qc3 0-1

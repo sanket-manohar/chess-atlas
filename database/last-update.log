@@ -1,29 +1,45 @@
-Last update: 2026-12-18T02:41Z (run 50210532884)
+Last update: 2026-12-18T02:52Z (run 50211536784)
 149 opening families, 3865 variations
 ## Players (FIDE rating list)
 Downloading FIDE rating list: https://ratings.fide.com/download/standard_rating_list_xml.zip
-FIDE list unavailable (giving up on https://ratings.fide.com/download/standard_rating_list_xml.zip: HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /download/standard_rating_list_xml.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7f59b2d87410>, 'Connection to ratings.fide.com timed out. (connect timeout=90)'))).
-Building the player list from Lichess broadcasts: 2025-12 .. 2026-11
-  2025-12: 35892 games, 9022 players so far
-  2026-01: 25362 games, 15859 players so far
-  2026-02: 19752 games, 20567 players so far
-  2026-03: 27662 games, 26139 players so far
-  2026-04: 32165 games, 31685 players so far
-  2026-05: 37447 games, 37342 players so far
-  2026-06: 36996 games, 42171 players so far
-  2026-07: 40038 games, 47248 players so far
-  2026-08: 48940 games, 53781 players so far
-  2026-09: 28638 games, 56861 players so far
-  2026-10: 35430 games, 60432 players so far
-  2026-11: 36537 games, 63707 players so far
+Active rated players: 224731
 Keeping top 1000 players
 Players written.
 ## Photos (Wikidata / Wikimedia Commons)
-Looking up photos for 1000 players
-  150/1000
-  300/1000
-  450/1000
-  600/1000
-  750/1000
-  900/1000
-  1000/1000
+Looking up photos for 1170 players
+  150/1170
+  300/1170
+  450/1170
+  600/1170
+  750/1170
+  900/1170
+  1050/1170
+  1170/1170
+## Games (Lichess broadcast database, CC0)
+Players tracked: 1170. Months this run: ['2026-11', '2026-10', '2026-09', '2026-08', '2026-07', '2026-06', '2026-05', '2026-04', '2026-03', '2026-02', '2026-01', '2025-12']
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-11.pgn.zst
+  2026-11: scanned 36537 games, stored 7069 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-10.pgn.zst
+  2026-10: scanned 35430 games, stored 5508 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-09.pgn.zst
+  2026-09: scanned 28638 games, stored 4761 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-08.pgn.zst
+  2026-08: scanned 48940 games, stored 8689 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-07.pgn.zst
+  2026-07: scanned 40038 games, stored 5259 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-06.pgn.zst
+  2026-06: scanned 36996 games, stored 8570 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-05.pgn.zst
+  2026-05: scanned 37447 games, stored 6659 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-04.pgn.zst
+  2026-04: scanned 32165 games, stored 6254 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-03.pgn.zst
+  2026-03: scanned 27662 games, stored 6223 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-02.pgn.zst
+  2026-02: scanned 19752 games, stored 3603 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2026-01.pgn.zst
+  2026-01: scanned 25362 games, stored 4594 new player-game files
+Reading https://database.lichess.org/broadcast/lichess_db_broadcast_2025-12.pgn.zst
+  2025-12: scanned 35892 games, stored 11894 new player-game files
+## Opening games for the learning library
+Learning games: 1995 new files across 116 opening families

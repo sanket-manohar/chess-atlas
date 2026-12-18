@@ -1,0 +1,32 @@
+{
+  "fide_id": "4901134",
+  "name": "Borya Ider",
+  "fide_name": "Ider, Borya",
+  "federation": "FRA",
+  "title": "IM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2452,
+  "rank": 977,
+  "birth_year": 1994,
+  "fide_profile_url": "https://ratings.fide.com/profile/4901134",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q27525928",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Borya_Ider",
+  "country": "France",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ider%2CBorya_2011_Deizisau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ider,Borya_2011_Deizisau.JPG",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "GFHund",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

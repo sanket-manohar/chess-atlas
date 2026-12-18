@@ -1,0 +1,32 @@
+{
+  "fide_id": "13501470",
+  "name": "Sergei Azarov",
+  "fide_name": "Azarov, Sergei",
+  "federation": "FID",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2538,
+  "rank": 354,
+  "birth_year": 1983,
+  "fide_profile_url": "https://ratings.fide.com/profile/13501470",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q977595",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sergei_Azarov",
+  "country": "Belarus",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sergei_Azarov_2013.jpg/500px-Sergei_Azarov_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sergei_Azarov_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykorzystując zdjęcie proszę podać jako autora:Przemysław Jahr / Wikimedia Commons",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}

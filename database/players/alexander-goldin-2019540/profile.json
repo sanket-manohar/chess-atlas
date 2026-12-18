@@ -1,0 +1,31 @@
+{
+  "fide_id": "2019540",
+  "name": "Alexander Goldin",
+  "fide_name": "Goldin, Alexander",
+  "federation": "USA",
+  "title": "GM",
+  "women_title": null,
+  "other_titles": null,
+  "standard_rating": 2514,
+  "rank": 481,
+  "birth_year": 1964,
+  "fide_profile_url": "https://ratings.fide.com/profile/2019540",
+  "rating_list_checked": "2026-12-18",
+  "rating_source": "FIDE standard rating list (ratings.fide.com)",
+  "sources": [
+    "FIDE standard rating list (ratings.fide.com)",
+    "Wikidata (CC0)",
+    "Photo: Wikimedia Commons (see photo.license)"
+  ],
+  "wikidata_id": "Q1275033",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Goldin",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Goldin2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Goldin2.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Bill Coichberg?",
+    "credit_source": "Wikimedia Commons"
+  },
+  "photo_checked": "2026-12-18"
+}
