@@ -74,7 +74,7 @@ jobs:
         run: |
           set -o pipefail
           echo '## Games (Lichess broadcast database, CC0) - encrypted' >> run.log
-          python pipeline/fetch_games.py --months "${{ inputs.months || '3' }}" 2>&1 | tee -a run.log
+          python pipeline/fetch_games.py --months "${{ inputs.months || '12' }}" 2>&1 | tee -a run.log
 
       - name: Opening games for the learning library
         if: env.HAS_KEY == 'true'
