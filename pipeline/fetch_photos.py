@@ -29,7 +29,7 @@ SELECT ?fide ?item ?image ?article ?born ?countryLabel ?sportLabel WHERE {{
   ?item wdt:P1440 ?fide .
   OPTIONAL {{ ?item wdt:P18 ?image . }}
   OPTIONAL {{ ?item wdt:P569 ?born . }}
-  OPTIONAL {{ ?item wdt:P1532 ?sport . }}
+  OPTIONAL {{ ?item p:P1532 ?st . ?st ps:P1532 ?sport . FILTER NOT EXISTS {{ ?st pq:P582 ?sportEnd . }} }}
   OPTIONAL {{ ?item wdt:P27 ?country . }}
   OPTIONAL {{ ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
@@ -47,9 +47,11 @@ SELECT ?fide ?item ?image ?article ?born ?countryLabel ?sportLabel WHERE {{
             y = b["born"]["value"][:4]
             if y.isdigit():
                 rec["born"] = int(y)
-        for k in ("sportLabel", "countryLabel"):
-            if k in b and "country" not in rec and not b[k]["value"].startswith("Q"):
-                rec["country"] = b[k]["value"]
+        for k, field in (("sportLabel", "sports"), ("countryLabel", "citizen")):
+            if k in b and not b[k]["value"].startswith("Q"):
+                rec.setdefault(field, [])
+                if b[k]["value"] not in rec[field]:
+                    rec[field].append(b[k]["value"])
     return out
 
 
@@ -84,7 +86,7 @@ def main():
     args = ap.parse_args()
     from urllib.parse import unquote
 
-    players = [p for p in load_players() if args.refresh or not p.get("photo_checked")]
+    players = load_players()  # Wikidata is cheap to query: refresh everyone every run
     log(f"Looking up photos for {len(players)} players")
     today = dt.date.today().isoformat()
     for i in range(0, len(players), 150):
@@ -104,8 +106,15 @@ def main():
                 prof["wikipedia_url"] = rec["article"]
             if rec.get("born") and not prof.get("birth_year"):
                 prof["birth_year"] = rec["born"]
-            if rec.get("country"):
-                prof["country"] = rec["country"]
+            # country the player currently represents (Wikidata "country for sport" without an end
+            # date); citizenship only when that is missing and unambiguous
+            sports, citizen = rec.get("sports", []), rec.get("citizen", [])
+            if len(sports) == 1:
+                prof["country"] = sports[0]
+            elif not sports and len(citizen) == 1:
+                prof["country"] = citizen[0]
+            else:
+                prof.pop("country", None)
             img = rec.get("image")
             meta = info.get(unquote(img).replace(" ", "_")) if img else None
             if meta and FREE.match(meta["license"] or ""):
