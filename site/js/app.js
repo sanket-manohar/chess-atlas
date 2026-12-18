@@ -115,7 +115,7 @@ async function players(params) {
   const feds = [...new Set(list.map(p => p.fed).filter(Boolean))].sort();
   app.innerHTML = `
     <h1>Top players</h1>
-    <p class="muted">The ${list.length.toLocaleString()} highest rated active players on the official FIDE rating list, with every game we could collect from public broadcasts.</p>
+    <p class="muted">The ${list.length.toLocaleString()} highest rated active players by FIDE rating, with every game we could collect from public tournament broadcasts.</p>
     <div class="row" style="margin:14px 0 18px">
       <input type="search" id="q" placeholder="Search a player…" style="flex:1;min-width:200px" value="${esc(params?.get?.('q') || '')}">
       <select id="fed"><option value="">All federations</option>${feds.map(f => `<option>${esc(f)}</option>`).join('')}</select>
@@ -168,9 +168,9 @@ async function player(slug) {
       <div>${avatar({ name, photo: ph?.url }, true)}
         ${ph ? `<div class="credit">Photo: ${esc(ph.artist || 'unknown')} · <a href="${esc(ph.file_page)}" target="_blank" rel="noopener">${esc(ph.license)}</a>, via Wikimedia Commons</div>` : ''}</div>
       <div style="flex:1;min-width:240px">
-        <div class="rank">World #${p.rank ?? '–'} (among active players)</div>
+        <div class="rank">#${p.rank ?? '–'} in Chess Atlas by FIDE rating</div>
         <h1 style="margin:2px 0 8px">${esc(name)}</h1>
-        <div class="row">${titlePill(p.title)}${p.women_title ? titlePill(p.women_title) : ''}${flag(p.federation)}
+        <div class="row">${titlePill(p.title)}${p.women_title ? titlePill(p.women_title) : ''}${flag(p.federation || p.country)}
           <span class="pill o">FIDE ${p.standard_rating ?? '–'}</span>${p.birth_year ? `<span class="pill">Born ${p.birth_year}</span>` : ''}</div>
         <div class="stats" style="grid-template-columns:repeat(4,1fr)">
           <div class="stat"><b>${games.length}</b><span>games here</span></div>
@@ -182,7 +182,7 @@ async function player(slug) {
         <p class="small muted" style="margin-top:12px">
           <a href="${esc(p.fide_profile_url)}" target="_blank" rel="noopener">Official FIDE profile</a>
           ${p.wikipedia_url ? ` · <a href="${esc(p.wikipedia_url)}" target="_blank" rel="noopener">Wikipedia</a>` : ''}
-          · Rating list checked ${esc(p.rating_list_checked || '')}</p>
+          · Rating: ${esc(p.rating_source || 'FIDE')} · checked ${esc(p.rating_list_checked || '')}</p>
       </div>
     </div>
   </section>

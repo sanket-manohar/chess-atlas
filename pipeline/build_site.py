@@ -100,7 +100,7 @@ def main():
         total_games += len(games)
         profile = {k: v for k, v in p.items() if not k.startswith("_")}
         write_json(data / "players" / f"{slug}.json", {"profile": profile, "games": games}, compact=True)
-        index.append({"slug": slug, "name": p["name"], "title": p.get("title"), "fed": p.get("federation"),
+        index.append({"slug": slug, "name": p["name"], "title": p.get("title"), "fed": p.get("federation") or p.get("country"),
                       "rating": p.get("standard_rating"), "rank": p.get("rank"), "born": p.get("birth_year"),
                       "photo": (p.get("photo") or {}).get("url"), "games": len(games)})
     write_json(data / "players.json", index, compact=True)

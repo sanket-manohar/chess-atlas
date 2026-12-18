@@ -24,11 +24,15 @@ def strip_tags(s: str) -> str:
 def wikidata_lookup(fide_ids: list[str]) -> dict:
     values = " ".join(f'"{i}"' for i in fide_ids)
     query = f"""
-SELECT ?fide ?item ?image ?article WHERE {{
+SELECT ?fide ?item ?image ?article ?born ?countryLabel ?sportLabel WHERE {{
   VALUES ?fide {{ {values} }}
   ?item wdt:P1440 ?fide .
   OPTIONAL {{ ?item wdt:P18 ?image . }}
+  OPTIONAL {{ ?item wdt:P569 ?born . }}
+  OPTIONAL {{ ?item wdt:P1532 ?sport . }}
+  OPTIONAL {{ ?item wdt:P27 ?country . }}
   OPTIONAL {{ ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }}
 }}"""
     r = http_get(SPARQL, params={"query": query, "format": "json"})
     out = {}
@@ -39,6 +43,13 @@ SELECT ?fide ?item ?image ?article WHERE {{
             rec["image"] = b["image"]["value"].rsplit("/", 1)[-1]
         if "article" in b:
             rec["article"] = b["article"]["value"]
+        if "born" in b and "born" not in rec:
+            y = b["born"]["value"][:4]
+            if y.isdigit():
+                rec["born"] = int(y)
+        for k in ("sportLabel", "countryLabel"):
+            if k in b and "country" not in rec and not b[k]["value"].startswith("Q"):
+                rec["country"] = b[k]["value"]
     return out
 
 
@@ -91,6 +102,10 @@ def main():
                 prof["wikidata_id"] = rec["item"]
             if rec.get("article"):
                 prof["wikipedia_url"] = rec["article"]
+            if rec.get("born") and not prof.get("birth_year"):
+                prof["birth_year"] = rec["born"]
+            if rec.get("country"):
+                prof["country"] = rec["country"]
             img = rec.get("image")
             meta = info.get(unquote(img).replace(" ", "_")) if img else None
             if meta and FREE.match(meta["license"] or ""):
