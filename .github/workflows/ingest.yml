@@ -108,6 +108,7 @@ jobs:
           git add -A database learning
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -q -m "Update database $(date -u +%Y-%m-%d)"
+          git pull -q --rebase -X theirs origin main
           git push
 
   deploy:
