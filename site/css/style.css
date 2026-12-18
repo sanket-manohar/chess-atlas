@@ -86,7 +86,7 @@ footer { max-width: 1240px; margin: 0 auto; padding: 24px 16px 40px; color: var(
 .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .muted { color: var(--ink2); }
 .small { font-size: 14px; }
-.pill { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 800; background: var(--line); color: var(--ink); }
+.pill { white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 800; background: var(--line); color: var(--ink); }
 .pill.b { background: rgba(108, 60, 255, .14); color: var(--brand); }
 .pill.g { background: rgba(22, 182, 122, .15); color: var(--good); }
 .pill.o { background: rgba(255, 180, 0, .2); color: #b37400; }

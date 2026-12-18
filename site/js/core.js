@@ -51,7 +51,7 @@ export const initials = name => name.split(/\s+/).filter(Boolean).slice(0, 2).ma
 export function avatar(p, big = false) {
   const cls = 'avatar' + (big ? ' big' : '');
   const url = p.photo?.url || p.photo;
-  if (url && typeof url === 'string') return `<img class="${cls}" src="${esc(url)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">`;
+  if (url && typeof url === 'string') return `<img class="${cls}" src="${esc(url)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" data-ini="${esc(initials(p.name))}" onerror="const s=document.createElement('span');s.className=this.className;s.textContent=this.dataset.ini;this.replaceWith(s)">`;
   return `<span class="${cls}">${esc(initials(p.name))}</span>`;
 }
 export const flag = fed => fed ? `<span class="pill">${esc(fed)}</span>` : '';

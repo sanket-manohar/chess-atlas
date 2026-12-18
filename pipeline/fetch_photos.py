@@ -109,6 +109,9 @@ def main():
             # country the player currently represents (Wikidata "country for sport" without an end
             # date); citizenship only when that is missing and unambiguous
             sports, citizen = rec.get("sports", []), rec.get("citizen", [])
+            short = {"People's Republic of China": "China", "United States of America": "United States",
+                     "Kingdom of the Netherlands": "Netherlands", "Republic of Ireland": "Ireland"}
+            sports = [short.get(c, c) for c in sports]; citizen = [short.get(c, c) for c in citizen]
             if len(sports) == 1:
                 prof["country"] = sports[0]
             elif not sports and len(citizen) == 1:

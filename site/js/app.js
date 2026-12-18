@@ -135,7 +135,7 @@ async function players(params) {
     $('#plist').innerHTML = rows.slice(0, shown).map(p => `
       <a class="pcard" href="#/player/${p.slug}">${avatar(p)}
         <div style="min-width:0"><div class="rank">#${p.rank ?? '–'}</div><div class="nm">${esc(p.name)}</div>
-        <div class="row small" style="gap:6px;margin-top:4px">${titlePill(p.title)}${flag(p.fed)}<span class="pill o">${p.rating ?? ''}</span><span class="muted">${p.games} games</span></div></div></a>`).join('')
+        <div class="row small" style="gap:6px;margin-top:4px">${titlePill(p.title)}${flag(p.fed)}<span class="pill o">${p.rating ?? ''}</span>${p.games ? `<span class="muted">${p.games} games</span>` : ''}</div></div></a>`).join('')
       || '<div class="empty">No player matches.</div>';
     $('#more').style.display = rows.length > shown ? '' : 'none';
   };
