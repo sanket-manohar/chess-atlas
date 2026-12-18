@@ -34,12 +34,8 @@ def main():
     shutil.copytree(ROOT / "site", out)
     data = out / "data"
 
-    key = None
-    if os.environ.get("CHESS_ATLAS_KEY"):
-        from common import load_key
-        key = load_key()
-    elif not args.allow_no_key:
-        raise SystemExit("CHESS_ATLAS_KEY missing (use --allow-no-key for a preview without games)")
+    from common import optional_key
+    key = optional_key()  # only needed if some games are stored encrypted
 
     # ---- openings (for the explorer, training and naming games)
     families = read_json(LEARNING / "openings" / "index.json", {"families": []})["families"]
@@ -78,24 +74,23 @@ def main():
     for p in players:
         slug = p["_slug"]
         games = []
-        if key:
-            for g, _ in iter_player_games(key, slug):
-                games.append(g)
-                if g["family"] and g["result"] != "*":
-                    elos = [e for e in (g["white_elo"], g["black_elo"]) if e]
-                    by_family[g["family"]][g["id"]] = (sum(elos) / len(elos) if elos else 0, g["date"],
-                                                       [slug, g["id"], g["white"], g["black"], g["result"], g["date"]])
-                if g["id"] in seen_book or g["result"] not in ("1-0", "0-1", "1/2-1/2"):
-                    continue
-                seen_book.add(g["id"])
-                score = {"1-0": 1.0, "0-1": 0.0}.get(g["result"], 0.5)
-                board = chess.Board()
-                for ply, u in enumerate(g["moves"].split()[:BOOK_PLIES]):
-                    k = fen_key(board)
-                    entry = book[k][u]
-                    entry[0] += 1
-                    entry[1] += score if board.turn == chess.WHITE else 1 - score
-                    board.push_uci(u)
+        for g, _ in iter_player_games(key, slug):
+            games.append(g)
+            if g["family"] and g["result"] != "*":
+                elos = [e for e in (g["white_elo"], g["black_elo"]) if e]
+                by_family[g["family"]][g["id"]] = (sum(elos) / len(elos) if elos else 0, g["date"],
+                                                   [slug, g["id"], g["white"], g["black"], g["result"], g["date"]])
+            if g["id"] in seen_book or g["result"] not in ("1-0", "0-1", "1/2-1/2"):
+                continue
+            seen_book.add(g["id"])
+            score = {"1-0": 1.0, "0-1": 0.0}.get(g["result"], 0.5)
+            board = chess.Board()
+            for ply, u in enumerate(g["moves"].split()[:BOOK_PLIES]):
+                k = fen_key(board)
+                entry = book[k][u]
+                entry[0] += 1
+                entry[1] += score if board.turn == chess.WHITE else 1 - score
+                board.push_uci(u)
         games.sort(key=lambda g: g["date"], reverse=True)
         total_games += len(games)
         profile = {k: v for k, v in p.items() if not k.startswith("_")}

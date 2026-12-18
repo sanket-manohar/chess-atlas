@@ -2,7 +2,7 @@
 (official over-the-board and online events relayed on Lichess, released under CC0) and store
 each game as its own encrypted file:
 
-    database/players/<slug>/games/<game-id>.pgn.enc
+    database/players/<slug>/games/<game-id>.pgn   (.pgn.enc when CHESS_ATLAS_KEY is set)
 
 A game between two tracked players is stored in both players' folders. Every stored file is
 recorded in database/provenance.csv. Runs incrementally: processed months are kept in
@@ -18,8 +18,8 @@ import io
 import chess.pgn
 
 from broadcast import available_months, file_url, iter_raw_games
-from common import (DATABASE, PLAYERS, clean_pgn, game_id, load_key, load_players, load_state, log,
-                    name_key, save_state, write_encrypted)
+from common import (DATABASE, PLAYERS, clean_pgn, game_id, game_files, optional_key, load_players, load_state, log,
+                    name_key, save_game, save_state)
 
 
 def main():
@@ -29,13 +29,13 @@ def main():
     ap.add_argument("--reprocess", action="store_true", help="ignore state and re-read months")
     args = ap.parse_args()
 
-    key = load_key()
+    key = optional_key()
     players = load_players()
     by_fide = {p["fide_id"]: p["_slug"] for p in players}
     by_name = {}
     for p in players:
         by_name.setdefault(name_key(p.get("fide_name") or p["name"]), p["_slug"])
-    existing = {d.name: {f.name.split(".")[0] for f in (d / "games").glob("*.pgn.enc")} for d in PLAYERS.iterdir() if d.is_dir()}
+    existing = {d.name: {f.name.split(".")[0] for f in game_files(d / "games")} for d in PLAYERS.iterdir() if d.is_dir()}
 
     state = load_state()
     done = set(state.get("broadcast_months_done", []))
@@ -86,7 +86,7 @@ def main():
                 have = existing.setdefault(slug, set())
                 if gid in have:
                     continue
-                write_encrypted(key, PLAYERS / slug / "games" / f"{gid}.pgn.enc", text)
+                save_game(key, PLAYERS / slug / "games", gid, text)
                 have.add(gid)
                 kept += 1
                 rows.append([gid, slug, "Lichess broadcast database", url, game_url, "CC0 1.0", today])

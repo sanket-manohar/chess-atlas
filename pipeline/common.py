@@ -67,6 +67,32 @@ def read_encrypted(key: bytes, path: Path) -> str:
     return decrypt_bytes(key, path.read_bytes()).decode("utf-8")
 
 
+# Encryption is optional. With no CHESS_ATLAS_KEY, games are stored as plain <id>.pgn files.
+
+def optional_key():
+    return load_key() if os.environ.get("CHESS_ATLAS_KEY", "").strip() else None
+
+
+def game_files(folder: Path):
+    return sorted(list(folder.glob("*.pgn")) + list(folder.glob("*.pgn.enc")))
+
+
+def save_game(key, folder: Path, gid: str, text: str) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    if key:
+        write_encrypted(key, folder / f"{gid}.pgn.enc", text)
+    else:
+        (folder / f"{gid}.pgn").write_text(text, "utf-8")
+
+
+def load_game(key, path: Path) -> str:
+    if path.name.endswith(".enc"):
+        if not key:
+            raise SystemExit(f"{path} is encrypted but CHESS_ATLAS_KEY is not set")
+        return read_encrypted(key, path)
+    return path.read_text("utf-8")
+
+
 # ---------------------------------------------------------------- names
 
 def slugify(text: str) -> str:

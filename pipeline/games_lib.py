@@ -7,7 +7,7 @@ from functools import lru_cache
 import chess
 import chess.pgn
 
-from common import LEARNING, PLAYERS, read_encrypted, read_json
+from common import LEARNING, PLAYERS, game_files, load_game, read_json
 
 
 @lru_cache(maxsize=1)
@@ -56,8 +56,8 @@ def parse_game(text: str) -> dict | None:
 
 
 def iter_player_games(key: bytes, slug: str):
-    for f in sorted((PLAYERS / slug / "games").glob("*.pgn.enc")):
-        text = read_encrypted(key, f)
+    for f in game_files(PLAYERS / slug / "games"):
+        text = load_game(key, f)
         g = parse_game(text)
         if g:
             g["id"] = f.name.split(".")[0]

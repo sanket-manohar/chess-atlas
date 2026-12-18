@@ -1,6 +1,6 @@
 name: Deploy website
 
-# Builds the site (decrypting the game database with the CHESS_ATLAS_KEY secret)
+# Builds the site from the game database (decrypting any games stored encrypted)
 # and publishes it to GitHub Pages.
 on:
   push:
@@ -34,13 +34,7 @@ jobs:
       - name: Build site
         env:
           CHESS_ATLAS_KEY: ${{ secrets.CHESS_ATLAS_KEY }}
-        run: |
-          if [ -z "$CHESS_ATLAS_KEY" ]; then
-            echo "::warning::CHESS_ATLAS_KEY secret is missing: publishing the site without games."
-            python pipeline/build_site.py --out _site --allow-no-key
-          else
-            python pipeline/build_site.py --out _site
-          fi
+        run: python pipeline/build_site.py --out _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

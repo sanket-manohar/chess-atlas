@@ -1,6 +1,6 @@
 """Copy the best top-player games of each opening family into learning/openings/<family>/games/.
 
-Games stay encrypted (they are re-encrypted with a fresh nonce). The strongest games
+Games are stored like the database copies (plain .pgn, or encrypted when a key is set). The strongest games
 (highest average rating, most recent first) are chosen, up to --per-family per family.
 """
 from __future__ import annotations
@@ -8,7 +8,7 @@ from __future__ import annotations
 import argparse
 from collections import defaultdict
 
-from common import LEARNING, PLAYERS, encrypt_bytes, load_key, log, read_encrypted
+from common import LEARNING, PLAYERS, game_files, load_game, log, optional_key, save_game
 
 
 def main():
@@ -17,7 +17,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-family", type=int, default=25)
     args = ap.parse_args()
-    key = load_key()
+    key = optional_key()
 
     best = defaultdict(dict)
     for d in sorted(PLAYERS.iterdir()):
@@ -38,13 +38,12 @@ def main():
         folder.mkdir(exist_ok=True)
         chosen = sorted(games.items(), key=lambda kv: kv[1][0], reverse=True)[: args.per_family]
         keep = {gid for gid, _ in chosen}
-        for old in folder.glob("*.pgn.enc"):
+        for old in game_files(folder):
             if old.name.split(".")[0] not in keep:
                 old.unlink()
         for gid, (_, path) in chosen:
-            out = folder / f"{gid}.pgn.enc"
-            if not out.exists():
-                out.write_bytes(encrypt_bytes(key, read_encrypted(key, path).encode()))
+            if not any(folder.glob(f"{gid}.pgn*")):
+                save_game(key, folder, gid, load_game(key, path))
                 total += 1
     log(f"Learning games: {total} new files across {len(best)} opening families")
 
